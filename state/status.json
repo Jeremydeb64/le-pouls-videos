@@ -1,78 +1,13 @@
 {
  "edition": "jour",
- "etape": "veille",
+ "etape": "controleur",
  "agents": {
-  "veilleur": "travaille",
-  "scenariste": "attend",
-  "controleur": "attend",
+  "veilleur": "termine",
+  "scenariste": "travaille",
+  "controleur": "travaille",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-21T20:01:35.887Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "236 articles lus, je regroupe par sujet.",
-   "t": "2026-11-21T20:01:44.376Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-21T20:14:06.963Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-21T20:14:06.966Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-11-21T20:14:14.596Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-21T20:35:06.896Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-21T20:35:06.899Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "270 articles lus, je regroupe par sujet.",
-   "t": "2026-11-21T20:35:14.926Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-22T13:05:04.111Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-22T13:05:04.114Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "265 articles lus, je regroupe par sujet.",
-   "t": "2026-11-22T13:05:12.286Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-22T20:16:46.452Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-22T20:16:46.456Z"
-  },
   {
    "agent": "veilleur",
    "texte": "265 articles lus, je regroupe par sujet.",
@@ -407,107 +342,75 @@
    "agent": "veilleur",
    "texte": "247 articles lus, je regroupe par sujet.",
    "t": "2026-11-27T22:45:24.242Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
+   "t": "2026-11-28T13:05:06.989Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-11-28T13:05:06.994Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "267 articles lus, je regroupe par sujet.",
+   "t": "2026-11-28T13:05:14.540Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Neige record en novembre : pourquoi les pistes ouvrent si tôt ». Des chiffres forts (plus d'un mètre au sol, jusqu'à 3 m au-dessus de 2000 m, record depuis 1987) et une conséquence directe pour les skieurs valaisans ce week-end.",
+   "t": "2026-11-28T13:05:38.650Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Suisse.",
+   "t": "2026-11-28T13:05:38.657Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-28T13:07:22.382Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Quatre points à reprendre. 1) Veysonnaz : le « dense et solide », les canons et le tassement ne sont dans aucune source de la liste. Source-les ou reformule avec ce que dit le nivologue (90 cm, pas vu depuis 1987). 2) La frise doit suivre la voix : 1987 au segment 15, 2026 au segment 13, ou on inverse la phrase. 3) La carte : `titre` « Valais », la consigne dans le kicker, et les mêmes noms que la voix (Grimentz-Zinal, Anzère, La Fouly). 4) Avalanche : vérifie le bulletin SLF du jour pour le Valais, car on a vu du niveau 4 ces derniers jours. Remplace aussi « record » par « exceptionnelle » dans le titre.",
+   "t": "2026-11-28T13:08:10.218Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-11-28T13:08:10.222Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-28T13:09:54.031Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Le point bloquant sur le danger d'avalanche (scène 11) n'est pas résolu : le niveau 3 en Valais n'est pas vérifié auprès du SLF et la source est Peakvisor. Le cycle de corrections est épuisé, donc la vidéo part en validation humaine. Les points mineurs restants (frise, carte, altitude du relevé, label de la scène 5) peuvent être traités en même temps.",
+   "t": "2026-11-28T13:10:13.131Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je bloque ce sujet, il ne part pas au montage.",
+   "t": "2026-11-28T13:10:13.133Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.82 $ (Claude + ElevenLabs).",
+   "t": "2026-11-28T13:10:14.694Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-11-28T13:10:14.697Z"
   }
  ],
- "maj": "2026-11-27T22:45:24.242Z",
+ "maj": "2026-11-28T13:10:14.697Z",
  "episodes": [
-  {
-   "id": "2026-11-06-soir-ava-l-ia-du-valais",
-   "titre": "AVA, l'IA du Valais",
-   "edition": "soir",
-   "decision": "BLOQUE",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Le crédit « Image : État du Valais » n'indique toujours ni licence ni autorisation de réutilisation. La correction demandée n'a pas été appliquée.",
-     "correction_demandee": "Avant publication, confirmer les droits du visuel et compléter le crédit (auteur + licence ou mention d'autorisation). À défaut, remplacer par une scène de la charte sans photo."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Les scènes 6, 7 et 8 portent le crédit « Illustration : État du Valais, générée par IA », mais la légende exacte « Image générée avec l'IA » n'a pas été ajoutée. L'origine des fichiers reste à confirmer.",
-     "correction_demandee": "Ajouter la légende visible « Image générée avec l'IA » sur ces scènes et préciser l'origine et les droits des fichiers. Le contrôle des personnes identifiables et des faux documents se fera sur les images clés."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 3,
-     "constat": "La scène 3 affiche « Données protégées : serveurs à l'étranger » sans le mot « problème » que demandait la correction. Le fond est juste.",
-     "correction_demandee": "Optionnel : écrire « Données protégées, serveurs à l'étranger : un problème » pour coller à la voix."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 1,
-     "constat": "Dans la photo AVA, le texte de l'interface à droite (« Comment p… », « vs.ch/… ») est coupé par le bord de l'écran.",
-     "correction_demandee": "Recadrer l'image pour qu'aucun texte ne sorte de l'écran, ou remplacer la visuelle par une version sans texte coupé."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 1,
-     "constat": "Le tag « VALAIS » se superpose au texte du logo AVA en haut à gauche.",
-     "correction_demandee": "Déplacer le tag de localisation hors du logo ou recadrer l'image pour laisser le logo dégagé."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le logo AVA est coupé par le bord gauche de l'écran.",
-     "correction_demandee": "Recadrer pour que le logo soit entièrement visible dans la zone sûre (x 100 à 900)."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 6,
-     "constat": "Dans l'illustration « Des services en ligne », un fragment de texte (« AI Gé… ») est coupé par le bord droit, en bas de l'image.",
-     "correction_demandee": "Recadrer ou retoucher l'image pour supprimer le texte coupé, puis contrôler à nouveau le cadrage."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Le crédit affiché dit « générée par IA » et non « Image générée avec l'IA ».",
-     "correction_demandee": "Remplacer le crédit par la légende exacte « Image générée avec l'IA », visible à l'écran."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "L'outro (environ 3,9 s, de 85,26 à 89,18) n'a aucun sous-titre visible : risque de silence de plus d'une seconde si la voix ne couvre pas cette fin.",
-     "correction_demandee": "Vérifier que la voix couvre toute l'outro, ou ajouter une locution ou un sous-titre, sinon raccourcir la fin."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Dans le titre « Serveurs à / l'étranger », le « À » reste en fin de ligne.",
-     "correction_demandee": "Reformuler le retour à la ligne pour éviter un mot isolé en fin de ligne si possible."
-    }
-   ],
-   "description_tiktok": "Le Valais lance AVA, sa propre IA pour l'administration : données gardées chez l'État, coûts annoncés bas, communes bientôt invitées.\nSources : Canal9, « Une intelligence artificielle valaisanne au service de l'État » ; État du Valais ; RTS ; Radio Chablais\n#Valais #IA #AVA #Innovation",
-   "sources": [
-    {
-     "media": "Canal9",
-     "titre": "Une intelligence artificielle valaisanne au service de l'État",
-     "url": "https://canal9.ch/fr/une-intelligence-artificielle-valaisanne-au-service-de-letat/"
-    },
-    {
-     "media": "État du Valais",
-     "titre": "Intelligence artificielle : le Valais se dote de sa propre IA souveraine",
-     "url": "https://www.vs.ch/web/communication/w/intelligence-artificielle-le-valais-se-dote-de-sa-propre-ia-souveraine"
-    },
-    {
-     "media": "RTS",
-     "titre": "Valais : l'Etat lance sa propre intelligence artificielle",
-     "url": "https://www.rts.ch/info/regions/valais/2026/article/valais-l-etat-lance-sa-propre-intelligence-artificielle-29407171.html"
-    },
-    {
-     "media": "Radio Chablais",
-     "titre": "L'État du Valais devient le premier canton suisse à se doter d'une IA pour son administration",
-     "url": "https://radiochablais.ch/infos/103168-letat-du-valais-devient-le-premier-canton-suisse-a-se-doter-dune-ia-pour-son-administration"
-    }
-   ],
-   "mp4": "out/ava-l-intelligence-artificielle-souveraine-du-vala/2026-11-06-soir-ava-l-ia-du-valais.mp4",
-   "etat": "bloque",
-   "cout_usd": 0.7306,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-06-soir-ava-l-ia-du-valais/LePouls_2026-11-06-soir-ava-l-ia-du-valais.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1WCz_QMcpuM4o7VLpBFPK6tVf-TF_966L",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/8"
-  },
   {
    "id": "2026-11-06-soir-grand-saint-bernard-et-col-du-lein-fermes-pour-l-h",
    "titre": "Grand-Saint-Bernard et col du Lein : fermés pour l'hiver",
@@ -2068,6 +1971,43 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-18-jour-couples-maries-le-non-prend-la-tete/LePouls_2026-11-18-jour-couples-maries-le-non-prend-la-tete.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1hVYlh-zwZ1tAC7sBsYmhaEAgxC5ChRdb",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/26"
+  },
+  {
+   "id": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "titre": "Neige record en novembre : pourquoi les pistes ouvrent si tôt",
+   "etat": "bloque",
+   "problemes": [
+    {
+     "gravite": "bloquant",
+     "scene": 11,
+     "constat": "La correction sur le danger d'avalanche n'est pas faite. La voix dit toujours « niveau 3 sur 5 » pour « une grande partie de la Suisse ». Le fait cite Peakvisor et porte la mention « à vérifier dans le bulletin officiel du SLF ». Aucune source SLF ou MétéoSuisse n'a été ajoutée. Une source trouvée mentionnait un degré 4 en Valais, donc le niveau affirmé pourrait sous-estimer le danger valaisan. Sujet de sécurité : le chiffre n'est pas vérifié.",
+     "correction_demandee": "Vérifier le bulletin SLF du 28 novembre pour le Valais. Ajouter la source SLF ou MétéoSuisse dans `faits` et `sources`, retirer la mention « à vérifier ». Si le Valais est au niveau 4 par endroits, la voix et le statement doivent le dire. Ce point n'a pas pu être levé dans le cycle de corrections prévu, donc une validation humaine est nécessaire avant publication."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "La frise est presque synchronisée. L'item 1987 est placé au segment 10 (« il faut remonter à »), alors que 1987 est prononcé au segment 11. Le libellé « Dernier cumul pareil » remplace « Dernière fois », mais reste peu clair.",
+     "correction_demandee": "Passer l'item 1987 au segment 11. Remplacer « Dernier cumul pareil » par « Même quantité » ou équivalent."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Le titre est bien « Valais » et le kicker ne dit plus que Zermatt ouvre ce samedi. Les communes affichées (Anniviers, Ayent, Orsières) ne sont pas les noms prononcés (Grimentz-Zinal, Anzère, La Fouly), même si Anzère et La Fouly relèvent de ces communes.",
+     "correction_demandee": "Citer à voix haute les communes affichées, ou afficher les noms prononcés."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "Le chiffre « près de 3 mètres en 7 jours » vient d'un seul relevé à 2252 m. La voix et le label ne précisent pas qu'il s'agit d'une mesure en altitude.",
+     "correction_demandee": "Ajouter « en altitude » ou « à 2252 mètres » dans le label ou la voix."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le label « selon les remontées mécaniques » ne reprend pas la nuance demandée (« ouvre en novembre, en moyenne »). La nuance « pour les stations » est absente.",
+     "correction_demandee": "Mettre le label « ouvre en novembre, en moyenne »."
+    }
+   ]
   }
  ]
 }

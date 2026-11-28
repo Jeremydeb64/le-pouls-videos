@@ -2299,6 +2299,86 @@
    "unite": "tokens",
    "usd": 0.0372,
    "execution": "édition jour 2026-11-19"
+  },
+  {
+   "date": "2026-11-28T13:05:38.649Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 92380,
+   "unite": "tokens",
+   "usd": 0.0111,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:07:22.379Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 66350,
+   "unite": "tokens",
+   "usd": 0.2664,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:07:22.379Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:08:10.217Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 52469,
+   "unite": "tokens",
+   "usd": 0.1588,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:08:10.217Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:09:54.029Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 89357,
+   "unite": "tokens",
+   "usd": 0.3125,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:09:54.029Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-28T13:10:13.130Z",
+   "contexte": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 18041,
+   "unite": "tokens",
+   "usd": 0.0037,
+   "execution": "édition jour 2026-11-28"
   }
  ],
  "executions": [
@@ -2561,6 +2641,11 @@
    "date": "2026-11-28T02:53:56.695Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-11-28T13:10:13.137Z",
+   "etiquette": "édition jour 2026-11-28",
+   "usd": 0.8225
   }
  ],
  "par_jour": {
@@ -2653,14 +2738,20 @@
    "elevenlabs": 0.0613,
    "higgsfield": 0,
    "total": 0.938
+  },
+  "2026-11-28": {
+   "anthropic": 0.8225,
+   "elevenlabs": 0,
+   "higgsfield": 0,
+   "total": 0.8225
   }
  },
  "par_mois": {
   "2026-11": {
-   "anthropic": 14.9217,
+   "anthropic": 15.7442,
    "elevenlabs": 1.2721,
    "higgsfield": 0,
-   "total": 16.1938
+   "total": 17.0163
   }
  },
  "par_video": {
@@ -2687,10 +2778,11 @@
   "2026-11-16-jour-changer-de-caisse-maladie-en-un-clic-bientot-possi": 0.7768,
   "2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi-18-nove": 0.477,
   "2026-11-18-jour-imposition-des-couples-maries-ce-qui-se-vote-le-29": 0.9968,
-  "2026-11-19-jour-crue-de-2024-a-sierre-elle-aurait-pu-etre-evitee": 0.9267
+  "2026-11-19-jour-crue-de-2024-a-sierre-elle-aurait-pu-etre-evitee": 0.9267,
+  "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre": 0.8114
  },
  "soldes": {
-  "date": "2026-11-28T02:53:56.741Z",
+  "date": "2026-11-28T13:10:13.155Z",
   "elevenlabs": {
    "plan": "creator",
    "credits_utilises": 109662,
@@ -2699,10 +2791,10 @@
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": 0.0183,
+   "credit_estime_restant_usd": -0.8042,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-28T02:53:58.831Z"
+ "maj": "2026-11-28T13:10:14.689Z"
 }
