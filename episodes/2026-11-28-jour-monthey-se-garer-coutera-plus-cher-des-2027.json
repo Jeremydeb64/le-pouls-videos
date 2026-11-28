@@ -1,0 +1,539 @@
+{
+ "id": "2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027",
+ "rubrique": "ÉCONOMIE",
+ "ambiance": "neutre",
+ "voice": "voix-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp3",
+ "duration": 63.38,
+ "captions": [
+  [
+   0.14,
+   1.26,
+   "50 centimes de plus"
+  ],
+  [
+   1.3,
+   2.2,
+   "par heure dans la plupart"
+  ],
+  [
+   2.24,
+   2.88,
+   "des parkings :"
+  ],
+  [
+   3.22,
+   4.04,
+   "se garer à Monthey"
+  ],
+  [
+   4.24,
+   5.1,
+   "va coûter plus cher."
+  ],
+  [
+   5.64,
+   6.48,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   6.66,
+   7.18,
+   "et aujourd'hui,"
+  ],
+  [
+   7.34,
+   8.24,
+   "on parle de ton ticket"
+  ],
+  [
+   8.26,
+   8.84,
+   "de parking."
+  ],
+  [
+   9.52,
+   10.34,
+   "Dès le 1er janvier"
+  ],
+  [
+   10.34,
+   11.34,
+   "2027,"
+  ],
+  [
+   11.34,
+   12,
+   "les nouveaux tarifs"
+  ],
+  [
+   12.04,
+   12.5,
+   "s'appliquent."
+  ],
+  [
+   12.9,
+   13.12,
+   "Depuis 2015,"
+  ],
+  [
+   14.1,
+   14.8,
+   "rien n'avait bougé."
+  ],
+  [
+   15.36,
+   16.1,
+   "Cela touche près de"
+  ],
+  [
+   16.1,
+   17.06,
+   "1950"
+  ],
+  [
+   17.06,
+   17.44,
+   "places."
+  ],
+  [
+   17.84,
+   19.16,
+   "Au centre-ville, par exemple"
+  ],
+  [
+   19.2,
+   19.22,
+   "à l'Hôtel-de-Ville,"
+  ],
+  [
+   20.42,
+   21.9,
+   "l'heure passe de 1,50 franc"
+  ],
+  [
+   21.96,
+   22.54,
+   "à 2 francs."
+  ],
+  [
+   23.02,
+   24.38,
+   "En périphérie, elle reste"
+  ],
+  [
+   24.4,
+   25.04,
+   "en général"
+  ],
+  [
+   25.12,
+   26.08,
+   "à 1,50 franc."
+  ],
+  [
+   26.78,
+   27.34,
+   "Mais il n'y a pas"
+  ],
+  [
+   27.38,
+   27.82,
+   "que le prix."
+  ],
+  [
+   28.2,
+   29.34,
+   "Dans les quartiers résidentiels"
+  ],
+  [
+   29.38,
+   30.16,
+   "en zone à disque,"
+  ],
+  [
+   30.34,
+   30.96,
+   "la limite passe"
+  ],
+  [
+   31,
+   31.82,
+   "de 3 heures"
+  ],
+  [
+   31.9,
+   32.56,
+   "à 2 heures."
+  ],
+  [
+   33.02,
+   33.78,
+   "Dans l'hypercentre,"
+  ],
+  [
+   34.2,
+   34.46,
+   "20 minutes"
+  ],
+  [
+   34.5,
+   35.28,
+   "restent gratuites."
+  ],
+  [
+   36,
+   36.9,
+   "Pourquoi cette hausse ?"
+  ],
+  [
+   37.36,
+   38.14,
+   "La Ville veut libérer"
+  ],
+  [
+   38.24,
+   38.82,
+   "plus de places"
+  ],
+  [
+   38.86,
+   39.4,
+   "dans les secteurs"
+  ],
+  [
+   39.44,
+   40.22,
+   "les plus fréquentés."
+  ],
+  [
+   40.78,
+   41.58,
+   "Elle table aussi sur"
+  ],
+  [
+   41.62,
+   42.88,
+   "environ 500’000 francs"
+  ],
+  [
+   42.92,
+   44.1,
+   "de recettes en plus par an,"
+  ],
+  [
+   44.52,
+   45.32,
+   "pour aider à couvrir"
+  ],
+  [
+   45.38,
+   46,
+   "la hausse des coûts"
+  ],
+  [
+   46.02,
+   46.52,
+   "d'entretien."
+  ],
+  [
+   47.28,
+   47.94,
+   "À retenir :"
+  ],
+  [
+   48.3,
+   49.5,
+   "dans la plupart des parkings,"
+  ],
+  [
+   49.76,
+   50.94,
+   "l'heure coûte 50 centimes"
+  ],
+  [
+   50.98,
+   52.42,
+   "de plus dès le 1er janvier."
+  ],
+  [
+   52.98,
+   53.76,
+   "En zone à disque,"
+  ],
+  [
+   53.92,
+   54.56,
+   "la limite passe"
+  ],
+  [
+   54.6,
+   55.86,
+   "de 3 à 2 heures."
+  ],
+  [
+   56.28,
+   57.88,
+   "Et l'hypercentre reste gratuit"
+  ],
+  [
+   58.08,
+   58.48,
+   "20 minutes."
+  ],
+  [
+   59.22,
+   60.16,
+   "C'est Lucie, pour Le Pouls."
+  ],
+  [
+   60.82,
+   61.58,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "statement",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Dans la plupart des parkings",
+    "text": "*50 centimes* de plus par heure"
+   },
+   "to": 5.54
+  },
+  {
+   "type": "carte",
+   "from": 5.54,
+   "theme": "green",
+   "props": {
+    "kicker": "Stationnement dès 2027",
+    "communes": [
+     "Monthey"
+    ],
+    "titre": "Chablais"
+   },
+   "to": 9.42
+  },
+  {
+   "type": "photo",
+   "from": 9.42,
+   "theme": "green",
+   "props": {
+    "recherche": "Monthey Switzerland street",
+    "kicker": "Dès le 1er janvier 2027",
+    "title": "Le *stationnement*",
+    "nom": "Monthey",
+    "role": "Chablais valaisan",
+    "src": "photo-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027-2-r.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 15.26
+  },
+  {
+   "type": "stats",
+   "from": 15.26,
+   "theme": "green",
+   "props": {
+    "kicker": "Tarifs inchangés depuis 2015",
+    "items": [
+     {
+      "value": 1950,
+      "label": "places concernées",
+      "at": 0.84
+     }
+    ]
+   },
+   "to": 17.74
+  },
+  {
+   "type": "avantApres",
+   "from": 17.74,
+   "theme": "green",
+   "props": {
+    "kicker": "Au centre-ville",
+    "avant": {
+     "label": "Aujourd'hui",
+     "value": 1.5
+    },
+    "apres": {
+     "label": "Dès 2027",
+     "value": 2
+    },
+    "unite": "CHF par heure",
+    "at": 2.68,
+    "fleche": "haut",
+    "sens": "hausse"
+   },
+   "to": 26.68
+  },
+  {
+   "type": "statement",
+   "from": 26.68,
+   "theme": "green",
+   "props": {
+    "kicker": "Quartiers résidentiels",
+    "text": "Et *la durée* change aussi"
+   },
+   "to": 30.24
+  },
+  {
+   "type": "barres",
+   "from": 30.24,
+   "theme": "green",
+   "props": {
+    "kicker": "Durée maximale en zone à disque",
+    "items": [
+     {
+      "label": "Aujourd'hui",
+      "value": 3,
+      "at": 0.76
+     },
+     {
+      "label": "Dès 2027",
+      "value": 2,
+      "at": 1.66,
+      "accent": true
+     }
+    ],
+    "unite": "h",
+    "max": 3
+   },
+   "to": 32.92
+  },
+  {
+   "type": "photoRonde",
+   "from": 32.92,
+   "theme": "green",
+   "props": {
+    "recherche": "Monthey centre-ville",
+    "kicker": "Au cœur de Monthey",
+    "title": "L'*hypercentre*",
+    "legende": "Arrêts de 20 minutes gratuits",
+    "src": "photo-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027-7.jpg",
+    "credit": "Photo : Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 35.9
+  },
+  {
+   "type": "statement",
+   "from": 35.9,
+   "theme": "green",
+   "props": {
+    "text": "Pourquoi cette *hausse* ?"
+   },
+   "to": 40.68
+  },
+  {
+   "type": "stats",
+   "from": 40.68,
+   "theme": "green",
+   "props": {
+    "kicker": "Estimation de la Ville, par an",
+    "items": [
+     {
+      "value": 500000,
+      "label": "francs de recettes",
+      "at": 0.94
+     }
+    ]
+   },
+   "to": 47.18
+  },
+  {
+   "type": "recap",
+   "from": 47.18,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "+50 centimes l'heure dans la plupart des parkings",
+      "at": 1.12
+     },
+     {
+      "n": 2,
+      "label": "Zone à disque : de 3 à 2 heures",
+      "at": 5.8
+     },
+     {
+      "n": 3,
+      "label": "20 minutes gratuites en hypercentre",
+      "at": 9.1
+     }
+    ]
+   },
+   "to": 59.12
+  },
+  {
+   "type": "outro",
+   "from": 59.12,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Rhône FM, Watson, Radio Chablais, La Télé"
+   },
+   "to": 63.38
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Rhône FM",
+    "titre": "Monthey : de nouveaux tarifs de stationnement dès 2027",
+    "url": "https://www.rhonefm.ch/suisse/monthey--de-nouveaux-tarifs-de-stationnement-des-2027-1882097"
+   },
+   {
+    "media": "Watson",
+    "titre": "Se garer à Monthey coûtera plus cher dès 2027",
+    "url": "https://www.watson.ch/fr/suisse/valais/299872761-se-garer-a-monthey-coutera-plus-cher-des-2027"
+   },
+   {
+    "media": "Radio Chablais",
+    "titre": "Se garer à Monthey coûtera plus cher dès janvier",
+    "url": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+   },
+   {
+    "media": "La Télé",
+    "titre": "Monthey : hausse de 50 centimes des tarifs de stationnement en 2027",
+    "url": "https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "L'heure de stationnement augmente de 50 centimes dans la plupart des parkings de Monthey dès le 1er janvier 2027",
+    "source": "https://www.rhonefm.ch/suisse/monthey--de-nouveaux-tarifs-de-stationnement-des-2027-1882097"
+   },
+   {
+    "fait": "Tarifs inchangés depuis 2015, nouvelle grille pour près de 1950 places",
+    "source": "https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027"
+   },
+   {
+    "fait": "Au centre-ville (Hôtel-de-Ville, Château-Vieux), l'heure passe de 1 fr. 50 à 2 francs",
+    "source": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+   },
+   {
+    "fait": "En périphérie, l'heure reste en général à 1 fr. 50 (exceptions aux parkings Magnin et du Reposieux)",
+    "source": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+   },
+   {
+    "fait": "Dans les quartiers résidentiels en zone à disque, durée maximale ramenée de 3 à 2 heures",
+    "source": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+   },
+   {
+    "fait": "L'hypercentre reste gratuit pour des arrêts de 20 minutes maximum",
+    "source": "https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027"
+   },
+   {
+    "fait": "La Ville table sur 500’000 francs de recettes supplémentaires par an, pour contribuer à couvrir la hausse des coûts d'entretien et de gestion des parkings",
+    "source": "https://www.watson.ch/fr/suisse/valais/299872761-se-garer-a-monthey-coutera-plus-cher-des-2027"
+   },
+   {
+    "fait": "Objectif : libérer plus souvent des places dans les secteurs les plus fréquentés",
+    "source": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+   }
+  ],
+  "sensible": false
+ }
+}

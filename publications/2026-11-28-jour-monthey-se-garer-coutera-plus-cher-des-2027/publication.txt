@@ -1,0 +1,31 @@
+LE POULS
+Monthey : se garer coûtera plus cher dès 2027
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+À Monthey, l'heure de parking augmente de 50 centimes dans la plupart des parkings dès le 1er janvier 2027. Ce qui change pour toi.
+Sources : Rhône FM, Watson, Radio Chablais, La Télé
+#Valais #Monthey #Stationnement #Chablais
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Rhône FM : Monthey : de nouveaux tarifs de stationnement dès 2027 (https://www.rhonefm.ch/suisse/monthey--de-nouveaux-tarifs-de-stationnement-des-2027-1882097)
+- Watson : Se garer à Monthey coûtera plus cher dès 2027 (https://www.watson.ch/fr/suisse/valais/299872761-se-garer-a-monthey-coutera-plus-cher-des-2027)
+- Radio Chablais : Se garer à Monthey coûtera plus cher dès janvier (https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper)
+- La Télé : Monthey : hausse de 50 centimes des tarifs de stationnement en 2027 (https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027)
+
+=== CONTRÔLE ===
+Décision : BLOQUE
+- mineur (scène 5) : La valeur reste `1.5` dans les props de l'avantApres. La correction demandait un affichage « 1,50 » avec virgule. Le segment dit bien « 1,50 franc », mais le rendu de la valeur n'est pas encore vérifiable.
+- mineur (scène 12) : La ligne « Sources : Rhône FM, Watson, Radio Chablais, La Télé » peut laisser un mot orphelin en fin de ligne selon la largeur du cadre.
+- mineur (scène 9) : La photo « Monthey parking » peut montrer une enseigne ou un panneau de parking. C'est mineur et non bloquant pour un sujet sur le stationnement.
+- bloquant (scène 7) : La scène barres affiche « 1 h » pour « Dès 2027 » alors que la donnée est 2 et que le sous-titre dit « à 2 heures ». La barre orange couvre environ 41 % de la largeur, alors que 2 h sur un max de 3 h devraient donner environ 67 %.
+- bloquant (scène 5) : La scène avant/après affiche une flèche vers le bas (↓) avec « +33 % ». La donnée indique fleche « haut » et sens « hausse » : la visuel montre une baisse alors que le texte annonce une hausse.
+- important (scène 1) : Le titre « 50 CENTIMES / DE PLUS PAR / HEURE » laisse « HEURE » seul sur la dernière ligne (mot orphelin en fin de titre).
+- important (scène 6) : Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin).
+- mineur (scène 5) : Le sous-titre « l'heure passe de 1,50 franc » laisse « franc » seul sur la deuxième ligne. L'espacement de « CHF par heure » dans les cartes est très serré.
+- mineur (scène 11) : L'image prélevée du récapitulatif ne montre que l'item 1. Les items 2 (à 5,8 s) et 3 (à 9,1 s) ne sont pas vérifiables sur cette image.

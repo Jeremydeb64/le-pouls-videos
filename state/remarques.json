@@ -1,29 +1,5 @@
 [
  {
-  "date": "mercredi, 11 novembre 2026",
-  "gravite": "important",
-  "type": "barres",
-  "constat": "L'image prélevée de « Qui paie quoi ? » n'affiche que les barres Actionnaires (6 millions) et Emprunts. La barre « Aides espérées » (18 millions, en accent) n'est pas visible. Le compteur d'Emprunts affiche 4 millions alors que la donnée est de 6, probablement en cours d'animation."
- },
- {
-  "date": "mercredi, 11 novembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Le libellé « Dossier à l'examen à Berne » passe sur deux lignes et laisse « Berne » seul (mot orphelin)."
- },
- {
-  "date": "mercredi, 11 novembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Sur l'image prélevée de la frise « Et pour l'ouverture ? », seul le premier item (« Aucune date annoncée ») est visible. Le second item (« Environ 2 ans de travaux », prévu à 3,98 s) n'apparaît pas sur l'image."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "bloquant",
-  "type": "photo",
-  "constat": "Le libellé « VOTATION » en haut à gauche chevauche la pastille « VOTATION FÉDÉRALE » et l'icône du logo : les textes se superposent."
- },
- {
   "date": "jeudi, 12 novembre 2026",
   "gravite": "bloquant",
   "type": "recap",
@@ -358,5 +334,29 @@
   "gravite": "important",
   "type": "outro",
   "constat": "Le titre de l'item 1 « Vote sur l'impôt fédéral direct » est répété presque à l'identique par le sous-titre « l'impôt fédéral direct. ». Le même mot-clé apparaît deux fois dans le même écran."
+ },
+ {
+  "date": "samedi, 28 novembre 2026",
+  "gravite": "bloquant",
+  "type": "photoRonde",
+  "constat": "La scène barres affiche « 1 h » pour « Dès 2027 » alors que la donnée est 2 et que le sous-titre dit « à 2 heures ». La barre orange couvre environ 41 % de la largeur, alors que 2 h sur un max de 3 h devraient donner environ 67 %."
+ },
+ {
+  "date": "samedi, 28 novembre 2026",
+  "gravite": "bloquant",
+  "type": "statement",
+  "constat": "La scène avant/après affiche une flèche vers le bas (↓) avec « +33 % ». La donnée indique fleche « haut » et sens « hausse » : la visuel montre une baisse alors que le texte annonce une hausse."
+ },
+ {
+  "date": "samedi, 28 novembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Le titre « 50 CENTIMES / DE PLUS PAR / HEURE » laisse « HEURE » seul sur la dernière ligne (mot orphelin en fin de titre)."
+ },
+ {
+  "date": "samedi, 28 novembre 2026",
+  "gravite": "important",
+  "type": "barres",
+  "constat": "Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin)."
  }
 ]

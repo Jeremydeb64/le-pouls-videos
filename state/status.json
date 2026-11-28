@@ -1,133 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
   "scenariste": "travaille",
-  "controleur": "travaille",
+  "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "veilleur",
-   "texte": "265 articles lus, je regroupe par sujet.",
-   "t": "2026-11-22T20:16:53.908Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-22T20:27:46.112Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-22T20:27:46.115Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "265 articles lus, je regroupe par sujet.",
-   "t": "2026-11-22T20:27:54.547Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 39433 crédits restants ce mois-ci.",
-   "t": "2026-11-22T20:45:26.669Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-22T20:45:26.673Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "265 articles lus, je regroupe par sujet.",
-   "t": "2026-11-22T20:45:35.272Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 37275 crédits restants ce mois-ci.",
-   "t": "2026-11-23T13:05:04.120Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-23T13:05:04.123Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "220 articles lus, je regroupe par sujet.",
-   "t": "2026-11-23T13:05:12.941Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 35840 crédits restants ce mois-ci.",
-   "t": "2026-11-24T00:43:41.224Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T00:43:41.228Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "265 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T00:43:51.704Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 35840 crédits restants ce mois-ci.",
-   "t": "2026-11-24T01:11:44.359Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T01:11:44.363Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "264 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T01:11:52.854Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 35840 crédits restants ce mois-ci.",
-   "t": "2026-11-24T01:44:00.825Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T01:44:00.828Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "268 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T01:44:09.747Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 26588 crédits restants ce mois-ci.",
-   "t": "2026-11-24T13:05:02.994Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T13:05:02.998Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "246 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T13:05:11.163Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 26588 crédits restants ce mois-ci.",
-   "t": "2026-11-24T22:58:52.036Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T22:58:52.039Z"
-  },
   {
    "agent": "veilleur",
    "texte": "70 articles lus, je regroupe par sujet.",
@@ -407,97 +287,130 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-11-28T13:10:14.697Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
+   "t": "2026-11-28T20:51:07.352Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-11-28T20:51:07.355Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "266 articles lus, je regroupe par sujet.",
+   "t": "2026-11-28T20:51:15.041Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Monthey : le stationnement plus cher dès 2027 ». Deux médias concordent sur une hausse des tarifs de stationnement à Monthey dès 2027, un changement concret pour tous ceux qui s'y garent. Le Scénariste doit vérifier les montants exacts et les zones concernées, qui ne figurent pas dans les extraits disponibles.",
+   "t": "2026-11-28T20:51:42.933Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Rhône FM.",
+   "t": "2026-11-28T20:51:42.937Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-28T20:52:42.224Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits et chiffres vérifiés : 50 centimes, 1er janvier 2027, 2015, 1950 places, 1,50 à 2 francs à l'Hôtel-de-Ville, zone à disque de 3 à 2 heures, 20 minutes gratuites en hypercentre, 500 000 francs estimés. Quatre points à corriger. 1) Le récapitulatif dit « 20 minutes gratuites au centre » : mets « hypercentre ». 2) Rappelle « dans la plupart des parkings » dans le récapitulatif et l'accroche, car la hausse n'est pas générale. 3) Pour les 500 000 francs, écris « La Ville table sur… pour aider à couvrir la hausse des coûts d'entretien ». 4) Ajoute La Télé aux sources. Côté forme : affiche 1,50 avec la virgule et évite « fr. » ; vérifie que la scène « Pourquoi cette hausse ? » ne dure pas plus de 6 secondes.",
+   "t": "2026-11-28T20:53:29.079Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-11-28T20:53:29.083Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-28T20:54:56.592Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : récapitulatif « dans l'hypercentre » et « dans la plupart des parkings », voix sur les 500 000 francs « table sur », La Télé ajoutée aux sources et à la description, barres synchronisées sur les seg 30-31, scène « Pourquoi cette hausse ? » passée en photoRonde. Il reste trois points mineurs à vérifier au rendu. Bon pour la phase image.",
+   "t": "2026-11-28T20:55:12.981Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-11-28T20:55:12.984Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
+   "t": "2026-11-28T20:55:33.196Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-28T20:55:35.324Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : File:B-Monthey-Kirche-Notre-Dame.jpg, B-Monthey-Maison-Dufey / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-28T20:55:36.070Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-11-28T20:55:36.380Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-11-28T20:55:36.383Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-11-28T20:56:56.220Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Scène barres : affiche « 2 heures » et une barre 2027 aux deux tiers de la barre actuelle. Scène avant/après : la flèche doit monter avec le +33 %. Scène carte : le sous-titre « Monthey » répète le titre. Scène 1950 : retire le doublon et vérifie les sous-titres. Photo : choisis une image du stationnement ou de la ville.",
+   "t": "2026-11-28T20:57:26.998Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-11-28T20:57:27.002Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "6 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-11-28T20:57:39.610Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-11-28T20:58:48.967Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Deux erreurs visuelles à corriger : la barre « Dès 2027 » affiche 1 h au lieu de 2 h (et sa longueur est fausse), et la flèche de la scène avant/après descend alors que c'est une hausse. Ajoute aussi un retour sur les mots orphelins « HEURE » (scène 1) et « AUSSI » (scène 6).",
+   "t": "2026-11-28T20:59:19.016Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.75 $ (Claude + ElevenLabs).",
+   "t": "2026-11-28T20:59:20.965Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-11-28T20:59:20.968Z"
   }
  ],
- "maj": "2026-11-28T13:10:14.697Z",
+ "maj": "2026-11-28T20:59:30.140Z",
  "episodes": [
-  {
-   "id": "2026-11-06-soir-grand-saint-bernard-et-col-du-lein-fermes-pour-l-h",
-   "titre": "Grand-Saint-Bernard et col du Lein : fermés pour l'hiver",
-   "edition": "soir",
-   "decision": "BLOQUE",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Les scènes photo (Grand-Saint-Bernard, tunnel, col du Lein) n'ont pas encore de champ de crédit visible. Non vérifiable en phase texte.",
-     "correction_demandee": "À contrôler en phase image : chaque photo doit venir d'une photothèque libre ou sous licence, avec auteur et licence visibles à l'écran. Aucune photo de presse ni capture d'article."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 1,
-     "constat": "Le titre « Bourg-Saint-Pierre » se chevauche avec le sous-titre « Grand-Saint-Bernard », qui est partiellement masqué et illisible.",
-     "correction_demandee": "Réduire la taille du titre ou laisser de la place au sous-titre sous le nom de commune, ou décaler le sous-titre pour qu'il ne soit plus recouvert."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 2,
-     "constat": "La légende « Accès à pied ou à skis de randonnée » se superpose au sous-titre vidéo « quand il y a assez de neige. ».",
-     "correction_demandee": "Déplacer la légende ou les sous-titres pour qu'ils ne se chevauchent pas, par exemple en remontant la légende ou en descendant les sous-titres dans la zone sûre."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 3,
-     "constat": "Le grand chiffre « 85'000 » est coupé à droite : le dernier zéro dépasse du bloc et est tronqué.",
-     "correction_demandee": "Réduire la taille du chiffre ou élargir son conteneur pour que « 85'000 » s'affiche en entier, avec une marge à droite, dans la zone x = 100 à 900."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 10,
-     "constat": "Dans la mention des sources, « Etat du Valais » n'a pas d'accent sur le « É » de « État ».",
-     "correction_demandee": "Corriger l'orthographe en « État du Valais » dans l'outro."
-    }
-   ],
-   "description_tiktok": "Le Grand-Saint-Bernard et le col du Lein sont fermés pour l'hiver. Pour l'Italie, le tunnel reste en principe la voie à suivre : vérifie la route avant de partir.\nSources : 24 heures, « Le col du Grand-Saint-Bernard ferme ses portes aux voitures jusqu'au printemps » ; Le Nouvelliste ; Commune de Saxon ; Etat du Valais\n#Valais #GrandSaintBernard #ColduLein #Saxon #Entremont",
-   "sources": [
-    {
-     "media": "24 heures",
-     "titre": "Le col du Grand-Saint-Bernard ferme ses portes aux voitures jusqu'au printemps",
-     "url": "https://www.24heures.ch/grand-saint-bernard-le-col-ferme-pour-lhiver-des-ce-jeudi-197379022669"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Valais central: le col du Lein fermé à Saxon jusqu'au printemps 2027",
-     "url": "https://www.24heures.ch/col-du-lein-la-route-de-saxon-fermee-jusquau-printemps-590561688083"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Grand-Saint-Bernard: la route ferme à la circulation pour l'hiver",
-     "url": "https://www.lenouvelliste.ch/valais/bas-valais/entremont-district/bourg-saint-pierre-commune/grand-saint-bernard/grand-saint-bernard-la-route-ferme-a-la-circulation-pour-lhiver-1520403"
-    },
-    {
-     "media": "Commune de Saxon",
-     "titre": "Fermeture hivernale – Col du Lein",
-     "url": "https://www.saxon.ch/"
-    },
-    {
-     "media": "Etat du Valais",
-     "titre": "Ouverture de la route du col du Grand-St-Bernard",
-     "url": "https://www.vs.ch/web/communication/w/ouverture-de-la-route-du-col-du-grand-st-bernard-2-476-m-2"
-    },
-    {
-     "media": "Tunnel du Grand-Saint-Bernard (exploitant)",
-     "titre": "Le Tunnel du Grand-Saint-Bernard",
-     "url": "https://letunnel.com/en/"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Intempéries: la route du Grand-Saint-Bernard fermée jusqu'à nouvel ordre",
-     "url": "https://www.24heures.ch/intemperies-la-route-du-grand-saint-bernard-fermee-jusqua-nouvel-ordre-763935870206"
-    },
-    {
-     "media": "TCS",
-     "titre": "Cols suisses : ouverture et météo",
-     "url": "https://www.tcs.ch/fr/tools/inforoute-situation-trafic/cols-en-suisse.php"
-    }
-   ],
-   "mp4": "out/col-du-lein-et-grand-saint-bernard-fermetures-pour/2026-11-06-soir-grand-saint-bernard-et-col-du-lein-fermes-pour-l-h.mp4",
-   "etat": "bloque",
-   "cout_usd": 0.754,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-06-soir-grand-saint-bernard-et-col-du-lein-fermes-pour-l-h/LePouls_2026-11-06-soir-grand-saint-bernard-et-col-du-lein-fermes-pour-l-h.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1xVM8udfo22J2B2-S6wz5DFVk2oKAyI73",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/9"
-  },
   {
    "id": "2026-11-07-jour-ski-verbier-et-glacier-3000-ouvrent",
    "titre": "Ski : Verbier et Glacier 3000 ouvrent",
@@ -2008,6 +1921,97 @@
      "correction_demandee": "Mettre le label « ouvre en novembre, en moyenne »."
     }
    ]
+  },
+  {
+   "id": "2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027",
+   "titre": "Monthey : se garer coûtera plus cher dès 2027",
+   "edition": "jour",
+   "decision": "BLOQUE",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "La valeur reste `1.5` dans les props de l'avantApres. La correction demandait un affichage « 1,50 » avec virgule. Le segment dit bien « 1,50 franc », mais le rendu de la valeur n'est pas encore vérifiable.",
+     "correction_demandee": "Vérifier au rendu que le grand libellé affiche « 1,50 » avec la virgule, et que l'unité « CHF par heure » ne met pas « francs » au pluriel."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "La ligne « Sources : Rhône FM, Watson, Radio Chablais, La Télé » peut laisser un mot orphelin en fin de ligne selon la largeur du cadre.",
+     "correction_demandee": "Vérifier au rendu qu'aucun mot n'est seul sur la deuxième ligne."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "La photo « Monthey parking » peut montrer une enseigne ou un panneau de parking. C'est mineur et non bloquant pour un sujet sur le stationnement.",
+     "correction_demandee": "Au choix de Jérémy : vérifier que la photo retenue est neutre et lisible."
+    },
+    {
+     "gravite": "bloquant",
+     "scene": 7,
+     "constat": "La scène barres affiche « 1 h » pour « Dès 2027 » alors que la donnée est 2 et que le sous-titre dit « à 2 heures ». La barre orange couvre environ 41 % de la largeur, alors que 2 h sur un max de 3 h devraient donner environ 67 %.",
+     "correction_demandee": "Afficher « 2 h » et régler la largeur de la barre « Dès 2027 » à 2/3 de la barre « Aujourd'hui »."
+    },
+    {
+     "gravite": "bloquant",
+     "scene": 5,
+     "constat": "La scène avant/après affiche une flèche vers le bas (↓) avec « +33 % ». La donnée indique fleche « haut » et sens « hausse » : la visuel montre une baisse alors que le texte annonce une hausse.",
+     "correction_demandee": "Remplacer la flèche ↓ par une flèche ↑ pour que le visuel corresponde à la hausse de 1,5 à 2 CHF."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Le titre « 50 CENTIMES / DE PLUS PAR / HEURE » laisse « HEURE » seul sur la dernière ligne (mot orphelin en fin de titre).",
+     "correction_demandee": "Reformuler ou recouper le titre pour éviter le mot seul, par exemple « DE PLUS / PAR HEURE » sur deux lignes."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin).",
+     "correction_demandee": "Réorganiser les lignes du titre (par exemple « ET LA DURÉE CHANGE / AUSSI ») pour éviter le mot seul."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le sous-titre « l'heure passe de 1,50 franc » laisse « franc » seul sur la deuxième ligne. L'espacement de « CHF par heure » dans les cartes est très serré.",
+     "correction_demandee": "Raccourcir le sous-titre sur une ligne ou accepter le retour ; vérifier l'espacement des libellés « CHF par heure »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "L'image prélevée du récapitulatif ne montre que l'item 1. Les items 2 (à 5,8 s) et 3 (à 9,1 s) ne sont pas vérifiables sur cette image.",
+     "correction_demandee": "Vérifier sur une image prélevée après 9,1 s que les trois items sont visibles et que le sous-titre correspond à la voix."
+    }
+   ],
+   "description_tiktok": "À Monthey, l'heure de parking augmente de 50 centimes dans la plupart des parkings dès le 1er janvier 2027. Ce qui change pour toi.\nSources : Rhône FM, Watson, Radio Chablais, La Télé\n#Valais #Monthey #Stationnement #Chablais",
+   "sources": [
+    {
+     "media": "Rhône FM",
+     "titre": "Monthey : de nouveaux tarifs de stationnement dès 2027",
+     "url": "https://www.rhonefm.ch/suisse/monthey--de-nouveaux-tarifs-de-stationnement-des-2027-1882097"
+    },
+    {
+     "media": "Watson",
+     "titre": "Se garer à Monthey coûtera plus cher dès 2027",
+     "url": "https://www.watson.ch/fr/suisse/valais/299872761-se-garer-a-monthey-coutera-plus-cher-des-2027"
+    },
+    {
+     "media": "Radio Chablais",
+     "titre": "Se garer à Monthey coûtera plus cher dès janvier",
+     "url": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
+    },
+    {
+     "media": "La Télé",
+     "titre": "Monthey : hausse de 50 centimes des tarifs de stationnement en 2027",
+     "url": "https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027"
+    }
+   ],
+   "mp4": "out/monthey-le-stationnement-plus-cher-des-2027/2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp4",
+   "etat": "bloque",
+   "cout_usd": 0.7389,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027/LePouls_2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp4",
+   "lien_drive": null,
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/27"
   }
  ]
 }
