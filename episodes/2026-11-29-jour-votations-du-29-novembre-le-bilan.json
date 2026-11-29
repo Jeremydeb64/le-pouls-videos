@@ -1,0 +1,541 @@
+{
+ "id": "2026-11-29-jour-votations-du-29-novembre-le-bilan",
+ "rubrique": "VOTATION",
+ "ambiance": "sobre",
+ "voice": "voix-2026-11-29-jour-votations-du-29-novembre-le-bilan.mp3",
+ "duration": 72.44,
+ "captions": [
+  [
+   0.12,
+   1.18,
+   "Deux oui, deux non :"
+  ],
+  [
+   1.52,
+   2.42,
+   "les Suisses ont tranché."
+  ],
+  [
+   3.32,
+   4.16,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   4.38,
+   4.86,
+   "et aujourd'hui,"
+  ],
+  [
+   4.94,
+   6.26,
+   "je fais le point avec Arthur."
+  ],
+  [
+   6.5,
+   7,
+   "Premier non :"
+  ],
+  [
+   7.34,
+   8.26,
+   "la hausse de la TVA"
+  ],
+  [
+   8.34,
+   9.64,
+   "pour la 13e rente AVS."
+  ],
+  [
+   9.96,
+   11.52,
+   "Environ 55 % de non,"
+  ],
+  [
+   11.62,
+   13.14,
+   "selon les projections de la SSR."
+  ],
+  [
+   13.34,
+   14.5,
+   "Concrètement, la TVA"
+  ],
+  [
+   14.58,
+   14.88,
+   "reste à 8,1 %."
+  ],
+  [
+   16.22,
+   17.8,
+   "La 13e rente sera bien versée,"
+  ],
+  [
+   18,
+   19.36,
+   "mais son financement reste à trouver."
+  ],
+  [
+   19.66,
+   20.12,
+   "Deuxième non :"
+  ],
+  [
+   20.4,
+   21.46,
+   "l'initiative du Centre"
+  ],
+  [
+   21.54,
+   22.88,
+   "sur l'impôt des couples mariés."
+  ],
+  [
+   23.2,
+   24.18,
+   "Près de 6 votants sur 10"
+  ],
+  [
+   24.48,
+   25.06,
+   "la refusent."
+  ],
+  [
+   25.38,
+   26.36,
+   "L'imposition individuelle,"
+  ],
+  [
+   26.5,
+   27.28,
+   "acceptée en mars,"
+  ],
+  [
+   27.34,
+   28.28,
+   "n'est pas remise en cause."
+  ],
+  [
+   28.48,
+   29.14,
+   "Mais place aux oui !"
+  ],
+  [
+   29.44,
+   30.94,
+   "Le matériel de guerre passe,"
+  ],
+  [
+   31.04,
+   31.7,
+   "avec environ 54 %."
+  ],
+  [
+   32.98,
+   34.82,
+   "La Suisse pourra exporter plus facilement"
+  ],
+  [
+   34.86,
+   36.04,
+   "vers des pays partenaires,"
+  ],
+  [
+   36.1,
+   37.44,
+   "comme ceux de l'Union européenne."
+  ],
+  [
+   37.72,
+   38.92,
+   "Les feux d'artifice bruyants"
+  ],
+  [
+   38.98,
+   40.34,
+   "seront interdits aux particuliers."
+  ],
+  [
+   40.74,
+   41.74,
+   "Le oui atteint environ"
+  ],
+  [
+   41.74,
+   43.34,
+   "60 %."
+  ],
+  [
+   43.34,
+   44.24,
+   "Exceptions pour les grands événements,"
+  ],
+  [
+   44.3,
+   45.08,
+   "comme le 1er Août."
+  ],
+  [
+   45.32,
+   45.74,
+   "Et en Valais ?"
+  ],
+  [
+   46.12,
+   47.62,
+   "Selon les résultats provisoires,"
+  ],
+  [
+   47.8,
+   49.22,
+   "le salaire minimum est refusé,"
+  ],
+  [
+   49.44,
+   50.34,
+   "mais de justesse."
+  ],
+  [
+   50.58,
+   50.64,
+   "En 2014,"
+  ],
+  [
+   51.68,
+   52.48,
+   "le non dépassait 80 %."
+  ],
+  [
+   53.62,
+   55.2,
+   "L'aéroport de Sion est accepté."
+  ],
+  [
+   55.42,
+   56.86,
+   "Il sera géré par une société"
+  ],
+  [
+   56.92,
+   58.7,
+   "détenue en majorité par le public."
+  ],
+  [
+   58.92,
+   59.46,
+   "À retenir :"
+  ],
+  [
+   59.68,
+   60.92,
+   "1, la TVA ne change pas."
+  ],
+  [
+   61.36,
+   62.92,
+   "2, armes plus faciles à exporter,"
+  ],
+  [
+   63.06,
+   64.12,
+   "feux d'artifice limités."
+  ],
+  [
+   64.52,
+   65.36,
+   "3, en Valais,"
+  ],
+  [
+   65.62,
+   66.54,
+   "non au salaire minimum,"
+  ],
+  [
+   66.74,
+   67.64,
+   "oui à l'aéroport."
+  ],
+  [
+   67.92,
+   68.5,
+   "C'était Lucie…"
+  ],
+  [
+   68.66,
+   69.42,
+   "…et Arthur, pour Le Pouls."
+  ],
+  [
+   69.82,
+   70.64,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "ballot",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Votations du 29 novembre",
+    "date": "29 novembre 2026",
+    "niveau": "fédéral",
+    "question": "Quatre objets, quatre réponses"
+   },
+   "to": 6.4
+  },
+  {
+   "type": "photoRonde",
+   "from": 6.4,
+   "theme": "green",
+   "props": {
+    "recherche": "Swiss franc banknotes",
+    "kicker": "13e rente AVS",
+    "title": "Hausse de *TVA*: non",
+    "legende": "Financement refusé",
+    "src": "photo-2026-11-29-jour-votations-du-29-novembre-le-bilan-1.jpg",
+    "credit": "Photo : Allain22 / Wikimedia Commons, Public domain"
+   },
+   "to": 9.86
+  },
+  {
+   "type": "statement",
+   "from": 9.86,
+   "theme": "green",
+   "props": {
+    "kicker": "Hausse de TVA, projection SSR",
+    "text": "*55 %* de non"
+   },
+   "to": 13.24
+  },
+  {
+   "type": "barres",
+   "from": 13.24,
+   "theme": "green",
+   "props": {
+    "kicker": "Taux normal de la TVA",
+    "unite": "%",
+    "note": "Hausse refusée : +0,4 point",
+    "items": [
+     {
+      "label": "Taux gardé",
+      "value": 8.1,
+      "at": 1.34,
+      "accent": true
+     },
+     {
+      "label": "Taux refusé",
+      "value": 8.5,
+      "at": 1.34
+     }
+    ]
+   },
+   "to": 19.56
+  },
+  {
+   "type": "photoRonde",
+   "from": 19.56,
+   "theme": "green",
+   "props": {
+    "recherche": "Wedding rings",
+    "kicker": "Initiative du Centre",
+    "title": "Couples mariés: *non*",
+    "legende": "Initiative refusée",
+    "src": "photo-2026-11-29-jour-votations-du-29-novembre-le-bilan-4.jpg",
+    "credit": "Photo : Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 23.1
+  },
+  {
+   "type": "barres",
+   "from": 23.1,
+   "theme": "green",
+   "props": {
+    "kicker": "Initiative du Centre, projection SSR",
+    "unite": "%",
+    "note": "L'impôt individuel, voté en mars, reste en place",
+    "items": [
+     {
+      "label": "Non",
+      "value": 59,
+      "at": 0.1,
+      "accent": true
+     },
+     {
+      "label": "Oui",
+      "value": 41,
+      "at": 0.1
+     }
+    ]
+   },
+   "to": 28.38
+  },
+  {
+   "type": "photoRonde",
+   "from": 28.38,
+   "theme": "green",
+   "props": {
+    "recherche": "Mowag Piranha",
+    "kicker": "Loi acceptée",
+    "title": "Matériel de guerre: *oui*",
+    "legende": "Environ 54 % de oui",
+    "src": "photo-2026-11-29-jour-votations-du-29-novembre-le-bilan-6.jpg",
+    "credit": "Photo : Kobel / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "to": 37.62
+  },
+  {
+   "type": "photoRonde",
+   "from": 37.62,
+   "theme": "green",
+   "props": {
+    "recherche": "Fireworks Switzerland",
+    "kicker": "Initiative acceptée",
+    "title": "Feux d'artifice: *oui*",
+    "legende": "Environ 60 % de oui",
+    "src": "photo-2026-11-29-jour-votations-du-29-novembre-le-bilan-7.jpg",
+    "credit": "Photo : Philippe Moret / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 45.22
+  },
+  {
+   "type": "carte",
+   "from": 45.22,
+   "theme": "green",
+   "props": {
+    "kicker": "Salaire minimum: non, de justesse",
+    "communes": [
+     "Sion"
+    ],
+    "titre": "Valais"
+   },
+   "to": 50.48
+  },
+  {
+   "type": "statement",
+   "from": 50.48,
+   "theme": "green",
+   "props": {
+    "kicker": "Salaire minimum",
+    "text": "En 2014 : plus de *80 %* de non"
+   },
+   "to": 53.52
+  },
+  {
+   "type": "photoRonde",
+   "from": 53.52,
+   "theme": "green",
+   "props": {
+    "recherche": "Sion Airport",
+    "kicker": "Votation cantonale",
+    "title": "Aéroport de Sion: *oui*",
+    "legende": "Société majoritairement publique",
+    "src": "photo-2026-11-29-jour-votations-du-29-novembre-le-bilan-10.jpg",
+    "credit": "Photo : Carsten Steger / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 58.82
+  },
+  {
+   "type": "recap",
+   "from": 58.82,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "La TVA ne change pas",
+      "at": 0.86
+     },
+     {
+      "n": 2,
+      "label": "Armes exportées, feux limités",
+      "at": 2.54
+     },
+     {
+      "n": 3,
+      "label": "Valais: salaire non, aéroport oui",
+      "at": 5.7
+     }
+    ]
+   },
+   "to": 67.82
+  },
+  {
+   "type": "outro",
+   "from": 67.82,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : RTS, Le Temps, Le Matin"
+   },
+   "to": 72.44
+  }
+ ],
+ "meta": {
+  "presentateur": "duo",
+  "sources": [
+   {
+    "media": "RTS",
+    "titre": "Non au financement de la 13e rente AVS par la TVA et oui à la loi sur le matériel de guerre, selon la deuxième projection SSR",
+    "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "media": "Le Temps",
+    "titre": "En direct : les votations fédérales et élections",
+    "url": "https://www.letemps.ch/suisse/en-direct-les-votations-federales-et-elections-resultats-et-analyses"
+   },
+   {
+    "media": "Le Matin",
+    "titre": "Valais : le salaire minimum serait rejeté, mais de peu",
+    "url": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Hausse de la TVA pour la 13e rente AVS refusée à environ 55 % (projection SSR, marge d'erreur de 2 points)",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "La TVA ne passe pas de 8,1 à 8,5 % (hausse de 0,4 point refusée)",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Le versement de la 13e rente AVS en décembre n'est pas remis en cause : seul son financement était soumis au vote",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Initiative du Centre sur l'imposition des couples mariés refusée à environ 59 % (projection SSR)",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Imposition individuelle acceptée en votation le 8 mars 2026",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Loi sur le matériel de guerre acceptée à environ 54 % (3e projection SSR, les sources varient de 54 à 56 %) : exportations facilitées vers les pays de l'UE et de l'AELE et quelques autres pays partenaires, droit de veto du Conseil fédéral sur la réexportation",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Initiative sur les feux d'artifice acceptée à environ 60 % (3e projection SSR) : vise à interdire la vente et l'utilisation des pièces d'artifice qui causent du bruit, exceptions pour les grands événements comme le 1er Août",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+   },
+   {
+    "fait": "Valais : salaire minimum refusé de justesse selon les résultats provisoires (113 communes sur 122 : environ 52,7 % de non)",
+    "source": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
+   },
+   {
+    "fait": "Une proposition similaire sur le salaire minimum avait été balayée par plus de 80 % des votants en 2014",
+    "source": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
+   },
+   {
+    "fait": "Valais : loi sur l'aéroport de Sion acceptée à environ 57 % (113 communes sur 122)",
+    "source": "https://www.letemps.ch/suisse/en-direct-les-votations-federales-et-elections-resultats-et-analyses"
+   },
+   {
+    "fait": "Aéroport de Sion : société d'exploitation détenue majoritairement par les collectivités publiques (Canton au moins 34 %, Ville de Sion 20 %)",
+    "source": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
+   }
+  ],
+  "sensible": false
+ }
+}

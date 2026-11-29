@@ -1,48 +1,6 @@
 [
  {
   "date": "jeudi, 12 novembre 2026",
-  "gravite": "bloquant",
-  "type": "recap",
-  "constat": "Le libellé « VOTATION » chevauche la pastille « APRÈS LE 29 NOVEMBRE » et l'icône du logo."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "bloquant",
-  "type": "recap",
-  "constat": "Le titre de la carte « SI LE OUI L'EMPORTE » est coupé à droite : le E final de « L'EMPORTE » sort de la carte."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Sur l'image prélevée, la colonne « Si le non l'emporte » est vide alors que la colonne « Si le oui » est remplie : traitement graphique asymétrique entre les deux camps."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Le titre « Val de Bagnes, Nendaz » est suivi du sous-titre « Bagnes et Nendaz » : redondance. « Nendaz » reste seul en deuxième ligne du titre."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "versus",
-  "constat": "Le titre « Sécheresse et respect » est illustré par une photo de chalet enneigé : l'image n'illustre pas le thème annoncé."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Animaux ou tradition » (prévu à 4,76 s) n'apparaît pas sur cette image."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "chrono",
-  "constat": "Sur la première image (t≈0), le compteur affiche « 11 jours » et le titre « Les feux d'artifice bruyants » alors que la scène attend « 17 » et « Les feux d'artifice passent au vote. ». Incohérence visible au démarrage de la vidéo."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
   "gravite": "important",
   "type": "photo",
   "constat": "Le titre « LES FEUX BRUYANTS » est suivi du sous-titre « bruyants pour les particuliers. » : répétition du mot-clé, et les deux lignes se touchent visuellement."
@@ -358,5 +316,47 @@
   "gravite": "important",
   "type": "barres",
   "constat": "Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin)."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Scène photoRonde « Matériel de guerre » (28,38 s à 37,62 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Scène statement « En 2014 : plus de 80 % de non » : le « % » est détaché du « 80 » et passe seul en début de troisième ligne."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Titre « HAUSSE DE TVA: / NON » : « NON » reste seul sur la deuxième ligne (mot orphelin en fin de titre)."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Titre « MATÉRIEL DE GUERRE: / OUI » : « OUI » reste seul sur la deuxième ligne (mot orphelin)."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Titre « FEUX D'ARTIFICE: / OUI » : « OUI » seul sur la deuxième ligne (mot orphelin)."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Pastille « INITIATIVE DU CENTRE, PROJECTION SSR » : « SSR » seul sur la deuxième ligne (mot orphelin)."
+ },
+ {
+  "date": "dimanche, 29 novembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Pastille « SALAIRE MINIMUM: NON, DE JUSTESSE » : « JUSTESSE » seul sur la deuxième ligne (mot orphelin)."
  }
 ]

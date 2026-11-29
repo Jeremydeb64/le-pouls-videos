@@ -2509,6 +2509,116 @@
    "unite": "tokens",
    "usd": 0.0046,
    "execution": "édition jour 2026-11-28"
+  },
+  {
+   "date": "2026-11-29T13:06:53.627Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19937,
+   "unite": "tokens",
+   "usd": 0.0031,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:09:05.291Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 90356,
+   "unite": "tokens",
+   "usd": 0.3442,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:09:05.291Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:09:56.430Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 45504,
+   "unite": "tokens",
+   "usd": 0.1463,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:09:56.430Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:12:00.807Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 164140,
+   "unite": "tokens",
+   "usd": 0.4825,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:12:00.807Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:12:14.653Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 16951,
+   "unite": "tokens",
+   "usd": 0.003,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:12:37.637Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "elevenlabs",
+   "operation": "dialogue",
+   "quantite": 635,
+   "unite": "crédits",
+   "usd": 0.0508,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:12:42.533Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 71,
+   "unite": "secondes",
+   "usd": 0.0043,
+   "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-29T13:14:26.879Z",
+   "contexte": "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 24401,
+   "unite": "tokens",
+   "usd": 0.0055,
+   "execution": "édition jour 2026-11-29"
   }
  ],
  "executions": [
@@ -2786,6 +2896,11 @@
    "date": "2026-11-29T01:31:27.211Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-11-29T13:14:26.884Z",
+   "etiquette": "édition jour 2026-11-29",
+   "usd": 1.0997
   }
  ],
  "par_jour": {
@@ -2884,14 +2999,20 @@
    "elevenlabs": 0.0481,
    "higgsfield": 0,
    "total": 1.5727
+  },
+  "2026-11-29": {
+   "anthropic": 1.0446,
+   "elevenlabs": 0.0551,
+   "higgsfield": 0,
+   "total": 1.0997
   }
  },
  "par_mois": {
   "2026-11": {
-   "anthropic": 16.4463,
-   "elevenlabs": 1.3202,
+   "anthropic": 17.4909,
+   "elevenlabs": 1.3753,
    "higgsfield": 0,
-   "total": 17.7665
+   "total": 18.8662
   }
  },
  "par_video": {
@@ -2920,22 +3041,23 @@
   "2026-11-18-jour-imposition-des-couples-maries-ce-qui-se-vote-le-29": 0.9968,
   "2026-11-19-jour-crue-de-2024-a-sierre-elle-aurait-pu-etre-evitee": 0.9267,
   "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre": 0.8114,
-  "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389
+  "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389,
+  "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966
  },
  "soldes": {
-  "date": "2026-11-29T01:31:27.454Z",
+  "date": "2026-11-29T13:14:26.895Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 110235,
+   "credits_utilises": 110892,
    "credits_mois": 131000,
-   "credits_restants": 20765,
+   "credits_restants": 20108,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -1.5063,
+   "credit_estime_restant_usd": -2.5509,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-29T01:31:28.889Z"
+ "maj": "2026-11-29T13:14:28.125Z"
 }

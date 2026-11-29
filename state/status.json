@@ -1,123 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "veilleur",
-   "texte": "70 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T23:00:26.807Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 26588 crédits restants ce mois-ci.",
-   "t": "2026-11-24T23:14:49.333Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T23:14:49.335Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "270 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T23:14:57.269Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 26588 crédits restants ce mois-ci.",
-   "t": "2026-11-24T23:30:36.403Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-24T23:30:36.405Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "268 articles lus, je regroupe par sujet.",
-   "t": "2026-11-24T23:30:45.327Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-25T13:05:12.139Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-25T13:05:12.142Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "248 articles lus, je regroupe par sujet.",
-   "t": "2026-11-25T13:05:20.565Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-25T22:23:02.451Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-25T22:23:02.453Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "249 articles lus, je regroupe par sujet.",
-   "t": "2026-11-25T22:23:11.132Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-25T22:43:03.291Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-25T22:43:03.295Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-11-25T22:43:11.946Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-25T23:08:50.753Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-25T23:08:50.757Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-11-25T23:08:58.866Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-26T13:05:05.183Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-26T13:05:05.187Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "228 articles lus, je regroupe par sujet.",
-   "t": "2026-11-26T13:05:12.867Z"
-  },
   {
    "agent": "systeme",
    "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
@@ -407,90 +297,120 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-11-28T20:59:20.968Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 20765 crédits restants ce mois-ci.",
+   "t": "2026-11-29T13:05:07.835Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-11-29T13:05:07.838Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "50 articles lus, je regroupe par sujet.",
+   "t": "2026-11-29T13:06:40.887Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Votations du 29 novembre : ce qui passe et ce qui tombe ». Quatre objets fédéraux tranchés ce matin, avec des projections concordantes de la SSR et de DemoSquare, et des résultats détaillés par canton et commune déjà publiés.",
+   "t": "2026-11-29T13:06:53.628Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Suisse.",
+   "t": "2026-11-29T13:06:53.633Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-29T13:09:05.295Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits globalement corrects et ton neutre : les non et les oui sont traités de la même façon, sans recommandation. Quatre points à reprendre. 1) La scène barres affiche matériel de guerre et feux d'artifice pendant que la voix parle encore de la TVA. Remplace-la par des chiffres calés sur la voix : « 55 % de non » pour la TVA, « 59 % de non » pour les couples. 2) Affiche des pourcentages de non pour les non, pas des pourcentages de oui. 3) Mets « environ » devant 61 % et 54 %, et dis « selon les projections ». Mets à jour les chiffres avant 17 h 30. 4) Source la phrase sur les pièces bruyantes que les particuliers ne pourront plus acheter. Recale aussi les `at` de la frise sur les couples mariés, et ajoute Le Matin dans les sources.",
+   "t": "2026-11-29T13:09:56.430Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-11-29T13:09:56.433Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-29T13:12:00.809Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : scène barres déplacée, « Part de oui » supprimé, chiffres « environ » et sources mises à jour, frise recalée, Le Matin ajouté dans les sources et l'outro. Il reste trois remarques mineures facultatives (formulation de l'interdiction des feux d'artifice, nuance sur l'exportation, vérification finale des résultats valaisans avant publication).",
+   "t": "2026-11-29T13:12:14.654Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le dialogue à Lucie et Arthur.",
+   "t": "2026-11-29T13:12:14.656Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 27 mots d'écart entre le texte et la voix.",
+   "t": "2026-11-29T13:12:42.539Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Allain22 / Wikimedia Commons, Public domain.",
+   "t": "2026-11-29T13:12:43.228Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Petar Milošević / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-29T13:12:43.954Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Kobel / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-11-29T13:12:44.794Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Philippe Moret / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-29T13:12:45.801Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Carsten Steger / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-29T13:12:47.193Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-11-29T13:12:47.196Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-11-29T13:13:50.128Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Côté visuel, il manque surtout le sous-titre sur la scène « Matériel de guerre » et il faut corriger plusieurs mots seuls en fin de titre ou de pastille (« NON », « OUI », « SSR », « JUSTESSE »). Le « % » de « 80 % » doit rester avec son chiffre. Une fois ces points réglés, on repasse en OK.",
+   "t": "2026-11-29T13:14:26.880Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.10 $ (Claude + ElevenLabs).",
+   "t": "2026-11-29T13:14:28.129Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-11-29T13:14:28.132Z"
   }
  ],
- "maj": "2026-11-28T20:59:30.140Z",
+ "maj": "2026-11-29T13:14:46.001Z",
  "episodes": [
-  {
-   "id": "2026-11-07-jour-ski-verbier-et-glacier-3000-ouvrent",
-   "titre": "Ski : Verbier et Glacier 3000 ouvrent",
-   "edition": "jour",
-   "decision": "BLOQUE",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Le cadrage « Après Zermatt et Saas-Fee, deux autres domaines lancent leur saison » ne précise pas « de Suisse romande », demandé dans la correction. Engelberg et Diavolezza sont aussi ouverts, donc « deux autres » peut paraître exhaustif.",
-     "correction_demandee": "Ajouter « de Suisse romande » à la voix (seg 7) et au texte de la scène 1, par exemple : « Après Zermatt et Saas-Fee, deux autres domaines de Suisse romande lancent leur saison. »"
-    },
-    {
-     "gravite": "mineur",
-     "scene": 3,
-     "constat": "Les scènes photoRonde (seg 12 et 38) et photo (seg 18) n'ont pas de champ de crédit dans leurs props. La correction demandait de signaler le crédit (auteur et licence ou photothèque).",
-     "correction_demandee": "Ajouter un champ « credit » (auteur + licence ou photothèque) dans les props de ces trois scènes. Aucune photo de presse ni image de Verbier4Vallées ou de Glacier 3000 ne doit être utilisée. Vérification finale en phase image."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 4,
-     "constat": "Le texte de la photo de la gondole est coupé par le bord droit de l'écran (« SWISS WATC… » et le logo « TISSOT » sont tronqués). Ce texte déborde de la zone sûre et le logo de marque tiers n'est pas issu de la bibliothèque validée.",
-     "correction_demandee": "Recadrer la photo pour retirer la cabine et son logo (ou choisir une autre photo sous licence libre sans logo visible) et garder le crédit visible. Vérifier qu'aucun texte n'est coupé."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Faute d'accord : « 1 pistes » s'affiche sous Verbier.",
-     "correction_demandee": "Remplacer par « 1 piste » (le singulier est nécessaire pour la valeur 1)."
-    },
-    {
-     "gravite": "important",
-     "scene": 0,
-     "constat": "Les scènes de thème « paper » (0, 2, 4, 6, 8, 10) sont rendues sur fond vert très foncé. Aucun fond crème #F5F2EA n'apparaît, donc l'alternance papier / vert n'est pas respectée visuellement.",
-     "correction_demandee": "Appliquer le fond crème #F5F2EA aux scènes papier et adapter les couleurs de texte (encre #111A19 ou vert profond sur crème ; pas de sauge ni d'ocre sur crème)."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "La scène « Le lac des Vaux » dure 8,5 s sans sous-titre visible sur les images contrôlées. Une absence de voix de plus d'une seconde n'est pas exclue.",
-     "correction_demandee": "Vérifier la piste audio. Si la voix est silencieuse plus d'une seconde, ajouter le sous-titre correspondant ou raccourcir la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Le crédit de la photo de la station (scène 8) et celui de la photo Glacier 3000 (scène 4) se trouvent en bordure de la zone de sécurité interface (y > 1450 en coordonnées 1080×1920).",
-     "correction_demandee": "Remonter légèrement les crédits pour qu'ils restent dans la zone sûre, tout en restant visibles."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "L'ocre est utilisé très largement (kickers, titres, barres, accents), ce qui dépasse un usage « ponctuel ».",
-     "correction_demandee": "Limiter l'ocre à un mot ou une barre par scène pour rester dans l'esprit de la charte."
-    }
-   ],
-   "description_tiktok": "Verbier et Glacier 3000 ouvrent leurs pistes ce week-end : on fait le point.\nSources : Canal9, « Ski: les premières descentes possibles dès ce week-end dans le Valais romand » ; 24heures ; Blick\n#Valais #Verbier #Ski #Glacier3000",
-   "sources": [
-    {
-     "media": "Canal9",
-     "titre": "Ski: les premières descentes possibles dès ce week-end dans le Valais romand",
-     "url": "https://canal9.ch/fr/ski-les-premieres-descentes-possibles-des-ce-week-end-dans-le-valais-romand/"
-    },
-    {
-     "media": "24heures",
-     "titre": "Ski: des domaines skiables rouvrent ce week-end",
-     "url": "https://www.24heures.ch/ski-des-domaine-skiables-rouvrent-ce-week-end-476875815128"
-    },
-    {
-     "media": "Blick",
-     "titre": "Ski: Après Zermatt et Saas-Fee, Glacier 3000 ouvre ses pistes",
-     "url": "https://www.blick.ch/fr/suisse/romande/apres-zermatt-et-saas-fee-glacier-3000-ouvre-ses-pistes/vhhx6h8"
-    }
-   ],
-   "mp4": "out/ski-en-valais-romand-les-premieres-pistes-ouvrent-/2026-11-07-jour-ski-verbier-et-glacier-3000-ouvrent.mp4",
-   "etat": "bloque",
-   "cout_usd": 0.6905,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-07-jour-ski-verbier-et-glacier-3000-ouvrent/LePouls_2026-11-07-jour-ski-verbier-et-glacier-3000-ouvrent.mp4",
-   "lien_drive": null,
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/10"
-  },
   {
    "id": "2026-11-08-jour-crans-montana-qui-recoit-l-aide-d-urgence",
    "titre": "Crans-Montana : qui reçoit l'aide d'urgence",
@@ -2012,6 +1932,116 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027/LePouls_2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp4",
    "lien_drive": null,
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/27"
+  },
+  {
+   "id": "2026-11-29-jour-votations-du-29-novembre-le-bilan",
+   "titre": "Votations du 29 novembre : le bilan",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "La voix dit « Les feux d'artifice bruyants seront interdits aux particuliers ». Le fait sourcé dit que l'initiative « vise à interdire » la vente et l'utilisation des pièces bruyantes, avec exceptions. La formulation au futur certain est un peu plus forte que la source.",
+     "correction_demandee": "Optionnel : « Les feux d'artifice bruyants seront limités pour les particuliers » ou « L'initiative vise à interdire les feux d'artifice bruyants aux particuliers »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Le droit de veto du Conseil fédéral sur la réexportation n'est pas mentionné dans la voix. La photo du Piranha est illustrative et non trompeuse.",
+     "correction_demandee": "Optionnel : ajouter « sous conditions » à la phrase sur les pays partenaires."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "Les résultats valaisans (salaire minimum refusé, aéroport accepté) reposent sur des chiffres provisoires. Le lien Le Temps pointe vers une page en direct difficile à vérifier. Le fait sur l'aéroport vient de Le Matin.",
+     "correction_demandee": "Recontrôler les résultats sur une source officielle (État du Valais) ou une seconde source juste avant la publication à 17 h 30, et garder « provisoires » dans la voix."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Scène photoRonde « Matériel de guerre » (28,38 s à 37,62 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier la couverture sous-titres sur toute la durée de la scène et ajouter le sous-titre manquant."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Scène statement « En 2014 : plus de 80 % de non » : le « % » est détaché du « 80 » et passe seul en début de troisième ligne.",
+     "correction_demandee": "Garder « 80 % » sur la même ligne (espace insécable), par exemple « EN 2014 : / PLUS DE 80 % / DE NON »."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Titre « HAUSSE DE TVA: / NON » : « NON » reste seul sur la deuxième ligne (mot orphelin en fin de titre).",
+     "correction_demandee": "Reformuler ou recadrer le titre pour éviter le mot seul sur la dernière ligne, par exemple « Hausse de TVA : non » sur deux lignes équilibrées."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Titre « MATÉRIEL DE GUERRE: / OUI » : « OUI » reste seul sur la deuxième ligne (mot orphelin).",
+     "correction_demandee": "Équilibrer les lignes du titre (par exemple « Matériel de guerre : oui » avec retour à la ligne avant « de guerre »)."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Titre « FEUX D'ARTIFICE: / OUI » : « OUI » seul sur la deuxième ligne (mot orphelin).",
+     "correction_demandee": "Équilibrer les lignes du titre ou raccourcir pour tenir sur une ligne."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Pastille « INITIATIVE DU CENTRE, PROJECTION SSR » : « SSR » seul sur la deuxième ligne (mot orphelin).",
+     "correction_demandee": "Raccourcir la pastille (par exemple « Initiative du Centre, sondage SSR ») ou l'élargir pour tenir sur une ligne."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Pastille « SALAIRE MINIMUM: NON, DE JUSTESSE » : « JUSTESSE » seul sur la deuxième ligne (mot orphelin).",
+     "correction_demandee": "Raccourcir la pastille (par exemple « Salaire minimum : non de justesse ») pour tenir sur une ligne ou équilibrer les deux lignes."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Pastille « VOTATIONS DU 29 NOVEMBRE » répétée par la date « 29 NOVEMBRE 2026 » juste en dessous : redondance visible.",
+     "correction_demandee": "Remplacer la pastille par une formulation différente (par exemple « Votation fédérale ») ou supprimer la répétition."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "Deux-points collés au mot (« TVA: », « GUERRE: », « ARTIFICE: », « MARIÉS: », « SION: ») alors que la scène statement utilise « 2014 : » avec espace : typographie incohérente.",
+     "correction_demandee": "Harmoniser la typographie des deux-points dans toutes les scènes (espace avant le deux-points, comme « 2014 : »)."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles ; l'item 3 « Valais: salaire non, aéroport oui » (prévu à 5,7 s) n'apparaît pas.",
+     "correction_demandee": "Vérifier sur une image postérieure à 5,7 s que l'item 3 est bien affiché."
+    }
+   ],
+   "description_tiktok": "Deux oui, deux non : le bilan des votations du 29 novembre, et ce que ça change pour toi. Chiffres : projections SSR, résultats valaisans provisoires.\nSources : RTS, Le Temps, Le Matin\n#Votations #Suisse #Valais #AVS #FeuxDArtifice",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Non au financement de la 13e rente AVS par la TVA et oui à la loi sur le matériel de guerre, selon la deuxième projection SSR",
+     "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+    },
+    {
+     "media": "Le Temps",
+     "titre": "En direct : les votations fédérales et élections",
+     "url": "https://www.letemps.ch/suisse/en-direct-les-votations-federales-et-elections-resultats-et-analyses"
+    },
+    {
+     "media": "Le Matin",
+     "titre": "Valais : le salaire minimum serait rejeté, mais de peu",
+     "url": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
+    }
+   ],
+   "mp4": "out/votations-du-29-novembre-ce-qui-passe-et-ce-qui-to/2026-11-29-jour-votations-du-29-novembre-le-bilan.mp4",
+   "etat": "a_valider",
+   "cout_usd": 1.0966,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-29-jour-votations-du-29-novembre-le-bilan/LePouls_2026-11-29-jour-votations-du-29-novembre-le-bilan.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1JX_WG5jvDsWca_Xibpa3_HlrDWIxWPYW",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/28"
   }
  ]
 }
