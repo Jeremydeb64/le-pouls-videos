@@ -2781,6 +2781,11 @@
    "date": "2026-11-28T20:59:19.021Z",
    "etiquette": "édition jour 2026-11-28",
    "usd": 0.7502
+  },
+  {
+   "date": "2026-11-29T01:31:27.211Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -2918,7 +2923,7 @@
   "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389
  },
  "soldes": {
-  "date": "2026-11-28T20:59:19.039Z",
+  "date": "2026-11-29T01:31:27.454Z",
   "elevenlabs": {
    "plan": "creator",
    "credits_utilises": 110235,
@@ -2932,5 +2937,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-28T20:59:20.959Z"
+ "maj": "2026-11-29T01:31:28.889Z"
 }
