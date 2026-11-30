@@ -2619,6 +2619,126 @@
    "unite": "tokens",
    "usd": 0.0055,
    "execution": "édition jour 2026-11-29"
+  },
+  {
+   "date": "2026-11-30T13:05:30.065Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95409,
+   "unite": "tokens",
+   "usd": 0.0111,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:07:10.367Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 109649,
+   "unite": "tokens",
+   "usd": 0.3465,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:07:10.367Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:07:56.001Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 20195,
+   "unite": "tokens",
+   "usd": 0.0912,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:10:05.045Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 137146,
+   "unite": "tokens",
+   "usd": 0.4373,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:10:05.045Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:10:16.088Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15533,
+   "unite": "tokens",
+   "usd": 0.0025,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:10:40.501Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "elevenlabs",
+   "operation": "dialogue",
+   "quantite": 634,
+   "unite": "crédits",
+   "usd": 0.0507,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:10:44.682Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 72,
+   "unite": "secondes",
+   "usd": 0.0044,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:12:18.064Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 22757,
+   "unite": "tokens",
+   "usd": 0.0047,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:12:23.587Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 12491,
+   "unite": "tokens",
+   "usd": 0.0308,
+   "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-11-30T13:13:43.332Z",
+   "contexte": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 21146,
+   "unite": "tokens",
+   "usd": 0.0039,
+   "execution": "édition jour 2026-11-30"
   }
  ],
  "executions": [
@@ -2906,6 +3026,11 @@
    "date": "2026-11-30T02:07:51.562Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-11-30T13:13:43.337Z",
+   "etiquette": "édition jour 2026-11-30",
+   "usd": 1.0431
   }
  ],
  "par_jour": {
@@ -3010,14 +3135,20 @@
    "elevenlabs": 0.0551,
    "higgsfield": 0,
    "total": 1.0997
+  },
+  "2026-11-30": {
+   "anthropic": 0.988,
+   "elevenlabs": 0.0551,
+   "higgsfield": 0,
+   "total": 1.0431
   }
  },
  "par_mois": {
   "2026-11": {
-   "anthropic": 17.4909,
-   "elevenlabs": 1.3753,
+   "anthropic": 18.4789,
+   "elevenlabs": 1.4304,
    "higgsfield": 0,
-   "total": 18.8662
+   "total": 19.9093
   }
  },
  "par_video": {
@@ -3047,22 +3178,23 @@
   "2026-11-19-jour-crue-de-2024-a-sierre-elle-aurait-pu-etre-evitee": 0.9267,
   "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre": 0.8114,
   "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389,
-  "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966
+  "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966,
+  "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032
  },
  "soldes": {
-  "date": "2026-11-30T02:07:51.616Z",
+  "date": "2026-11-30T13:13:43.347Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 110892,
+   "credits_utilises": 111548,
    "credits_mois": 131000,
-   "credits_restants": 20108,
+   "credits_restants": 19452,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -2.5509,
+   "credit_estime_restant_usd": -3.5389,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-30T02:07:52.934Z"
+ "maj": "2026-11-30T13:13:44.660Z"
 }

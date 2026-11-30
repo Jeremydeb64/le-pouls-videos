@@ -1,143 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
+  "scenariste": "travaille",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-26T22:14:20.316Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-26T22:14:20.319Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "70 articles lus, je regroupe par sujet.",
-   "t": "2026-11-26T22:15:41.583Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-26T22:33:46.755Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-26T22:33:46.758Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "267 articles lus, je regroupe par sujet.",
-   "t": "2026-11-26T22:33:55.020Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-26T23:03:49.104Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-26T23:03:49.107Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-11-26T23:03:58.187Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-27T13:05:11.303Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-27T13:05:11.305Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "227 articles lus, je regroupe par sujet.",
-   "t": "2026-11-27T13:05:18.785Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-27T21:54:27.403Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-27T21:54:27.405Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "270 articles lus, je regroupe par sujet.",
-   "t": "2026-11-27T21:54:35.770Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-27T22:18:46.091Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-27T22:18:46.094Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-11-27T22:18:53.063Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-27T22:45:15.163Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-27T22:45:15.167Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "247 articles lus, je regroupe par sujet.",
-   "t": "2026-11-27T22:45:24.242Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-28T13:05:06.989Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-28T13:05:06.994Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "267 articles lus, je regroupe par sujet.",
-   "t": "2026-11-28T13:05:14.540Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Neige record en novembre : pourquoi les pistes ouvrent si tôt ». Des chiffres forts (plus d'un mètre au sol, jusqu'à 3 m au-dessus de 2000 m, record depuis 1987) et une conséquence directe pour les skieurs valaisans ce week-end.",
-   "t": "2026-11-28T13:05:38.650Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-11-28T13:05:38.657Z"
-  },
   {
    "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
@@ -407,93 +277,140 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-11-29T13:14:28.132Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 20108 crédits restants ce mois-ci.",
+   "t": "2026-11-30T13:04:58.893Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-11-30T13:04:58.896Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "263 articles lus, je regroupe par sujet.",
+   "t": "2026-11-30T13:05:09.139Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « 13e rente AVS : le non à la TVA, et maintenant ? ». Tout le monde touche une retraite un jour, et le chiffre d'un fonds vide après 2040 parle à chacun.",
+   "t": "2026-11-30T13:05:30.065Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS.",
+   "t": "2026-11-30T13:05:30.070Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-30T13:07:10.370Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Neutralité OK : droite et gauche ont le même temps de parole et le même traitement, sans recommandation. À corriger : 1) 55,2 % avec la virgule, à l'oral comme à l'écran. 2) Présente « fonds vide après 2040 » comme une projection de l'OFAS, valable sans réforme, dans l'accroche et dans le récap. 3) « Une réforme se prépare » et « il faudra un compromis » ne sont pas dans les faits : ajoute une source ou reformule. 4) Ajoute La Télé aux sources de l'outro. 5) Vérifie que la scène ballot n'affiche pas de compte à rebours alors que le vote est passé. 6) Aligne « 4,2 milliards en 2026 » entre la voix et l'écran, et précise « environ 53 % » pour le Valais si tu peux.",
+   "t": "2026-11-30T13:07:56.001Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-11-30T13:07:56.004Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-11-30T13:10:05.046Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Corrections faites, merci. Il reste une précision mineure sur « par an » (scène 7 et voix) à aligner sur l'année 2026 si tu veux être strict. Tu peux passer en phase image.",
+   "t": "2026-11-30T13:10:16.089Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le dialogue à Lucie et Arthur.",
+   "t": "2026-11-30T13:10:16.091Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
+   "t": "2026-11-30T13:10:44.688Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-11-30T13:10:45.275Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Jmh2o / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-11-30T13:10:45.643Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Allain22 / Wikimedia Commons, Public domain.",
+   "t": "2026-11-30T13:10:46.099Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Stefan Bohrer / Wikimedia Commons, Public domain.",
+   "t": "2026-11-30T13:10:46.373Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-11-30T13:10:46.704Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-11-30T13:10:46.706Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-11-30T13:11:46.096Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Il faut remplacer la photo de la scène TVA (théière hors sujet) par une image liée au vote. Il faut aussi afficher le « % » sur le 55,2, vérifier les sous-titres des scènes « 55,2 » et « Il faut agir vite », et rééquilibrer le titre « La 13e rente sera versée » pour éviter « VERSÉE » seul.",
+   "t": "2026-11-30T13:12:18.064Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-11-30T13:12:18.068Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "4 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-11-30T13:12:24.089Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-11-30T13:13:18.025Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Charte et son globalement respectés. Il reste à vérifier les images prélevées de la scène versus (colonne gauche vide), de l'item 3 du récapitulatif, et les sous-titres de la scène OFAS. Le titre de la première scène doit aussi être entièrement lisible une fois l'animation finie.",
+   "t": "2026-11-30T13:13:43.333Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.04 $ (Claude + ElevenLabs).",
+   "t": "2026-11-30T13:13:44.664Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-11-30T13:13:44.666Z"
   }
  ],
- "maj": "2026-11-29T13:14:46.001Z",
+ "maj": "2026-11-30T13:14:00.292Z",
  "episodes": [
-  {
-   "id": "2026-11-08-jour-crans-montana-qui-recoit-l-aide-d-urgence",
-   "titre": "Crans-Montana : qui reçoit l'aide d'urgence",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "La recherche « Sion hospital » reste inchangée. Aucune légende neutre n'a été ajoutée, et rien ne prouve que la photo d'hôpital concerne les victimes.",
-     "correction_demandee": "Ajouter une légende neutre, par exemple « Image d'illustration », ou vérifier à l'étape image que la photo est générique et sans personnes identifiables."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "La date « 1er janvier » (kicker de la carte, « Après l'incendie du 1er janvier ») n'apparaît dans aucun fait de la liste. Elle est probablement exacte, mais elle n'est pas sourcée.",
-     "correction_demandee": "Ajouter à `faits` la date de l'incendie avec sa source, ou vérifier qu'une source de la liste la mentionne."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Sujet sensible (41 morts). Le texte est sobre et équilibré : critique de l'avocat et réponse du canton ont un poids comparable.",
-     "correction_demandee": "Aucune modification de texte. À vérifier à l'étape image et voix : voix [serious] sans effet festif, pas de photo du bar ni de l'incendie, pas de photo de presse."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Sur l'image à 2 s, un fragment de texte très pâle apparaît au-dessus du chiffre 7 (vers y ≈ 378), probablement un élément en fondu. Il est quasi invisible et ne gêne pas la lecture.",
-     "correction_demandee": "Vérifier qu'il s'agit bien d'une transition et non d'un texte résiduel. Aucune action si c'est un fondu."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La recap n'a pas pu être vérifiée sur l'item 3 « D'autres aides existent » (prévu à 5,2 s de la scène) : l'image prélevée ne le montre pas.",
-     "correction_demandee": "Contrôler à l'écran que l'item 3 apparaît bien et reste visible jusqu'à la fin de la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 10,
-     "constat": "Le crédit photo de l'image 9 est sur deux lignes et reste long. Il est lisible et ne chevauche rien.",
-     "correction_demandee": "Aucune action obligatoire."
-    }
-   ],
-   "description_tiktok": "Au moins sept rescapés de Crans-Montana se sont vu refuser l'aide d'urgence de 60 000 francs. Qui y a droit, qui n'y a pas droit, et ce que répond le canton.\nSources : Le Temps, Le Matin, 24 heures, RTS, Blick\n#Valais #CransMontana #Actualité",
-   "sources": [
-    {
-     "media": "Le Temps",
-     "titre": "Le Valais défend ses critères après le refus de l'aide à certaines victimes de Crans-Montana",
-     "url": "https://www.letemps.ch/suisse/valais/le-valais-defend-ses-criteres-apres-le-refus-de-l-aide-a-certaines-victimes-de-crans-montana"
-    },
-    {
-     "media": "Le Matin",
-     "titre": "Crans-Montana: Mathias Reynard justifie le refus d'aide d'urgence pour sept rescapés",
-     "url": "https://www.lematin.ch/story/drame-de-crans-montana-pas-d-aide-d-urgence-pour-sept-rescapes-le-valais-s-explique-103663978"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Crans-Montana: refus d'aide financière à plusieurs rescapés",
-     "url": "https://www.24heures.ch/crans-montana-refus-daide-financiere-a-plusieurs-rescapes-757555477659"
-    },
-    {
-     "media": "20 minutes",
-     "titre": "Crans-Montana: des rescapés n'ont pas les aides financières prévues par le Valais",
-     "url": "https://www.20min.ch/fr/story/crans-montana-le-valais-refuse-l-aide-financiere-a-des-rescapes-103663387"
-    },
-    {
-     "media": "RTS",
-     "titre": "Crans-Montana : le Valais défend les critères du fonds d'urgence",
-     "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-valais-defend-les-criteres-du-fond-d-urgence-29408792.html"
-    },
-    {
-     "media": "Blick",
-     "titre": "Crans-Montana: des victimes de l'incendie ne touchent pas d'aide",
-     "url": "https://www.blick.ch/fr/suisse/crans-montana-des-victimes-de-lincendie-ne-touchent-pas-daide/xtgr6zn"
-    }
-   ],
-   "mp4": "out/crans-montana-qui-recoit-l-aide-d-urgence-qui-n-en/2026-11-08-jour-crans-montana-qui-recoit-l-aide-d-urgence.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.8584,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-08-jour-crans-montana-qui-recoit-l-aide-d-urgence/LePouls_2026-11-08-jour-crans-montana-qui-recoit-l-aide-d-urgence.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1kvyk9sKA05_Gk9p6g9F2SF_b-puDlkUd",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/11"
-  },
   {
    "id": "2026-11-09-jour-zermatt-un-chalet-trop-peu-loue-90-000-francs-avec",
    "titre": "Zermatt : un chalet trop peu loué, 90’000 francs avec sursis",
@@ -2042,6 +1959,96 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-29-jour-votations-du-29-novembre-le-bilan/LePouls_2026-11-29-jour-votations-du-29-novembre-le-bilan.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1JX_WG5jvDsWca_Xibpa3_HlrDWIxWPYW",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/28"
+  },
+  {
+   "id": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
+   "titre": "13e rente AVS : le non à la TVA, et maintenant ?",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "La scène photoRonde « Des milliards par an » et la voix « Elle se chiffre en milliards de francs chaque année » généralisent un coût sourcé pour 2026 (plus de 4 milliards). La correction demandée sur « par an » n'est pas appliquée. Le chiffre n'est pas faux, mais la généralisation n'est pas sourcée.",
+     "correction_demandee": "Précise l'année, par exemple « Des milliards en 2026 » et « Elle se chiffre en milliards de francs en 2026 ». Ou garde « par an » seulement si une source le confirme pour les années suivantes."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "Les corrections précédentes sont appliquées : 55,2 % partout, nuance « Selon l'OFAS, sans réforme » dans l'accroche et le récapitulatif, sources complètes en outro, « environ 53 % » pour le Valais, scène de vote sans compte à rebours. Le « compromis » est sourcé par la presse romande (faits). Aucun point bloquant ni important nouveau.",
+     "correction_demandee": "Aucune action bloquante. Vérifier au montage que le composant de la scène ballot n'affiche aucun décompte."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Scène versus : sur l'image prélevée, la carte « À gauche » est vide (ni titre ni points) alors que la carte « À droite » est déjà remplie. Si ce n'est qu'un décalage d'animation, l'image prélevée reste incohérente avec la donnée.",
+     "correction_demandee": "Vérifier le timing d'apparition des points de la carte « À gauche » (at 5,3 s) et prélever une image où les deux colonnes sont complètes et lisibles."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Scène récapitulatif : sur l'image prélevée, seuls les items 1 et 2 sont visibles. L'item 3 « Un compromis à trouver » (prévu à 7,44 s) n'apparaît pas.",
+     "correction_demandee": "Vérifier le timing de l'item 3 et prélever une image où les trois items sont visibles. Si besoin, décaler son apparition."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Scène photoRonde « L'OFAS prévient » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que les sous-titres s'affichent sur toute la durée de la scène, sans trou."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Scène photo d'ouverture : sur la première image, le titre « VIDE APRÈS 2040 » est coupé en bas et le bandeau « PALAIS FÉDÉRAL » est translucide. Si c'est une animation d'entrée, l'image reste à vérifier.",
+     "correction_demandee": "Vérifier que le titre est entièrement affiché une fois l'animation terminée. Prélever une image à 1 s après le début pour confirmer."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "La photo « Non à la hausse de TVA » montre un bulletin de vote de 2006 (date « 26. November 2006 » lisible). Le visuel peut être confondu avec le scrutin du 29 novembre.",
+     "correction_demandee": "Choisir une photo sans date lisible (urne, bureau de vote) ou recadrer pour masquer la date."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "La photo de la scène « Palais fédéral » montre la vieille ville de Berne et son clocher, pas le Palais fédéral.",
+     "correction_demandee": "Préférer une photo du Palais fédéral, ou renommer le lieu affiché (« Vieille ville de Berne ») si la photo reste celle-ci."
+    }
+   ],
+   "description_tiktok": "Le peuple a dit non à la hausse de la TVA : la 13e rente est versée, mais son financement reste à trouver.\nSources : RTS, Le Temps, La Télé\n#Valais #AVS #13erente #Votations #Retraite",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Le fonds AVS « sera totalement vide après 2040 », il faut agir vite, alerte Doris Bianchi",
+     "url": "https://www.rts.ch/info/suisse/2026/article/financement-avs-le-fonds-sera-vide-apres-2040-alerte-l-ofas-29432656.html"
+    },
+    {
+     "media": "RTS",
+     "titre": "13e rente AVS : le peuple rejette la hausse de TVA à 55,2%",
+     "url": "https://www.rts.ch/info/suisse/2026/article/13e-rente-avs-le-peuple-rejette-la-hausse-de-tva-a-55-2-29431778.html"
+    },
+    {
+     "media": "RTS",
+     "titre": "Droite et gauche divergent sur les solutions pour financer la 13e rente AVS",
+     "url": "https://www.rts.ch/info/suisse/2026/article/13e-rente-avs-droite-et-gauche-s-opposent-sur-le-financement-29431848.html"
+    },
+    {
+     "media": "Le Temps",
+     "titre": "Au nom du pouvoir d'achat, les Suisses disent non à la hausse de la TVA pour financer la 13e rente AVS. Et maintenant ?",
+     "url": "https://www.letemps.ch/suisse/au-nom-du-pouvoir-d-achat-les-suisses-disent-non-a-la-hausse-de-la-tva-pour-financer-la-13e-rente-avs-et-maintenant"
+    },
+    {
+     "media": "La Télé",
+     "titre": "Les Suisses rejettent la hausse de TVA pour financer la 13e rente AVS",
+     "url": "https://latele.ch/articles/augmentation-de-la-tva-pour-la-13e-rente-avs-rejetee-a-55-2"
+    }
+   ],
+   "mp4": "out/13e-rente-avs-le-non-a-la-tva-et-maintenant/2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant.mp4",
+   "etat": "a_valider",
+   "cout_usd": 1.032,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant/LePouls_2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1K9WHULuIDyZOUlz20UipFzkHAhHNIJYG",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/29"
   }
  ]
 }

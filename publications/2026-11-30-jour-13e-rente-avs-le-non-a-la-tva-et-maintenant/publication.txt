@@ -1,0 +1,31 @@
+LE POULS
+13e rente AVS : le non à la TVA, et maintenant ?
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le peuple a dit non à la hausse de la TVA : la 13e rente est versée, mais son financement reste à trouver.
+Sources : RTS, Le Temps, La Télé
+#Valais #AVS #13erente #Votations #Retraite
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Le fonds AVS « sera totalement vide après 2040 », il faut agir vite, alerte Doris Bianchi (https://www.rts.ch/info/suisse/2026/article/financement-avs-le-fonds-sera-vide-apres-2040-alerte-l-ofas-29432656.html)
+- RTS : 13e rente AVS : le peuple rejette la hausse de TVA à 55,2% (https://www.rts.ch/info/suisse/2026/article/13e-rente-avs-le-peuple-rejette-la-hausse-de-tva-a-55-2-29431778.html)
+- RTS : Droite et gauche divergent sur les solutions pour financer la 13e rente AVS (https://www.rts.ch/info/suisse/2026/article/13e-rente-avs-droite-et-gauche-s-opposent-sur-le-financement-29431848.html)
+- Le Temps : Au nom du pouvoir d'achat, les Suisses disent non à la hausse de la TVA pour financer la 13e rente AVS. Et maintenant ? (https://www.letemps.ch/suisse/au-nom-du-pouvoir-d-achat-les-suisses-disent-non-a-la-hausse-de-la-tva-pour-financer-la-13e-rente-avs-et-maintenant)
+- La Télé : Les Suisses rejettent la hausse de TVA pour financer la 13e rente AVS (https://latele.ch/articles/augmentation-de-la-tva-pour-la-13e-rente-avs-rejetee-a-55-2)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 7) : La scène photoRonde « Des milliards par an » et la voix « Elle se chiffre en milliards de francs chaque année » généralisent un coût sourcé pour 2026 (plus de 4 milliards). La correction demandée sur « par an » n'est pas appliquée. Le chiffre n'est pas faux, mais la généralisation n'est pas sourcée.
+- mineur (scène 3) : Les corrections précédentes sont appliquées : 55,2 % partout, nuance « Selon l'OFAS, sans réforme » dans l'accroche et le récapitulatif, sources complètes en outro, « environ 53 % » pour le Valais, scène de vote sans compte à rebours. Le « compromis » est sourcé par la presse romande (faits). Aucun point bloquant ni important nouveau.
+- important (scène 9) : Scène versus : sur l'image prélevée, la carte « À gauche » est vide (ni titre ni points) alors que la carte « À droite » est déjà remplie. Si ce n'est qu'un décalage d'animation, l'image prélevée reste incohérente avec la donnée.
+- important (scène 12) : Scène récapitulatif : sur l'image prélevée, seuls les items 1 et 2 sont visibles. L'item 3 « Un compromis à trouver » (prévu à 7,44 s) n'apparaît pas.
+- important (scène 8) : Scène photoRonde « L'OFAS prévient » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 1) : Scène photo d'ouverture : sur la première image, le titre « VIDE APRÈS 2040 » est coupé en bas et le bandeau « PALAIS FÉDÉRAL » est translucide. Si c'est une animation d'entrée, l'image reste à vérifier.
+- mineur (scène 3) : La photo « Non à la hausse de TVA » montre un bulletin de vote de 2006 (date « 26. November 2006 » lisible). Le visuel peut être confondu avec le scrutin du 29 novembre.
+- mineur (scène 1) : La photo de la scène « Palais fédéral » montre la vieille ville de Berne et son clocher, pas le Palais fédéral.

@@ -2,30 +2,6 @@
  {
   "date": "jeudi, 12 novembre 2026",
   "gravite": "important",
-  "type": "photo",
-  "constat": "Le titre « LES FEUX BRUYANTS » est suivi du sous-titre « bruyants pour les particuliers. » : répétition du mot-clé, et les deux lignes se touchent visuellement."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Le sous-titre « Sans lien… » et la légende « Associations de protection des animaux » ainsi que le texte d'accroche sont redondants avec le titre ; la photo de chien n'illustre que partiellement le thème."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Le titre « Val de Bagnes, Nendaz » passe sur deux lignes et « Nendaz » reste seul en deuxième ligne (mot orphelin). Le nom de Nendaz est aussi répété dans la phrase de bas d'écran."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Le titre « NOUVEL AN SANS FEUX » laisse « FEUX » seul en deuxième ligne (mot orphelin). La légende « Sans lien avec l'initiative » répète le message de la phrase « Pas de lien avec l'initiative. »."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
   "type": "versus",
   "constat": "Sur l'image prélevée du versus, la colonne « Contre » est entièrement vide (ni titre « Si c'est non » ni points), alors que la colonne « Pour » est remplie : traitement graphique asymétrique entre les deux camps. Le titre « SI C'EST OUI » a par ailleurs un interlettrage trop serré."
  },
@@ -358,5 +334,29 @@
   "gravite": "important",
   "type": "statement",
   "constat": "Pastille « SALAIRE MINIMUM: NON, DE JUSTESSE » : « JUSTESSE » seul sur la deuxième ligne (mot orphelin)."
+ },
+ {
+  "date": "lundi, 30 novembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Scène versus : sur l'image prélevée, la carte « À gauche » est vide (ni titre ni points) alors que la carte « À droite » est déjà remplie. Si ce n'est qu'un décalage d'animation, l'image prélevée reste incohérente avec la donnée."
+ },
+ {
+  "date": "lundi, 30 novembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Scène récapitulatif : sur l'image prélevée, seuls les items 1 et 2 sont visibles. L'item 3 « Un compromis à trouver » (prévu à 7,44 s) n'apparaît pas."
+ },
+ {
+  "date": "lundi, 30 novembre 2026",
+  "gravite": "important",
+  "type": "versus",
+  "constat": "Scène photoRonde « L'OFAS prévient » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "lundi, 30 novembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Scène photo d'ouverture : sur la première image, le titre « VIDE APRÈS 2040 » est coupé en bas et le bandeau « PALAIS FÉDÉRAL » est translucide. Si c'est une animation d'entrée, l'image reste à vérifier."
  }
 ]
