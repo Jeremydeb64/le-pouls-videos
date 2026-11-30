@@ -2901,6 +2901,11 @@
    "date": "2026-11-29T13:14:26.884Z",
    "etiquette": "édition jour 2026-11-29",
    "usd": 1.0997
+  },
+  {
+   "date": "2026-11-30T02:07:51.562Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -3045,7 +3050,7 @@
   "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966
  },
  "soldes": {
-  "date": "2026-11-29T13:14:26.895Z",
+  "date": "2026-11-30T02:07:51.616Z",
   "elevenlabs": {
    "plan": "creator",
    "credits_utilises": 110892,
@@ -3059,5 +3064,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-29T13:14:28.125Z"
+ "maj": "2026-11-30T02:07:52.934Z"
 }
