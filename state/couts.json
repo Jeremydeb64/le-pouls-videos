@@ -2739,6 +2739,116 @@
    "unite": "tokens",
    "usd": 0.0039,
    "execution": "édition jour 2026-11-30"
+  },
+  {
+   "date": "2026-12-01T03:45:49.134Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95980,
+   "unite": "tokens",
+   "usd": 0.0116,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:47:21.736Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 73533,
+   "unite": "tokens",
+   "usd": 0.2648,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:47:21.736Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:48:00.995Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 50894,
+   "unite": "tokens",
+   "usd": 0.1467,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:48:00.995Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:49:24.391Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 77095,
+   "unite": "tokens",
+   "usd": 0.2701,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:49:24.391Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:49:44.561Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 17762,
+   "unite": "tokens",
+   "usd": 0.0037,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:50:09.556Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 662,
+   "unite": "crédits",
+   "usd": 0.053,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:50:15.263Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 84,
+   "unite": "secondes",
+   "usd": 0.0051,
+   "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-01T03:52:10.157Z",
+   "contexte": "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 23355,
+   "unite": "tokens",
+   "usd": 0.0053,
+   "execution": "édition jour 2026-12-01"
   }
  ],
  "executions": [
@@ -3031,6 +3141,11 @@
    "date": "2026-11-30T13:13:43.337Z",
    "etiquette": "édition jour 2026-11-30",
    "usd": 1.0431
+  },
+  {
+   "date": "2026-12-01T03:52:10.162Z",
+   "etiquette": "édition jour 2026-12-01",
+   "usd": 0.8303
   }
  ],
  "par_jour": {
@@ -3141,6 +3256,12 @@
    "elevenlabs": 0.0551,
    "higgsfield": 0,
    "total": 1.0431
+  },
+  "2026-12-01": {
+   "anthropic": 0.7722,
+   "elevenlabs": 0.0581,
+   "higgsfield": 0,
+   "total": 0.8303
   }
  },
  "par_mois": {
@@ -3149,6 +3270,12 @@
    "elevenlabs": 1.4304,
    "higgsfield": 0,
    "total": 19.9093
+  },
+  "2026-12": {
+   "anthropic": 0.7722,
+   "elevenlabs": 0.0581,
+   "higgsfield": 0,
+   "total": 0.8303
   }
  },
  "par_video": {
@@ -3179,22 +3306,23 @@
   "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre": 0.8114,
   "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389,
   "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966,
-  "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032
+  "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032,
+  "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187
  },
  "soldes": {
-  "date": "2026-11-30T13:13:43.347Z",
+  "date": "2026-12-01T03:52:10.174Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 111548,
+   "credits_utilises": 112236,
    "credits_mois": 131000,
-   "credits_restants": 19452,
+   "credits_restants": 18764,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -3.5389,
+   "credit_estime_restant_usd": -4.3111,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-11-30T13:13:44.660Z"
+ "maj": "2026-12-01T03:52:11.411Z"
 }

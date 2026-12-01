@@ -1,41 +1,5 @@
 [
  {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "versus",
-  "constat": "Sur l'image prélevée du versus, la colonne « Contre » est entièrement vide (ni titre « Si c'est non » ni points), alors que la colonne « Pour » est remplie : traitement graphique asymétrique entre les deux camps. Le titre « SI C'EST OUI » a par ailleurs un interlettrage trop serré."
- },
- {
-  "date": "jeudi, 12 novembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Animaux ou tradition » (prévu à 4,7 s) n'apparaît pas."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image t≈0, le titre « PRÈS D'UNE MEULE SUR DEUX » est coupé à sa base (« SUR DEUX » tronqué, y≈610). Probablement un masque d'animation, mais la coupure est visible sur l'image."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Crédit photo malformé : « Photo : Template:Bild-picswiss / Wikimedia Commons, CC BY-SA 3.0 ». Le nom d'auteur est absent et « Template:… » est un artefact technique."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Redondance : le titre « NÉ EN 1927 » est répété par le sous-titre « né en 1927. » en bas d'écran."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Le nom « Sierre et Tourtemagne » apparaît trois fois dans la scène (sous-titre de carte, bas d'écran, titre). Le titre utilise « Turtmann-Unterems » alors que les autres éléments disent « Tourtemagne » : deux noms pour le même site à l'écran."
- },
- {
   "date": "vendredi, 13 novembre 2026",
   "gravite": "important",
   "type": "bigFigure",
@@ -358,5 +322,41 @@
   "gravite": "important",
   "type": "statement",
   "constat": "Scène photo d'ouverture : sur la première image, le titre « VIDE APRÈS 2040 » est coupé en bas et le bandeau « PALAIS FÉDÉRAL » est translucide. Si c'est une animation d'entrée, l'image reste à vérifier."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Redondance visible : le bandeau affiche « PALAIS FÉDÉRAL » et le titre répète « LE PALAIS FÉDÉRAL » quelques centimètres plus bas."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Le titre « Brig-Glis » est répété à l'identique par le sous-titre « Brig-Glis » juste en dessous."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Sur la carte, l'étiquette de lieu au bord gauche est coupée (« ien »), ce qui constitue un texte coupé."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Sur l'image prélevée de la scène versus, le second point de la carte « Soutiens » (« Candidats jugés… ») est coupé par le bas, et la carte « Critiques » est vide. Cela peut venir d'une animation non terminée, mais l'image reste incohérente avec les données."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Scène photoRonde « L'ALTERCATION DE 2024 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "mardi, 1 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
  }
 ]

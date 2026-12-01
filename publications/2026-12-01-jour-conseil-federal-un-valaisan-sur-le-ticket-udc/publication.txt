@@ -1,0 +1,32 @@
+LE POULS
+Conseil fédéral : un Valaisan sur le ticket UDC
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le 9 décembre, le Parlement élit le successeur de Guy Parmelin. L'UDC propose deux candidats, dont le Haut-Valaisan Michael Graber.
+Sources : Le Temps, RTS, Blick, Bluewin
+#Valais #ConseilFédéral #Politique #UDC
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Temps : Les paysans adoubent le ticket UDC, Pierre Alain Schnegg hante les couloirs du Palais fédéral (https://www.letemps.ch/suisse/les-paysans-adoubent-le-ticket-udc-pierre-alain-schnegg-hante-les-couloirs-du-palais-federal)
+- RTS : Succession Parmelin : les paysans soutiennent le ticket UDC (https://www.rts.ch/info/suisse/2026/article/succession-parmelin-les-paysans-soutiennent-le-ticket-udc-29433184.html)
+- RTS : Conseil fédéral : Pierre Alain Schnegg n'exclut pas une élection (https://www.rts.ch/info/suisse/2026/article/conseil-federal-pierre-alain-schnegg-n-exclut-pas-une-election-29432157.html)
+- Blick : Conseil fédéral : Michael Graber maintient sa candidature (https://www.blick.ch/fr/suisse/conseil-federal-michael-graber-maintient-sa-candidature/hrrslpq)
+- Bluewin : Vidéo inédite sur leur altercation : Graber en a « tiré les leçons », Aeschi « regrette » (https://www.bluewin.ch/fr/infos/suisse/de-nouveaux-details-sur-la-bagarre-entre-graber-et-aeschi-au-palais-federal-sont-desormais-rendus-publics-li.3690228)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 6) : Correction 1 partiellement appliquée. « même » est supprimé et « Le Valais n'a plus… » n'est pas touché. En revanche, les critiques occupent toujours environ 17 segments (36 à 52) contre 5 pour les soutiens. La carte versus reste équilibrée (2 points de chaque côté), mais le temps de parole ne l'est pas. L'élément « les deux candidats regrettent l'incident » ajouté aux faits n'apparaît pas côté soutiens.
+- mineur (scène 5) : Correction 3 non appliquée. L'item « Fin mars 2025 – Départ d'Amherd » est toujours à seg 24, avant « partie fin mars 2025 ». L'item « 9 déc. 2026 – Élection » reste à seg 27, au moment où la voix dit « 2025 ». Le décalage est visible mais ne rend aucun fait faux.
+- important (scène 2) : Redondance visible : le bandeau affiche « PALAIS FÉDÉRAL » et le titre répète « LE PALAIS FÉDÉRAL » quelques centimètres plus bas.
+- important (scène 4) : Le titre « Brig-Glis » est répété à l'identique par le sous-titre « Brig-Glis » juste en dessous.
+- important (scène 4) : Sur la carte, l'étiquette de lieu au bord gauche est coupée (« ien »), ce qui constitue un texte coupé.
+- important (scène 6) : Sur l'image prélevée de la scène versus, le second point de la carte « Soutiens » (« Candidats jugés… ») est coupé par le bas, et la carte « Critiques » est vide. Cela peut venir d'une animation non terminée, mais l'image reste incohérente avec les données.
+- important (scène 7) : Scène photoRonde « L'ALTERCATION DE 2024 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 9) : Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- mineur (scène 10) : Les deux items de la frise « Les auditions des partis » portent le même libellé « Auditions », ce qui alourdit la lecture.

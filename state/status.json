@@ -1,113 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-11-28T13:07:22.382Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Quatre points à reprendre. 1) Veysonnaz : le « dense et solide », les canons et le tassement ne sont dans aucune source de la liste. Source-les ou reformule avec ce que dit le nivologue (90 cm, pas vu depuis 1987). 2) La frise doit suivre la voix : 1987 au segment 15, 2026 au segment 13, ou on inverse la phrase. 3) La carte : `titre` « Valais », la consigne dans le kicker, et les mêmes noms que la voix (Grimentz-Zinal, Anzère, La Fouly). 4) Avalanche : vérifie le bulletin SLF du jour pour le Valais, car on a vu du niveau 4 ces derniers jours. Remplace aussi « record » par « exceptionnelle » dans le titre.",
-   "t": "2026-11-28T13:08:10.218Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-11-28T13:08:10.222Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-11-28T13:09:54.031Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Le point bloquant sur le danger d'avalanche (scène 11) n'est pas résolu : le niveau 3 en Valais n'est pas vérifié auprès du SLF et la source est Peakvisor. Le cycle de corrections est épuisé, donc la vidéo part en validation humaine. Les points mineurs restants (frise, carte, altitude du relevé, label de la scène 5) peuvent être traités en même temps.",
-   "t": "2026-11-28T13:10:13.131Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je bloque ce sujet, il ne part pas au montage.",
-   "t": "2026-11-28T13:10:13.133Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.82 $ (Claude + ElevenLabs).",
-   "t": "2026-11-28T13:10:14.694Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-11-28T13:10:14.697Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 21338 crédits restants ce mois-ci.",
-   "t": "2026-11-28T20:51:07.352Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-28T20:51:07.355Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "266 articles lus, je regroupe par sujet.",
-   "t": "2026-11-28T20:51:15.041Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Monthey : le stationnement plus cher dès 2027 ». Deux médias concordent sur une hausse des tarifs de stationnement à Monthey dès 2027, un changement concret pour tous ceux qui s'y garent. Le Scénariste doit vérifier les montants exacts et les zones concernées, qui ne figurent pas dans les extraits disponibles.",
-   "t": "2026-11-28T20:51:42.933Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Rhône FM.",
-   "t": "2026-11-28T20:51:42.937Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-11-28T20:52:42.224Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Faits et chiffres vérifiés : 50 centimes, 1er janvier 2027, 2015, 1950 places, 1,50 à 2 francs à l'Hôtel-de-Ville, zone à disque de 3 à 2 heures, 20 minutes gratuites en hypercentre, 500 000 francs estimés. Quatre points à corriger. 1) Le récapitulatif dit « 20 minutes gratuites au centre » : mets « hypercentre ». 2) Rappelle « dans la plupart des parkings » dans le récapitulatif et l'accroche, car la hausse n'est pas générale. 3) Pour les 500 000 francs, écris « La Ville table sur… pour aider à couvrir la hausse des coûts d'entretien ». 4) Ajoute La Télé aux sources. Côté forme : affiche 1,50 avec la virgule et évite « fr. » ; vérifie que la scène « Pourquoi cette hausse ? » ne dure pas plus de 6 secondes.",
-   "t": "2026-11-28T20:53:29.079Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-11-28T20:53:29.083Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-11-28T20:54:56.592Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : récapitulatif « dans l'hypercentre » et « dans la plupart des parkings », voix sur les 500 000 francs « table sur », La Télé ajoutée aux sources et à la description, barres synchronisées sur les seg 30-31, scène « Pourquoi cette hausse ? » passée en photoRonde. Il reste trois points mineurs à vérifier au rendu. Bon pour la phase image.",
-   "t": "2026-11-28T20:55:12.981Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-11-28T20:55:12.984Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
-   "t": "2026-11-28T20:55:33.196Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
@@ -407,77 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-11-30T13:13:44.666Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 19452 crédits restants ce mois-ci.",
+   "t": "2026-12-01T03:45:16.411Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-01T03:45:16.414Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "266 articles lus, je regroupe par sujet.",
+   "t": "2026-12-01T03:45:24.005Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Conseil fédéral : le ticket UDC, dont le Valaisan Michael Graber, à J-9 ». Un Valaisan peut entrer au Conseil fédéral dans neuf jours, et le sujet s'explique en une phrase. Le ticket fait aussi polémique (affaires Graber, absence de candidat romand), donc à traiter avec précision.",
+   "t": "2026-12-01T03:45:49.135Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Temps.",
+   "t": "2026-12-01T03:45:49.140Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-01T03:47:21.739Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits vérifiés : dates (9 décembre, mardi 1er et mardi 8), âge de Graber, départ d'Amherd, Schnegg, immunité. Tout est juste. Il reste trois points à corriger. 1) Rééquilibre soutiens et critiques, aujourd'hui environ 5 segments contre 13. Condense les critiques, ajoute un élément côté soutiens (par exemple le regret exprimé par les deux candidats) et retire « même ». 2) Précise pourquoi il n'y a pas de poursuites : l'immunité n'a pas été levée. 3) Recale la frise sur la voix : « Fin mars 2025 » à seg 26 ou 27, et l'item « Élection 2026 » ne doit pas tomber sur « 2025 ». Mineurs : titre et recherche de la photo « Un épisode de 2024 », et « Dernières auditions » à remplacer par « Auditions ».",
+   "t": "2026-12-01T03:48:00.996Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-01T03:48:00.999Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-01T03:49:24.393Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Corrections 2, 4 et 5 bien faites (immunité reformulée, titre « L'altercation de 2024 », libellé « Auditions » et Schnegg ajouté aux faits). Il reste deux points mineurs : l'équilibre de temps de parole dans la scène versus (correction 1 partielle) et le calage de la frise sur 2025/2026 (correction 3). Le contrôle passe en OK, ces points peuvent être améliorés sans nouvel aller-retour.",
+   "t": "2026-12-01T03:49:44.561Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-01T03:49:44.563Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 17 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-01T03:50:15.270Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-01T03:50:19.654Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-01T03:50:20.319Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-01T03:50:20.708Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-01T03:50:20.711Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-01T03:51:32.485Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à corriger : la redondance sur la scène photo (« Palais fédéral » répété) et sur la carte (« Brig-Glis » répété), l'étiquette de carte coupée, et deux scènes photoRonde sans sous-titres sur l'image prélevée. Vérifie aussi que la scène versus est complète une fois les cartes animées. Le reste de la charte et le son sont corrects.",
+   "t": "2026-12-01T03:52:10.158Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.83 $ (Claude + ElevenLabs).",
+   "t": "2026-12-01T03:52:11.416Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-01T03:52:11.418Z"
   }
  ],
- "maj": "2026-11-30T13:14:00.292Z",
+ "maj": "2026-12-01T03:52:31.447Z",
  "episodes": [
-  {
-   "id": "2026-11-09-jour-zermatt-un-chalet-trop-peu-loue-90-000-francs-avec",
-   "titre": "Zermatt : un chalet trop peu loué, 90’000 francs avec sursis",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "L'écran de la scène 1 affiche « 90’000 francs de peine, avec sursis » et la voix le dit aussi. L'information est donc correcte, mais la phrase d'écran est longue.",
-     "correction_demandee": "Vérifier à l'image que le titre et le texte restent lisibles dans la zone sûre, sans débordement."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "La note « Certaines années, jamais » reprend la voix et est fidèle à la source. Le libellé de la barre « Loué, au maximum » est correct.",
-     "correction_demandee": "Contrôler à l'image que la note n'est pas coupée ni masquée par les sous-titres."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 10,
-     "constat": "Le titre « Pas une maison *privée* » et la voix « ne devient pas une maison de vacances privée » sont cohérents. Photo d'illustration avec crédit automatique.",
-     "correction_demandee": "Aucune correction de texte. Vérifier seulement le rendu visuel à la phase image."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "Le kicker « Un chalet presque toujours vide » répète presque mot pour mot le titre « Chalet presque vide ».",
-     "correction_demandee": "Facultatif : reformuler le kicker pour apporter une information nouvelle, par exemple « Un logement loué très peu souvent »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Sur la première image de la scène photo, le titre « TOURISTIQUE » est encore coupé par une ligne pendant son apparition. Il s'agit probablement d'une animation d'entrée, mais elle se voit sur une frame.",
-     "correction_demandee": "Vérifier que l'animation est terminée avant la première seconde lisible ; sinon, aucune action requise."
-    }
-   ],
-   "description_tiktok": "Un chalet de luxe classé logement touristique à Zermatt, loué 2 à 3 semaines par an au maximum : son propriétaire est condamné, 90’000 francs avec sursis et 10’000 francs à payer. On t'explique.\nSources : Le Nouvelliste, 24 heures, Blick, Le Matin\n#Valais #Zermatt #Chalet #ResidencesSecondaires #Logement",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Zermatt: un propriétaire sanctionné pour avoir laissé son chalet presque inoccupé",
-     "url": "https://www.lenouvelliste.ch/valais/haut-valais/zermatt/zermatt-un-proprietaire-sanctionne-pour-avoir-laisse-son-chalet-presque-inoccupe-1521006"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Son chalet de luxe trop peu loué à Zermatt, il écope de 90’000 francs d’amende",
-     "url": "https://www.24heures.ch/zermatt-il-est-condamne-pour-avoir-trop-peu-loue-son-chalet-111454560200"
-    },
-    {
-     "media": "Blick",
-     "titre": "Forte amende: chalet de luxe à Zermatt trop rarement loué",
-     "url": "https://www.blick.ch/fr/suisse/forte-amende-chalet-de-luxe-a-zermatt-trop-rarement-loue/rgl64c4"
-    },
-    {
-     "media": "Le Matin",
-     "titre": "Zermatt: Propriétaire de chalet condamné à 90'000 francs pour non-location",
-     "url": "https://www.lematin.ch/story/zermatt-amende-salee-pour-son-chalet-de-luxe-presque-toujours-vide-103664480"
-    }
-   ],
-   "mp4": "out/zermatt-chalet-trop-peu-loue-amende-de-90-000-fran/2026-11-09-jour-zermatt-un-chalet-trop-peu-loue-90-000-francs-avec.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.7638,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-09-jour-zermatt-un-chalet-trop-peu-loue-90-000-francs-avec/LePouls_2026-11-09-jour-zermatt-un-chalet-trop-peu-loue-90-000-francs-avec.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1_kh2s_tn69eFb3cm-m63_WHDhHHcchG7",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/12"
-  },
   {
    "id": "2026-11-09-jour-ecole-valaisanne-une-loi-de-1962-a-remplacer",
    "titre": "École valaisanne : une loi de 1962 à remplacer",
@@ -2049,6 +1982,102 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant/LePouls_2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1K9WHULuIDyZOUlz20UipFzkHAhHNIJYG",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/29"
+  },
+  {
+   "id": "2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc",
+   "titre": "Conseil fédéral : un Valaisan sur le ticket UDC",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "Correction 1 partiellement appliquée. « même » est supprimé et « Le Valais n'a plus… » n'est pas touché. En revanche, les critiques occupent toujours environ 17 segments (36 à 52) contre 5 pour les soutiens. La carte versus reste équilibrée (2 points de chaque côté), mais le temps de parole ne l'est pas. L'élément « les deux candidats regrettent l'incident » ajouté aux faits n'apparaît pas côté soutiens.",
+     "correction_demandee": "Optionnel à la prochaine version : ajouter « Les deux candidats regrettent l'incident » dans les points « Soutiens » (ou resserrer les segments critiques). Le contrôle ne bloque pas, le aller-retour a déjà été utilisé."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Correction 3 non appliquée. L'item « Fin mars 2025 – Départ d'Amherd » est toujours à seg 24, avant « partie fin mars 2025 ». L'item « 9 déc. 2026 – Élection » reste à seg 27, au moment où la voix dit « 2025 ». Le décalage est visible mais ne rend aucun fait faux.",
+     "correction_demandee": "Optionnel : caler « Fin mars 2025 » sur seg 26 ou 27 et déplacer « 9 déc. 2026 » sur seg 26 ou 28 (« S'il est élu »)."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Redondance visible : le bandeau affiche « PALAIS FÉDÉRAL » et le titre répète « LE PALAIS FÉDÉRAL » quelques centimètres plus bas.",
+     "correction_demandee": "Changer le titre (par exemple « Le *Parlement* siège ici ») ou retirer le nom du bandeau et ne garder que le rôle « Berne »."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Le titre « Brig-Glis » est répété à l'identique par le sous-titre « Brig-Glis » juste en dessous.",
+     "correction_demandee": "Remplacer le sous-titre par une indication utile, par exemple « Haut-Valais », ou le supprimer."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Sur la carte, l'étiquette de lieu au bord gauche est coupée (« ien »), ce qui constitue un texte coupé.",
+     "correction_demandee": "Recadrer la carte pour que toutes les étiquettes soient entières, ou retirer l'étiquette coupée."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Sur l'image prélevée de la scène versus, le second point de la carte « Soutiens » (« Candidats jugés… ») est coupé par le bas, et la carte « Critiques » est vide. Cela peut venir d'une animation non terminée, mais l'image reste incohérente avec les données.",
+     "correction_demandee": "Vérifier sur le rendu final, à l'instant où les deux cartes sont complètes, que chaque point est entièrement visible et que la carte « Critiques » est remplie. Corriger le timing d'apparition si besoin."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Scène photoRonde « L'ALTERCATION DE 2024 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que les sous-titres apparaissent pendant toute la scène ; les rétablir si la voix est active à cet instant."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que les sous-titres apparaissent pendant toute la scène ; les rétablir si la voix est active à cet instant."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 10,
+     "constat": "Les deux items de la frise « Les auditions des partis » portent le même libellé « Auditions », ce qui alourdit la lecture.",
+     "correction_demandee": "Donner un libellé distinct à chaque item, par exemple « Auditions du Centre » et « Auditions du PS », si les données le permettent, ou ne garder qu'un seul libellé."
+    }
+   ],
+   "description_tiktok": "Le 9 décembre, le Parlement élit le successeur de Guy Parmelin. L'UDC propose deux candidats, dont le Haut-Valaisan Michael Graber.\nSources : Le Temps, RTS, Blick, Bluewin\n#Valais #ConseilFédéral #Politique #UDC",
+   "sources": [
+    {
+     "media": "Le Temps",
+     "titre": "Les paysans adoubent le ticket UDC, Pierre Alain Schnegg hante les couloirs du Palais fédéral",
+     "url": "https://www.letemps.ch/suisse/les-paysans-adoubent-le-ticket-udc-pierre-alain-schnegg-hante-les-couloirs-du-palais-federal"
+    },
+    {
+     "media": "RTS",
+     "titre": "Succession Parmelin : les paysans soutiennent le ticket UDC",
+     "url": "https://www.rts.ch/info/suisse/2026/article/succession-parmelin-les-paysans-soutiennent-le-ticket-udc-29433184.html"
+    },
+    {
+     "media": "RTS",
+     "titre": "Conseil fédéral : Pierre Alain Schnegg n'exclut pas une élection",
+     "url": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-pierre-alain-schnegg-n-exclut-pas-une-election-29432157.html"
+    },
+    {
+     "media": "Blick",
+     "titre": "Conseil fédéral : Michael Graber maintient sa candidature",
+     "url": "https://www.blick.ch/fr/suisse/conseil-federal-michael-graber-maintient-sa-candidature/hrrslpq"
+    },
+    {
+     "media": "Bluewin",
+     "titre": "Vidéo inédite sur leur altercation : Graber en a « tiré les leçons », Aeschi « regrette »",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/de-nouveaux-details-sur-la-bagarre-entre-graber-et-aeschi-au-palais-federal-sont-desormais-rendus-publics-li.3690228"
+    }
+   ],
+   "mp4": "out/conseil-federal-le-ticket-udc-dont-le-valaisan-mic/2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.8187,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc/LePouls_2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1Ss3ZCsnG2FcXbIgn2pCRC8yYovFl0ed0",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/30"
   }
  ]
 }
