@@ -3266,6 +3266,11 @@
    "date": "2026-12-02T11:48:53.148Z",
    "etiquette": "édition jour 2026-12-02",
    "usd": 0.6686
+  },
+  {
+   "date": "2026-12-02T16:21:45.158Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -3437,12 +3442,12 @@
   "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576
  },
  "soldes": {
-  "date": "2026-12-02T11:48:53.163Z",
+  "date": "2026-12-02T16:21:45.691Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 113142,
+   "credits_utilises": 115550,
    "credits_mois": 131000,
-   "credits_restants": 17858,
+   "credits_restants": 15450,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
@@ -3451,5 +3456,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-02T11:48:54.511Z"
+ "maj": "2026-12-02T16:21:47.250Z"
 }
