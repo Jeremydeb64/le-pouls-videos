@@ -2,30 +2,6 @@
  {
   "date": "vendredi, 13 novembre 2026",
   "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Mot orphelin : le libellé « MILLIONS DE FRANCS DE PERTE EN 2025 » passe sur deux lignes et « 2025 » reste seul en deuxième ligne. Le sous-titre « en 2025. » répète la fin du libellé."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image prélevée, le grand chiffre affiche 88 alors que la donnée et le sous-titre disent 130 (« 130 emplois »). Probablement un compteur en cours d'animation, mais le chiffre affiché diffère de la donnée."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Sur l'image prélevée de « À Sierre, chaque année », seule la barre « Lait pris en charge » apparaît. La barre accentuée « Devenu raclette AOP » (9 millions de kilos) n'est pas visible."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Mot orphelin : le sous-titre « Lait, fabrication et affinage dans le canton » laisse « canton » seul sur la deuxième ligne."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
   "type": "photo",
   "constat": "Sur l'image prélevée de « Trois priorités », seuls les items 1 et 2 sont visibles. L'item 3 « Fromagerie de Tourtemagne » (prévu à 4,12 s) n'apparaît pas sur cette image."
  },
@@ -358,5 +334,29 @@
   "gravite": "important",
   "type": "frise",
   "constat": "Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "mercredi, 2 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Sur l'image prélevée au début de la scène bigFigure, le « 11 » est en cours de comptage et « COMMUNES SUR 122 » est coupé par le bas, alors que le sous-titre affiche « Seules 18 communes ». Si c'est une animation d'entrée, l'image reste à vérifier."
+ },
+ {
+  "date": "mercredi, 2 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Étape 1 / Recenser les bâtiments » est visible. L'item 2 « Les mettre sous protection » (prévu à 3,76 s) n'apparaît pas."
+ },
+ {
+  "date": "mercredi, 2 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 « Bâtiments locaux : le Canton ne peut forcer » (5,1 s) et 3 « 4 sites jugés menacés » (9,32 s) n'apparaissent pas à cet instant."
+ },
+ {
+  "date": "mercredi, 2 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous."
  }
 ]

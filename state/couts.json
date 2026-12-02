@@ -2849,6 +2849,116 @@
    "unite": "tokens",
    "usd": 0.0053,
    "execution": "édition jour 2026-12-01"
+  },
+  {
+   "date": "2026-12-02T11:43:39.956Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 94692,
+   "unite": "tokens",
+   "usd": 0.011,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:45:04.608Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 60461,
+   "unite": "tokens",
+   "usd": 0.2351,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:45:04.608Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:45:38.427Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39416,
+   "unite": "tokens",
+   "usd": 0.119,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:45:38.427Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:46:30.389Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 61523,
+   "unite": "tokens",
+   "usd": 0.2004,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:46:30.389Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:46:42.099Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15217,
+   "unite": "tokens",
+   "usd": 0.0027,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:47:07.808Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 653,
+   "unite": "crédits",
+   "usd": 0.0522,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:47:10.785Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 75,
+   "unite": "secondes",
+   "usd": 0.0046,
+   "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-02T11:48:53.142Z",
+   "contexte": "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19686,
+   "unite": "tokens",
+   "usd": 0.0036,
+   "execution": "édition jour 2026-12-02"
   }
  ],
  "executions": [
@@ -3151,6 +3261,11 @@
    "date": "2026-12-01T09:31:33.709Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-02T11:48:53.148Z",
+   "etiquette": "édition jour 2026-12-02",
+   "usd": 0.6686
   }
  ],
  "par_jour": {
@@ -3267,6 +3382,12 @@
    "elevenlabs": 0.0581,
    "higgsfield": 0,
    "total": 0.8303
+  },
+  "2026-12-02": {
+   "anthropic": 0.6118,
+   "elevenlabs": 0.0568,
+   "higgsfield": 0,
+   "total": 0.6686
   }
  },
  "par_mois": {
@@ -3277,10 +3398,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 0.7722,
-   "elevenlabs": 0.0581,
+   "anthropic": 1.384,
+   "elevenlabs": 0.1149,
    "higgsfield": 0,
-   "total": 0.8303
+   "total": 1.4989
   }
  },
  "par_video": {
@@ -3312,22 +3433,23 @@
   "2026-11-28-jour-monthey-le-stationnement-plus-cher-des-2027": 0.7389,
   "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966,
   "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032,
-  "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187
+  "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187,
+  "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576
  },
  "soldes": {
-  "date": "2026-12-01T09:31:33.754Z",
+  "date": "2026-12-02T11:48:53.163Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 112236,
+   "credits_utilises": 113142,
    "credits_mois": 131000,
-   "credits_restants": 18764,
+   "credits_restants": 17858,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -4.3111,
+   "credit_estime_restant_usd": -4.9229,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-01T09:31:35.237Z"
+ "maj": "2026-12-02T11:48:54.511Z"
 }

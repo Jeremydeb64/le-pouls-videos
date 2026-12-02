@@ -1,0 +1,28 @@
+LE POULS
+Patrimoine valaisan : des communes à la traîne
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Seules 18 communes valaisannes sur 122 ont un inventaire validé de leurs bâtiments à protéger. Pour les bâtiments locaux, le Canton dit ne pas pouvoir les forcer.
+Sources : Le Temps, Le Nouvelliste, 20 minutes, État du Valais
+#Valais #Patrimoine #Monthey #Fully #Vex
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Temps : Pour les défenseurs du patrimoine, «de nombreuses communes valaisannes refusent de respecter la loi» (https://www.letemps.ch/suisse/valais/pour-les-defenseurs-du-patrimoine-de-nombreuses-communes-valaisannes-refusent-de-respecter-la-loi)
+- Le Nouvelliste : Bâtiments historiques en danger en Valais (https://www.lenouvelliste.ch/valais/chablais-valaisan/monthey-district/monthey-commune/batiments-historiques-en-danger-en-valais-nous-sommes-en-passe-deffacer-completement-un-pan-de-lhistoire-du-canton-1523764)
+- 20 minutes : Patrimoine suisse dénonce la menace sur les sites historiques en Valais (https://www.20min.ch/fr/story/valais-patrimoine-suisse-veut-sauver-des-batiments-menaces-103677599)
+- État du Valais : Guide inventaire, classement, mise sous protection 2023 (https://www.vs.ch/documents/208226/27089224/Guide+inventaire+classement+mise+sous+protection+2023.pdf/64e86ce5-769e-27ab-c4ef-d3d22a5938c0?t=1698931075513&v=1.0)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 11) : L'item 2 du récapitulatif et le segment 57 à 59 disent « le Canton ne peut forcer » (sans « pas »). La formule est grammaticalement incomplète, même si la nuance « pour les bâtiments locaux » est bien présente.
+- important (scène 0) : Sur l'image prélevée au début de la scène bigFigure, le « 11 » est en cours de comptage et « COMMUNES SUR 122 » est coupé par le bas, alors que le sous-titre affiche « Seules 18 communes ». Si c'est une animation d'entrée, l'image reste à vérifier.
+- important (scène 4) : Sur l'image prélevée de la frise, seul l'item 1 « Étape 1 / Recenser les bâtiments » est visible. L'item 2 « Les mettre sous protection » (prévu à 3,76 s) n'apparaît pas.
+- important (scène 10) : Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 « Bâtiments locaux : le Canton ne peut forcer » (5,1 s) et 3 « 4 sites jugés menacés » (9,32 s) n'apparaissent pas à cet instant.
+- important (scène 8) : Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous.
+- mineur (scène 6) : La photo de fond (lac de montagne avec chalets) illustre mal le titre « Aucune défense juridique » et la recherche « Valais village street ». Elle n'est pas trompeuse, mais le lien avec un bâtiment non protégé reste faible.

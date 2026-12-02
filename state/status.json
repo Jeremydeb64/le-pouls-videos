@@ -9,106 +9,6 @@
  },
  "messages": [
   {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-11-28T20:55:35.324Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : File:B-Monthey-Kirche-Notre-Dame.jpg, B-Monthey-Maison-Dufey / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-11-28T20:55:36.070Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-11-28T20:55:36.380Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-11-28T20:55:36.383Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-11-28T20:56:56.220Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Scène barres : affiche « 2 heures » et une barre 2027 aux deux tiers de la barre actuelle. Scène avant/après : la flèche doit monter avec le +33 %. Scène carte : le sous-titre « Monthey » répète le titre. Scène 1950 : retire le doublon et vérifie les sous-titres. Photo : choisis une image du stationnement ou de la ville.",
-   "t": "2026-11-28T20:57:26.998Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-11-28T20:57:27.002Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "6 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-11-28T20:57:39.610Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-11-28T20:58:48.967Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux erreurs visuelles à corriger : la barre « Dès 2027 » affiche 1 h au lieu de 2 h (et sa longueur est fausse), et la flèche de la scène avant/après descend alors que c'est une hausse. Ajoute aussi un retour sur les mots orphelins « HEURE » (scène 1) et « AUSSI » (scène 6).",
-   "t": "2026-11-28T20:59:19.016Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.75 $ (Claude + ElevenLabs).",
-   "t": "2026-11-28T20:59:20.965Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-11-28T20:59:20.968Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 20765 crédits restants ce mois-ci.",
-   "t": "2026-11-29T13:05:07.835Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-11-29T13:05:07.838Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "50 articles lus, je regroupe par sujet.",
-   "t": "2026-11-29T13:06:40.887Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Votations du 29 novembre : ce qui passe et ce qui tombe ». Quatre objets fédéraux tranchés ce matin, avec des projections concordantes de la SSR et de DemoSquare, et des résultats détaillés par canton et commune déjà publiés.",
-   "t": "2026-11-29T13:06:53.628Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-11-29T13:06:53.633Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-11-29T13:09:05.295Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Faits globalement corrects et ton neutre : les non et les oui sont traités de la même façon, sans recommandation. Quatre points à reprendre. 1) La scène barres affiche matériel de guerre et feux d'artifice pendant que la voix parle encore de la TVA. Remplace-la par des chiffres calés sur la voix : « 55 % de non » pour la TVA, « 59 % de non » pour les couples. 2) Affiche des pourcentages de non pour les non, pas des pourcentages de oui. 3) Mets « environ » devant 61 % et 54 %, et dis « selon les projections ». Mets à jour les chiffres avant 17 h 30. 4) Source la phrase sur les pièces bruyantes que les particuliers ne pourront plus acheter. Recale aussi les `at` de la frise sur les couples mariés, et ajoute Le Matin dans les sources.",
-   "t": "2026-11-29T13:09:56.430Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-11-29T13:09:56.433Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
    "t": "2026-11-29T13:12:00.809Z"
@@ -407,99 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-01T03:52:11.418Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 18534 crédits restants ce mois-ci.",
+   "t": "2026-12-02T11:43:13.027Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-02T11:43:13.030Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "288 articles lus, je regroupe par sujet.",
+   "t": "2026-12-02T11:43:20.221Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Bâtiments historiques en Valais : des communes qui ne suivent pas la loi ». Cinq médias valaisans et romands reprennent le même fait le 1er et le 2 décembre, avec une question simple : qui protège le patrimoine de nos villages ?",
+   "t": "2026-12-02T11:43:39.957Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Temps.",
+   "t": "2026-12-02T11:43:39.963Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-02T11:45:04.611Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Bon sujet, clair et bien équilibré, avec une attribution correcte à Patrimoine suisse. Trois points à corriger : 1) supprime ou sources « le Canton a rappelé leurs obligations plusieurs fois », qui n'est pas dans les faits ; 2) remplace « le travail n'a même pas commencé » par une phrase sourcée (« les 104 autres n'ont pas encore leur inventaire validé ») ou supprime-la ; 3) précise « bâtiments locaux » dans l'item 2 du récapitulatif pour garder la nuance de la spécialiste. Côté mineur, mets « jugés menacés » dans la carte et le récapitulatif, et neutralise la légende « Selon Patrimoine suisse » de la photo d'ouverture.",
+   "t": "2026-12-02T11:45:38.428Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-02T11:45:38.432Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-02T11:46:30.392Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : phrases non sourcées retirées, « Les 104 autres » remplace l'affirmation sur le travail non commencé, la nuance « bâtiments locaux » est conservée, l'attribution à Patrimoine suisse est rétablie, la légende de la photo d'Evolène est neutre et « État du Valais » figure dans les sources. Il reste une coquille à corriger sur l'écran : « ne peut forcer » devient « ne peut pas forcer ».",
+   "t": "2026-12-02T11:46:42.100Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-02T11:46:42.102Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 14 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-02T11:47:10.795Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-02T11:47:11.534Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-02T11:47:12.606Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-02T11:47:13.285Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-02T11:47:13.289Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-02T11:48:30.511Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à vérifier avant publication : le titre de la carte est répété en sous-titre, les items de la frise et du récapitulatif doivent être visibles à leur horodatage, et l'animation du compteur de la scène d'ouverture doit être terminée sur l'image de contrôle. La photo de la scène 6 gagnerait à montrer un village valaisan.",
+   "t": "2026-12-02T11:48:53.143Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.67 $ (Claude + ElevenLabs).",
+   "t": "2026-12-02T11:48:54.516Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-02T11:48:54.519Z"
   }
  ],
- "maj": "2026-12-01T03:52:31.447Z",
+ "maj": "2026-12-02T11:49:10.480Z",
  "episodes": [
-  {
-   "id": "2026-11-09-jour-ecole-valaisanne-une-loi-de-1962-a-remplacer",
-   "titre": "École valaisanne : une loi de 1962 à remplacer",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "Corrections appliquées : horaire continu reformulé au conditionnel, statement au présent supprimé, récap sans résultat acquis, formation « après l'école obligatoire » avec photo du collège, avis « importantes », sources 24 heures et La Liberté ajoutées, « enfin » supprimé, « par an » absent. Reste la demande d'équilibre pour/contre : la voix dit toujours « l'UDC et NEO » sans préciser « sous ses deux formes », et l'affichage « Contre » apparaît 2 segments après « Pour » (seg 45 contre seg 43).",
-     "correction_demandee": "Facultatif : dire « L'UDC, sous ses deux formes, et NEO sont contre », et faire apparaître les deux colonnes au même moment si le moteur le permet."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "Le contexte « directions d'école » n'est pas répété devant « Côté pour » et « Côté contre », alors que « Seule l'UDC du Haut-Valais a refusé de débattre » reste à quelques phrases. Le lien est porté par « Mais un point divise » et le kicker de la scène versus, donc le risque de confusion est faible.",
-     "correction_demandee": "Facultatif : ajouter « Sur les directions d'école, côté pour : le PS et le PLR. »"
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "La photo « school classroom empty » pour le harcèlement scolaire est un peu générique et peut suggérer un lieu vide plutôt qu'une question de climat scolaire. Ce n'est pas un défaut de droits ni de neutralité.",
-     "correction_demandee": "Facultatif : choisir une photo de couloir ou de cour d'école plus neutre."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Le versus n'a pas le même traitement graphique pour les deux camps : la colonne « Pour » (PS, PLR) s'affiche dès 0,1 s et reste seule plus de 2 s, alors que « Contre » n'apparaît qu'à 2,64 s. Sur l'image prélevée, « Contre » n'affiche que « UDC » alors que « NEO » est attendu dans la liste.",
-     "correction_demandee": "Faire apparaître les deux colonnes au même instant (ou révéler « Pour » et « Contre » ensemble) et s'assurer que « NEO » est visible dans la colonne Contre avant la fin de la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Pendant le bigFigure « 64 ans d'âge » (12,94 à 17,12 s), aucun sous-titre n'est visible sur les images prélevées. Il peut s'agir d'un trou de plus d'une seconde entre deux sous-titres.",
-     "correction_demandee": "Vérifier dans les sous-titres qu'aucun silence visuel ou sonore dépasse 1 seconde ; ajouter un sous-titre si nécessaire."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 12,
-     "constat": "La frise « La suite au Grand Conseil » ne montre que deux items (Lundi, Mardi) sur les images prélevées ; le troisième (Vendredi, Vote final) n'apparaît pas encore et le texte « Le vote final » n'est qu'un sous-titre en fondu.",
-     "correction_demandee": "Vérifier que les trois items sont bien visibles une fois affichés (à 3,54 s pour le troisième) et que la frise n'est pas vide pendant une longue durée."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Sur la première image de la scène photo d'ouverture, le titre « UNE LOI DE 1962 » est coupé à mi-hauteur (animation de révélation en cours). Ce n'est acceptable que si l'animation est fluide et que le texte n'est pas figé ainsi.",
-     "correction_demandee": "Vérifier que la révélation du titre se termine proprement et que le texte n'est jamais visible coupé sur une image fixe."
-    }
-   ],
-   "description_tiktok": "Une loi de 1962 pour l'école valaisanne : le Grand Conseil la revoit cette semaine, vote final prévu vendredi.\nSources : Canal9, Keystone-ATS, 24 heures, La Liberté, Rhône FM, Le Nouvelliste\n#Valais #GrandConseil #École #Politique",
-   "sources": [
-    {
-     "media": "Canal9",
-     "titre": "Grand Conseil: bientôt une loi sur l'école pour remplacer celle de 1962",
-     "url": "https://canal9.ch/fr/grand-conseil-bientot-une-loi-sur-lecole-pour-remplacer-celle-de-1962/"
-    },
-    {
-     "media": "Keystone-ATS (RTN)",
-     "titre": "Loi sur l'école valaisanne: place au débat en seconde lecture",
-     "url": "https://www.rtn.ch/rtn/Actualite/Suisse/20261109-Loi-sur-l-ecole-valaisanne-place-au-debat-en-seconde-lecture.html"
-    },
-    {
-     "media": "Rhône FM",
-     "titre": "Loi sur l'école valaisanne : place au débat en seconde lecture",
-     "url": "https://www.rhonefm.ch/valais/loi-sur-l-ecole-valaisanne--place-au-debat-en-seconde-lecture-1851621"
-    },
-    {
-     "media": "La Liberté",
-     "titre": "Loi sur l'école valaisanne: place au débat en seconde lecture",
-     "url": "https://www.laliberte.ch/articles/suisse/politique/loi-sur-lecole-valaisanne-place-au-debat-en-seconde-lecture-1482176"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Valais : trois lois pour moderniser l'école dès 2026",
-     "url": "https://www.24heures.ch/valais-trois-lois-pour-moderniser-lecole-des-2026-340050445554"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Grand Conseil valaisan en direct",
-     "url": "https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-3-lois-scolaires-sous-la-loupe-1520964"
-    }
-   ],
-   "mp4": "out/loi-sur-l-ecole-valaisanne-une-loi-de-1962-a-rempl/2026-11-09-jour-ecole-valaisanne-une-loi-de-1962-a-remplacer.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.8143,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-09-jour-ecole-valaisanne-une-loi-de-1962-a-remplacer/LePouls_2026-11-09-jour-ecole-valaisanne-une-loi-de-1962-a-remplacer.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1_kh2s_tn69eFb3cm-m63_WHDhHHcchG7",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/13"
-  },
   {
    "id": "2026-11-10-histoire-le-rollibock-gardien-du-glacier",
    "titre": "Le Rollibock, gardien du glacier",
@@ -2078,6 +1989,79 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc/LePouls_2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1Ss3ZCsnG2FcXbIgn2pCRC8yYovFl0ed0",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/30"
+  },
+  {
+   "id": "2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine",
+   "titre": "Patrimoine valaisan : des communes à la traîne",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "L'item 2 du récapitulatif et le segment 57 à 59 disent « le Canton ne peut forcer » (sans « pas »). La formule est grammaticalement incomplète, même si la nuance « pour les bâtiments locaux » est bien présente.",
+     "correction_demandee": "Écris « ne peut pas forcer » dans l'item 2 et dans la voix (« le Canton dit ne pas pouvoir forcer » est déjà correct à l'oral, vérifie seulement l'écran)."
+    },
+    {
+     "gravite": "important",
+     "scene": 0,
+     "constat": "Sur l'image prélevée au début de la scène bigFigure, le « 11 » est en cours de comptage et « COMMUNES SUR 122 » est coupé par le bas, alors que le sous-titre affiche « Seules 18 communes ». Si c'est une animation d'entrée, l'image reste à vérifier.",
+     "correction_demandee": "Vérifier que le compteur et le libellé sont entièrement affichés avant la première image de contrôle, ou prélever l'image plus tard dans la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Étape 1 / Recenser les bâtiments » est visible. L'item 2 « Les mettre sous protection » (prévu à 3,76 s) n'apparaît pas.",
+     "correction_demandee": "Vérifier l'apparition de l'item 2 à 3,76 s et prélever une image où les deux items sont visibles."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 « Bâtiments locaux : le Canton ne peut forcer » (5,1 s) et 3 « 4 sites jugés menacés » (9,32 s) n'apparaissent pas à cet instant.",
+     "correction_demandee": "Vérifier que chaque item apparaît à son horodatage et contrôler une image où la liste complète est visible."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous.",
+     "correction_demandee": "Supprimer le sous-titre répété ou le remplacer par une information différente (par exemple « Quatre sites jugés menacés » déjà en pastille, ou le nombre de sites)."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "La photo de fond (lac de montagne avec chalets) illustre mal le titre « Aucune défense juridique » et la recherche « Valais village street ». Elle n'est pas trompeuse, mais le lien avec un bâtiment non protégé reste faible.",
+     "correction_demandee": "Choisir une photo de village ou de bâtiment valaisan plus proche du sujet si une option est disponible."
+    }
+   ],
+   "description_tiktok": "Seules 18 communes valaisannes sur 122 ont un inventaire validé de leurs bâtiments à protéger. Pour les bâtiments locaux, le Canton dit ne pas pouvoir les forcer.\nSources : Le Temps, Le Nouvelliste, 20 minutes, État du Valais\n#Valais #Patrimoine #Monthey #Fully #Vex",
+   "sources": [
+    {
+     "media": "Le Temps",
+     "titre": "Pour les défenseurs du patrimoine, «de nombreuses communes valaisannes refusent de respecter la loi»",
+     "url": "https://www.letemps.ch/suisse/valais/pour-les-defenseurs-du-patrimoine-de-nombreuses-communes-valaisannes-refusent-de-respecter-la-loi"
+    },
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Bâtiments historiques en danger en Valais",
+     "url": "https://www.lenouvelliste.ch/valais/chablais-valaisan/monthey-district/monthey-commune/batiments-historiques-en-danger-en-valais-nous-sommes-en-passe-deffacer-completement-un-pan-de-lhistoire-du-canton-1523764"
+    },
+    {
+     "media": "20 minutes",
+     "titre": "Patrimoine suisse dénonce la menace sur les sites historiques en Valais",
+     "url": "https://www.20min.ch/fr/story/valais-patrimoine-suisse-veut-sauver-des-batiments-menaces-103677599"
+    },
+    {
+     "media": "État du Valais",
+     "titre": "Guide inventaire, classement, mise sous protection 2023",
+     "url": "https://www.vs.ch/documents/208226/27089224/Guide+inventaire+classement+mise+sous+protection+2023.pdf/64e86ce5-769e-27ab-c4ef-d3d22a5938c0?t=1698931075513&v=1.0"
+    }
+   ],
+   "mp4": "out/batiments-historiques-en-valais-des-communes-qui-n/2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.6576,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine/LePouls_2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1bcYa18Hv0xDFk42jQsXk7ZlsSGTdODez",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/31"
   }
  ]
 }
