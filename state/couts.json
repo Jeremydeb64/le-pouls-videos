@@ -2959,6 +2959,136 @@
    "unite": "tokens",
    "usd": 0.0036,
    "execution": "édition jour 2026-12-02"
+  },
+  {
+   "date": "2026-12-03T13:05:43.179Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 97142,
+   "unite": "tokens",
+   "usd": 0.0114,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:07:54.509Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 67617,
+   "unite": "tokens",
+   "usd": 0.2948,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:07:54.509Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:08:29.361Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 42044,
+   "unite": "tokens",
+   "usd": 0.1231,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:08:29.361Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:09:12.471Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 59286,
+   "unite": "tokens",
+   "usd": 0.1846,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:09:12.471Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:09:22.009Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 13884,
+   "unite": "tokens",
+   "usd": 0.0023,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:09:51.369Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 650,
+   "unite": "crédits",
+   "usd": 0.052,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:09:55.444Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 72,
+   "unite": "secondes",
+   "usd": 0.0044,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:12:12.355Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 21457,
+   "unite": "tokens",
+   "usd": 0.0047,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:12:24.560Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 13539,
+   "unite": "tokens",
+   "usd": 0.0408,
+   "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-03T13:14:18.610Z",
+   "contexte": "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19678,
+   "unite": "tokens",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-03"
   }
  ],
  "executions": [
@@ -3271,6 +3401,11 @@
    "date": "2026-12-02T16:21:45.158Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-03T13:14:18.616Z",
+   "etiquette": "édition jour 2026-12-03",
+   "usd": 0.7619
   }
  ],
  "par_jour": {
@@ -3393,6 +3528,12 @@
    "elevenlabs": 0.0568,
    "higgsfield": 0,
    "total": 0.6686
+  },
+  "2026-12-03": {
+   "anthropic": 0.7055,
+   "elevenlabs": 0.0564,
+   "higgsfield": 0,
+   "total": 0.7619
   }
  },
  "par_mois": {
@@ -3403,10 +3544,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 1.384,
-   "elevenlabs": 0.1149,
+   "anthropic": 2.0895,
+   "elevenlabs": 0.1713,
    "higgsfield": 0,
-   "total": 1.4989
+   "total": 2.2608
   }
  },
  "par_video": {
@@ -3439,22 +3580,23 @@
   "2026-11-29-jour-votations-du-29-novembre-ce-qui-passe-et-ce-qui-to": 1.0966,
   "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032,
   "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187,
-  "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576
+  "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576,
+  "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505
  },
  "soldes": {
-  "date": "2026-12-02T16:21:45.691Z",
+  "date": "2026-12-03T13:14:18.639Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 115550,
+   "credits_utilises": 116135,
    "credits_mois": 131000,
-   "credits_restants": 15450,
+   "credits_restants": 14865,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -4.9229,
+   "credit_estime_restant_usd": -5.6284,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-02T16:21:47.250Z"
+ "maj": "2026-12-03T13:14:19.870Z"
 }

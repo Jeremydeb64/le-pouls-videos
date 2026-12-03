@@ -1,0 +1,27 @@
+LE POULS
+Valeur locative : la fin d'un impôt, un nouveau pour les chalets
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Fin de la valeur locative en 2029 : ce que le Valais propose aux propriétaires, et un nouvel impôt pour les résidences secondaires.
+Sources : État du Valais, La Télé
+#Valais #ValeurLocative #Impôts #RésidencesSecondaires
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- État du Valais : Mise en consultation de la révision de la loi fiscale (https://news.google.com/rss/articles/CBMiswJBVV95cUxQM1EtaXNnTWZVVmdCTW82ZEtUNlUyQ01IT09DY0J3bVlFa0hRbE5UWFVRNjdPdkU0VlV0SXBvOXNWaC1BNy1iakhJOUIzUENmVVc1SGplYkFXQWE3S092SGlIQ2d3WS1JeGlGTkVGVE1TVlBuUDB4NTd4QkRqcVdWRkJ3UHIzLVVrX0hudlJidDVBQ3JTTlNRNFZSWC1oTjYxM2cweW1xSnUtODNveGtmakE2b0xnV3RQMU1TSnR0cjB0RUhCRWplVl9EWFhWRHV2MDl0MDlJZVlOSS1IbU11aVRmeGFfVzM2UnQ2cHNhT0UycERqbWk1czBFdlBpaFB6T1lscGx3akk2T1dQRnpaVmJqaDhjcTNmN3kxRHEybW9aQ0lvMWJsdENOdGx3TkFiTXhn?oc=5)
+- La Télé : Valais : révision fiscale et nouvel impôt sur les résidences secondaires (https://latele.ch/articles/avant-projet-pour-reviser-partiellement-la-loi-fiscale-valaisanne)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 7) : La correction n'est pas appliquée : la scène barres démarre toujours au segment 39, avec « Pertes » à 39 et « Nouvel impôt » à 40. La photo « Un nouvel impôt » s'arrête donc au segment 38, alors que le segment 38 (« Il rapporterait environ ») et les segments 35 à 37 (valeur officielle) doivent rester sur la photo. Le graphique n'est pas synchronisé avec la voix.
+- mineur (scène 4) : La photo du Palais du Gouvernement illustre une consultation menée par le Département des finances et de l'énergie, pas par le Conseil d'État. Le lien reste indirect, mais la voix et le kicker sont désormais corrects.
+- important (scène 8) : La scène statement « Fin du loyer fictif et de la déduction » dure 6,44 s (50,26 s à 56,70 s), au-delà de la limite de 6 secondes pour un statement.
+- important (scène 10) : Sur l'image prélevée de la scène récapitulatif, le titre de l'item 1 « 2029 : fin de la valeur locative » laisse « locative » seul sur la deuxième ligne (mot orphelin en fin de titre). Les items 2 et 3 ne sont pas visibles sur cette image, et aucun sous-titre n'apparaît alors que la scène n'est pas exemptée.
+- important (scène 2) : Sur l'image prélevée de la scène photo « Logement et impôt » (3,94 s à 10,62 s), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 5) : Sur l'image prélevée de la scène bigFigure, la valeur « 73 » et le préfixe « Environ » ne sont pas encore affichés alors que le sous-titre dit « perdraient environ ». Si c'est une animation d'entrée, l'image reste à vérifier.
+- mineur (scène 4) : La légende « Consultation publique en cours » répète l'idée du titre « La consultation » et du sous-titre « Jusqu'au 30 janvier ».

@@ -2,30 +2,6 @@
  {
   "date": "vendredi, 13 novembre 2026",
   "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image prélevée de « Trois priorités », seuls les items 1 et 2 sont visibles. L'item 3 « Fromagerie de Tourtemagne » (prévu à 4,12 s) n'apparaît pas sur cette image."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée de « À retenir », seul l'item 1 est visible. Les items 2 (« 130 emplois… », prévu à 3,9 s) et 3 (prévu à 7,12 s) n'apparaissent pas sur cette image."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "À t≈0, le grand chiffre affiche 45 avec le libellé « voix pour », mais la ligne du bas affiche « 62 contre », centrée, sans le format des autres lignes. Le libellé « voix contre » (61) n'apparaît pas à cet instant : affichage incohérent avec les données."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Le titre « Sion » est répété par le sous-titre « Sion » sous la carte : redondance."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
   "type": "photoRonde",
   "constat": "Sur l'image prélevée du versus, la colonne « Contre » est entièrement vide (ni titre « Les opposants », ni points), alors que la colonne « Pour » est remplie : traitement graphique asymétrique entre les deux camps."
  },
@@ -358,5 +334,29 @@
   "gravite": "important",
   "type": "carte",
   "constat": "Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous."
+ },
+ {
+  "date": "jeudi, 3 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "La scène statement « Fin du loyer fictif et de la déduction » dure 6,44 s (50,26 s à 56,70 s), au-delà de la limite de 6 secondes pour un statement."
+ },
+ {
+  "date": "jeudi, 3 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Sur l'image prélevée de la scène récapitulatif, le titre de l'item 1 « 2029 : fin de la valeur locative » laisse « locative » seul sur la deuxième ligne (mot orphelin en fin de titre). Les items 2 et 3 ne sont pas visibles sur cette image, et aucun sous-titre n'apparaît alors que la scène n'est pas "
+ },
+ {
+  "date": "jeudi, 3 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Sur l'image prélevée de la scène photo « Logement et impôt » (3,94 s à 10,62 s), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "jeudi, 3 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Sur l'image prélevée de la scène bigFigure, la valeur « 73 » et le préfixe « Environ » ne sont pas encore affichés alors que le sous-titre dit « perdraient environ ». Si c'est une animation d'entrée, l'image reste à vérifier."
  }
 ]
