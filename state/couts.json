@@ -3406,6 +3406,11 @@
    "date": "2026-12-03T13:14:18.616Z",
    "etiquette": "édition jour 2026-12-03",
    "usd": 0.7619
+  },
+  {
+   "date": "2026-12-03T20:41:25.338Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -3584,12 +3589,12 @@
   "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505
  },
  "soldes": {
-  "date": "2026-12-03T13:14:18.639Z",
+  "date": "2026-12-03T20:41:25.386Z",
   "elevenlabs": {
    "plan": "creator",
-   "credits_utilises": 116135,
+   "credits_utilises": 116807,
    "credits_mois": 131000,
-   "credits_restants": 14865,
+   "credits_restants": 14193,
    "renouvellement": "2026-12-04T07:53:19.000Z"
   },
   "anthropic": {
@@ -3598,5 +3603,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-03T13:14:19.870Z"
+ "maj": "2026-12-03T20:41:26.834Z"
 }
