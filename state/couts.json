@@ -3089,6 +3089,86 @@
    "unite": "tokens",
    "usd": 0.0038,
    "execution": "édition jour 2026-12-03"
+  },
+  {
+   "date": "2026-12-04T13:05:38.597Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95829,
+   "unite": "tokens",
+   "usd": 0.0117,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:07:22.793Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 64122,
+   "unite": "tokens",
+   "usd": 0.2606,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:07:22.793Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:07:54.554Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39903,
+   "unite": "tokens",
+   "usd": 0.1177,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:07:54.554Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:08:14.199Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 275,
+   "unite": "crédits",
+   "usd": 0.022,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:08:17.813Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 65,
+   "unite": "secondes",
+   "usd": 0.004,
+   "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-04T13:09:51.803Z",
+   "contexte": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20434,
+   "unite": "tokens",
+   "usd": 0.0036,
+   "execution": "édition jour 2026-12-04"
   }
  ],
  "executions": [
@@ -3411,6 +3491,11 @@
    "date": "2026-12-03T20:41:25.338Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-04T13:09:51.809Z",
+   "etiquette": "édition jour 2026-12-04",
+   "usd": 0.4496
   }
  ],
  "par_jour": {
@@ -3539,6 +3624,12 @@
    "elevenlabs": 0.0564,
    "higgsfield": 0,
    "total": 0.7619
+  },
+  "2026-12-04": {
+   "anthropic": 0.4236,
+   "elevenlabs": 0.026,
+   "higgsfield": 0,
+   "total": 0.4496
   }
  },
  "par_mois": {
@@ -3549,10 +3640,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 2.0895,
-   "elevenlabs": 0.1713,
+   "anthropic": 2.5131,
+   "elevenlabs": 0.1973,
    "higgsfield": 0,
-   "total": 2.2608
+   "total": 2.7104
   }
  },
  "par_video": {
@@ -3586,22 +3677,23 @@
   "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant": 1.032,
   "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187,
   "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576,
-  "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505
+  "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505,
+  "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379
  },
  "soldes": {
-  "date": "2026-12-03T20:41:25.386Z",
+  "date": "2026-12-04T13:09:51.825Z",
   "elevenlabs": {
-   "plan": "creator",
-   "credits_utilises": 116807,
-   "credits_mois": 131000,
-   "credits_restants": 14193,
-   "renouvellement": "2026-12-04T07:53:19.000Z"
+   "plan": "payg",
+   "credits_utilises": 285,
+   "credits_mois": 10000,
+   "credits_restants": 9715,
+   "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -5.6284,
+   "credit_estime_restant_usd": -6.052,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-03T20:41:26.834Z"
+ "maj": "2026-12-04T13:09:53.218Z"
 }

@@ -1,0 +1,525 @@
+{
+ "id": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027",
+ "rubrique": "VALAIS",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027.mp3",
+ "duration": 66.9,
+ "captions": [
+  [
+   0.7,
+   1.48,
+   "23 ans de travaux"
+  ],
+  [
+   1.54,
+   2.68,
+   "pour un tunnel d'environ"
+  ],
+  [
+   3.26,
+   3.6,
+   "500 mètres."
+  ],
+  [
+   4.36,
+   5.18,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.36,
+   6.28,
+   "et aujourd'hui, on parle"
+  ],
+  [
+   6.32,
+   7.44,
+   "de l'autoroute A9"
+  ],
+  [
+   7.58,
+   7.66,
+   "en Haut-Valais."
+  ],
+  [
+   8.78,
+   9.9,
+   "Le tunnel de Riedberg,"
+  ],
+  [
+   10.06,
+   10.78,
+   "près de Gampel,"
+  ],
+  [
+   10.96,
+   12.08,
+   "doit ouvrir en décembre"
+  ],
+  [
+   12.08,
+   13.24,
+   "2027."
+  ],
+  [
+   13.24,
+   14.24,
+   "Il est presque terminé."
+  ],
+  [
+   14.92,
+   15.78,
+   "Avec lui, on pourra"
+  ],
+  [
+   15.84,
+   16.98,
+   "rouler sans interruption"
+  ],
+  [
+   17.12,
+   18.4,
+   "entre Loèche et Brigue."
+  ],
+  [
+   18.86,
+   19.88,
+   "Le chantier a pourtant"
+  ],
+  [
+   19.92,
+   21.12,
+   "connu bien des surprises."
+  ],
+  [
+   21.44,
+   22.32,
+   "La montagne bouge,"
+  ],
+  [
+   22.52,
+   23.68,
+   "et des glissements de terrain"
+  ],
+  [
+   23.72,
+   24.88,
+   "ont retardé l'ouverture"
+  ],
+  [
+   25.12,
+   25.46,
+   "d'un an."
+  ],
+  [
+   25.96,
+   27.06,
+   "Pour stabiliser la pente,"
+  ],
+  [
+   27.2,
+   27.98,
+   "il a fallu creuser"
+  ],
+  [
+   28,
+   29.14,
+   "une galerie de drainage."
+  ],
+  [
+   29.62,
+   31.02,
+   "Au total, le tunnel coûte"
+  ],
+  [
+   31.82,
+   32.12,
+   "250 millions"
+  ],
+  [
+   32.16,
+   32.54,
+   "de francs."
+  ],
+  [
+   33.22,
+   33.76,
+   "Mais l'histoire"
+  ],
+  [
+   33.8,
+   34.52,
+   "ne s'arrête pas là."
+  ],
+  [
+   34.84,
+   35.64,
+   "Entre Sierre et Loèche,"
+  ],
+  [
+   36.26,
+   37.58,
+   "il reste le Bois de Finges."
+  ],
+  [
+   37.94,
+   39,
+   "Les gros travaux y démarrent"
+  ],
+  [
+   39.06,
+   39.5,
+   "à l'automne 2027."
+  ],
+  [
+   40.78,
+   41.28,
+   "Ils dureront"
+  ],
+  [
+   41.38,
+   42.1,
+   "plusieurs années."
+  ],
+  [
+   42.46,
+   43.46,
+   "Les autorités visent"
+  ],
+  [
+   43.52,
+   44.42,
+   "la fin de l'autoroute"
+  ],
+  [
+   44.62,
+   44.82,
+   "vers 2037."
+  ],
+  [
+   46.42,
+   47.86,
+   "Concrètement, dès décembre"
+  ],
+  [
+   47.86,
+   48.86,
+   "2027,"
+  ],
+  [
+   48.86,
+   49.6,
+   "plus de coupure"
+  ],
+  [
+   49.72,
+   51.02,
+   "entre Loèche et Brigue."
+  ],
+  [
+   51.52,
+   52.62,
+   "Mais pour rouler d'une traite"
+  ],
+  [
+   52.66,
+   53.4,
+   "jusqu'à Sierre,"
+  ],
+  [
+   53.56,
+   54.78,
+   "il faudra encore patienter."
+  ],
+  [
+   55.48,
+   56.78,
+   "À retenir : le tunnel"
+  ],
+  [
+   56.9,
+   57.68,
+   "ouvre en décembre"
+  ],
+  [
+   57.68,
+   58.7,
+   "2027."
+  ],
+  [
+   58.7,
+   59.06,
+   "Il coûte 250"
+  ],
+  [
+   59.86,
+   60.54,
+   "millions de francs."
+  ],
+  [
+   61.06,
+   62.06,
+   "Et l'A9 sera finie"
+  ],
+  [
+   62.12,
+   62.3,
+   "vers 2037."
+  ],
+  [
+   63.92,
+   64.48,
+   "C'était Lucie,"
+  ],
+  [
+   64.7,
+   64.9,
+   "pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Tunnel de Riedberg",
+    "value": 23,
+    "label": "ans de travaux",
+    "at": 0.2
+   },
+   "to": 4.26
+  },
+  {
+   "type": "photoRonde",
+   "from": 4.26,
+   "theme": "green",
+   "props": {
+    "recherche": "Autobahn A9 Visp",
+    "kicker": "Autoroute",
+    "title": "La *A9* en Valais",
+    "legende": "de Sierre à Brigue",
+    "src": "photo-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027-1.jpg",
+    "credit": "Photo : Arkelin / Wikimedia Commons, CC BY 4.0"
+   },
+   "to": 8.68
+  },
+  {
+   "type": "carte",
+   "from": 8.68,
+   "theme": "green",
+   "props": {
+    "kicker": "Le tunnel de Riedberg",
+    "communes": [
+     "Gampel-Bratsch",
+     "Steg-Hohtenn"
+    ],
+    "titre": "Gampel-Steg"
+   },
+   "to": 14.82
+  },
+  {
+   "type": "statement",
+   "from": 14.82,
+   "theme": "green",
+   "props": {
+    "kicker": "Dès décembre 2027",
+    "text": "Sans *interruption* de Loèche à Brigue"
+   },
+   "to": 18.76
+  },
+  {
+   "type": "frise",
+   "from": 18.76,
+   "theme": "green",
+   "props": {
+    "kicker": "Un chantier retardé",
+    "items": [
+     {
+      "date": "2026",
+      "label": "Ouverture d'abord prévue",
+      "at": 0.1
+     },
+     {
+      "date": "2027",
+      "label": "Reportée d'un an",
+      "at": 4.96
+     }
+    ]
+   },
+   "to": 25.86
+  },
+  {
+   "type": "photoRonde",
+   "from": 25.86,
+   "theme": "green",
+   "props": {
+    "recherche": "Gampel Valais",
+    "kicker": "Pour stabiliser la pente",
+    "title": "Une galerie *de drainage*",
+    "legende": "près de Gampel",
+    "src": "photo-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027-5.jpg",
+    "credit": "Photo : Reustli / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 29.52
+  },
+  {
+   "type": "bigFigure",
+   "from": 29.52,
+   "theme": "green",
+   "props": {
+    "kicker": "Coût du tunnel",
+    "value": 250,
+    "label": "millions de francs",
+    "at": 0.2
+   },
+   "to": 33.12
+  },
+  {
+   "type": "photo",
+   "from": 33.12,
+   "theme": "green",
+   "props": {
+    "recherche": "Pfynwald Finges forest",
+    "kicker": "L'A9 en Valais",
+    "title": "Le dernier *morceau*",
+    "nom": "Bois de Finges",
+    "role": "Entre Sierre et Loèche",
+    "src": "photo-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027-7.jpg",
+    "credit": "Photo : GabrielleMerk / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 37.84
+  },
+  {
+   "type": "frise",
+   "from": 37.84,
+   "theme": "green",
+   "props": {
+    "kicker": "Le Bois de Finges",
+    "items": [
+     {
+      "date": "Automne 2027",
+      "label": "Début des gros travaux",
+      "at": 1.22
+     },
+     {
+      "date": "2037",
+      "label": "Fin visée de l'A9",
+      "at": 6.78
+     }
+    ]
+   },
+   "to": 46.32
+  },
+  {
+   "type": "carte",
+   "from": 46.32,
+   "theme": "green",
+   "props": {
+    "kicker": "Dès décembre 2027",
+    "communes": [
+     "Leuk",
+     "Brig-Glis"
+    ],
+    "titre": "Loèche et Brigue"
+   },
+   "to": 51.42
+  },
+  {
+   "type": "statement",
+   "from": 51.42,
+   "theme": "green",
+   "props": {
+    "kicker": "Vers Sierre",
+    "text": "Jusqu'à Sierre : *patience*"
+   },
+   "to": 55.38
+  },
+  {
+   "type": "recap",
+   "from": 55.38,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Tunnel : décembre 2027",
+      "at": 0.1
+     },
+     {
+      "n": 2,
+      "label": "Coût : 250 millions",
+      "at": 3.32
+     },
+     {
+      "n": 3,
+      "label": "A9 finie : vers 2037",
+      "at": 5.68
+     }
+    ]
+   },
+   "to": 63.82
+  },
+  {
+   "type": "outro",
+   "from": 63.82,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : État du Valais, 20 minutes, Blick, Nau"
+   },
+   "to": 66.9
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "État du Valais",
+    "titre": "Construction de l'autoroute A9 - Ouverture du tunnel de Riedberg en 2027",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0ZvQmxQVEFETlQyMzAxcldhdXJqNlo0NF9hZ1E4dkR3Q1d4T3NRM2dpUnY4cHdDVlVpOGY0VjdKSXpKSXUtUV9zeWc4Zk5EY3Q1NzE1Q29keFZiSkRqT3NycWplQ1psSzdTb1NZa09GOHdvdlRhV2RIak43UVprWlRMa1B2R19vV1Jfam5tejNab2oyUkoxZW94Y2xXR0EyazJYRl9qX3FkZnZtLVBHWUFPMWFBNUlkMDJ3dHZBN3BkWG5FODdVUVdKbEk5OVFQSDJ1Y0Etak5IUnhxUmk2N3hIeUhzVEpndHh0WnFUbi1laldXVDl1YWRIYWpLQQ?oc=5"
+   },
+   {
+    "media": "20 minutes",
+    "titre": "Chantier de l'autoroute A9: le tunnel de Riedberg devrait ouvrir en décembre 2027, après 23 ans de travaux",
+    "url": "https://www.20min.ch/fr/story/autoroute-a9-le-tunnel-le-plus-attendu-du-valais-ouvrira-en-decembre-2027-103678782"
+   },
+   {
+    "media": "Blick",
+    "titre": "A9 en Valais: le tunnel de Riedberg bientôt achevé",
+    "url": "https://www.blick.ch/fr/suisse/a9-en-valais-le-tunnel-de-riedberg-bientot-acheve/ewtnh0e"
+   },
+   {
+    "media": "Nau",
+    "titre": "Bau der Autobahn im Oberwallis dauert länger als geplant",
+    "url": "https://www.nau.ch/news/schweiz/bau-der-autobahn-im-oberwallis-dauert-langer-als-geplant-66849033"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Le tunnel de Riedberg devrait ouvrir en décembre 2027 et permettre de rouler sans interruption entre Loèche/La Souste et Brigue",
+    "source": "https://www.bluewin.ch/fr/infos/suisse/a9-dans-le-haut-valais-ouverture-du-tunnel-de-riedberg-en-2027-li.3698339"
+   },
+   {
+    "fait": "23 ans de travaux (titre de l'article de 20 minutes) ; tunnel d'environ 500 m ; coût total de 250 millions de francs",
+    "source": "https://www.20min.ch/fr/story/autoroute-a9-le-tunnel-le-plus-attendu-du-valais-ouvrira-en-decembre-2027-103678782"
+   },
+   {
+    "fait": "Une galerie de drainage d'environ 1400 m doit réduire les mouvements de terrain qui avaient retardé le chantier",
+    "source": "https://www.bluewin.ch/fr/infos/suisse/a9-dans-le-haut-valais-ouverture-du-tunnel-de-riedberg-en-2027-li.3698339"
+   },
+   {
+    "fait": "L'ouverture prévue en 2026 a été repoussée d'un an à cause des glissements de terrain",
+    "source": "https://www.nau.ch/news/schweiz/bau-der-autobahn-im-oberwallis-dauert-langer-als-geplant-66849033"
+   },
+   {
+    "fait": "Dans le Bois de Finges, les gros travaux débutent à l'automne 2027 (Seeli-Pfyngut), puis 2028 (Gorwetsch) et 2029 (tunnel de La Souste)",
+    "source": "https://www.blick.ch/fr/suisse/a9-en-valais-le-tunnel-de-riedberg-bientot-acheve/ewtnh0e"
+   },
+   {
+    "fait": "L'achèvement de l'A9 est visé à l'horizon 2037",
+    "source": "https://www.20min.ch/fr/story/autoroute-a9-le-tunnel-le-plus-attendu-du-valais-ouvrira-en-decembre-2027-103678782"
+   }
+  ],
+  "sensible": false
+ }
+}

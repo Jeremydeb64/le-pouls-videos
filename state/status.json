@@ -1,98 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
-   "t": "2026-11-30T13:10:44.688Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-11-30T13:10:45.275Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Jmh2o / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-11-30T13:10:45.643Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Allain22 / Wikimedia Commons, Public domain.",
-   "t": "2026-11-30T13:10:46.099Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Stefan Bohrer / Wikimedia Commons, Public domain.",
-   "t": "2026-11-30T13:10:46.373Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-11-30T13:10:46.704Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-11-30T13:10:46.706Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-11-30T13:11:46.096Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Il faut remplacer la photo de la scène TVA (théière hors sujet) par une image liée au vote. Il faut aussi afficher le « % » sur le 55,2, vérifier les sous-titres des scènes « 55,2 » et « Il faut agir vite », et rééquilibrer le titre « La 13e rente sera versée » pour éviter « VERSÉE » seul.",
-   "t": "2026-11-30T13:12:18.064Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-11-30T13:12:18.068Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "4 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-11-30T13:12:24.089Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-11-30T13:13:18.025Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Charte et son globalement respectés. Il reste à vérifier les images prélevées de la scène versus (colonne gauche vide), de l'item 3 du récapitulatif, et les sous-titres de la scène OFAS. Le titre de la première scène doit aussi être entièrement lisible une fois l'animation finie.",
-   "t": "2026-11-30T13:13:43.333Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 1.04 $ (Claude + ElevenLabs).",
-   "t": "2026-11-30T13:13:44.664Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-11-30T13:13:44.666Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 19452 crédits restants ce mois-ci.",
-   "t": "2026-12-01T03:45:16.411Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-01T03:45:16.414Z"
-  },
   {
    "agent": "veilleur",
    "texte": "266 articles lus, je regroupe par sujet.",
@@ -407,36 +322,95 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-03T13:14:19.879Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 10000 crédits restants ce mois-ci.",
+   "t": "2026-12-04T13:05:09.473Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-04T13:05:09.476Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "262 articles lus, je regroupe par sujet.",
+   "t": "2026-12-04T13:05:17.927Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « A9 : le tunnel de Riedberg ouvre en 2027, après 23 ans de travaux ». Source officielle du canton, reprise par RTS, 20 Minuten et swissinfo, avec une date claire et une chronologie chiffrée (23 ans de travaux) qui se prête bien à une infographie. Points à vérifier : les médias disent « fin 2027 » ou « décembre 2027 » selon les titres, il faut retenir la formulation exacte du communiqué cantonal.",
+   "t": "2026-12-04T13:05:38.598Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du VS.CH (Canton du Valais).",
+   "t": "2026-12-04T13:05:38.603Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-04T13:07:22.797Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits vérifiés dans les sources : décembre 2027, 23 ans de travaux (chantier ouvert en 2004), environ 500 m, 250 millions de francs, retard d'un an, galerie de drainage, gros travaux dans le Bois de Finges à l'automne 2027, fin de l'A9 visée vers 2037. L'enchaînement des scènes colle à la voix. Aucun sujet sensible, aucune neutralité en jeu. Trois remarques mineures, à ton appréciation : mettre le conditionnel (« doit ouvrir », « devrait être finie ») dans le récapitulatif, passer la galerie de drainage au présent, et neutraliser la légende de la photo A9.",
+   "t": "2026-12-04T13:07:54.555Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-04T13:07:54.557Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 33 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-04T13:08:17.818Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Arkelin / Wikimedia Commons, CC BY 4.0.",
+   "t": "2026-12-04T13:08:18.574Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Reustli / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-04T13:08:22.106Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : GabrielleMerk / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-04T13:08:22.447Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-04T13:08:22.450Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-04T13:09:30.099Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Charte et son globalement conformes. Vérifie surtout l'absence de sous-titres sur la scène « 23 ans de travaux » et l'apparition des items 2027 et 2037 dans les scènes frise et récapitulatif.",
+   "t": "2026-12-04T13:09:51.804Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.45 $ (Claude + ElevenLabs).",
+   "t": "2026-12-04T13:09:53.223Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-04T13:09:53.227Z"
   }
  ],
- "maj": "2026-12-03T13:14:19.879Z",
+ "maj": "2026-12-04T13:10:12.310Z",
  "episodes": [
-  {
-   "id": "2026-11-10-histoire-la-chasse-au-dahu",
-   "titre": "La chasse au dahu",
-   "edition": "histoire",
-   "decision": "OK",
-   "problemes": [],
-   "description_tiktok": "HISTOIRE IA. La chasse au dahu, la plus célèbre farce des Alpes, vécue par Lucie et Arthur. Histoire inventée à partir de la tradition, images et animations générées par IA.\nSources : tradition orale des Alpes, Revue de géographie alpine\n#Valais #Légende #Dahu #Alpes #HistoireIA",
-   "sources": [
-    {
-     "media": "Revue de géographie alpine",
-     "titre": "Le dahu, légende vivante des Alpes",
-     "url": "https://journals.openedition.org/rga/2701"
-    },
-    {
-     "media": "Wikipédia",
-     "titre": "Dahu",
-     "url": "https://fr.wikipedia.org/wiki/Dahu"
-    }
-   ],
-   "mp4": "out/la-chasse-au-dahu/2026-11-10-histoire-la-chasse-au-dahu.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.0515,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-10-histoire-la-chasse-au-dahu/LePouls_2026-11-10-histoire-la-chasse-au-dahu.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1iWSUXBiC1K01opwEh5cgij9zwaC4qChK",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/15"
-  },
   {
    "id": "2026-11-11-jour-telecabine-de-sion-30-millions-qui-paie",
    "titre": "Télécabine de Sion : 30 millions, qui paie ?",
@@ -2088,6 +2062,85 @@
    "mp4": "out/valeur-locative-fin-de-l-impot-sur-le-loyer-fictif/2026-12-03-jour-valeur-locative-la-fin-d-un-impot-un-nouveau-pour-.mp4",
    "etat": "a_valider",
    "cout_usd": 0.7505
+  },
+  {
+   "id": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027",
+   "titre": "A9 : le tunnel de Riedberg ouvre en décembre 2027",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "Dans le récapitulatif parlé, « le tunnel ouvre en décembre 2027 » est dit au présent. Les sources (20 minutes, Blick, État du Valais) écrivent « devrait ouvrir ». Le titre de la vidéo fait de même. Le début de la voix dit bien « doit ouvrir », donc la nuance est présente, mais elle disparaît à la fin.",
+     "correction_demandee": "Si une retouche est possible, dire « le tunnel doit ouvrir en décembre 2027 » et « l'A9 devrait être finie vers 2037 ». Le titre pourrait aussi devenir « ouvre en décembre 2027 ? » ou « devrait ouvrir ». Ce n'est pas obligatoire."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "La voix dit « il a fallu creuser une galerie de drainage », au passé, comme si elle était finie. Selon Nau et Bluewin, elle est encore en construction : 93 % ont été excavés et la stabilisation est progressive.",
+     "correction_demandee": "Dire « on creuse une galerie de drainage » ou « une galerie de drainage est en cours de creusement ». Ce n'est pas obligatoire."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "La légende « de Sierre à Brigue » accompagne une photo recherchée autour de Viège (Visp). Le spectateur peut croire que l'autoroute est continue sur tout ce tronçon, ce qui n'est pas le cas (le Bois de Finges est encore à construire).",
+     "correction_demandee": "Mettre une légende neutre, par exemple « L'A9 en Haut-Valais »."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Scène bigFigure « 23 ans de travaux » (0,2 s à 4,26 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que les sous-titres s'affichent pendant toute la scène bigFigure, y compris sur la valeur « 23 » ; si c'est un décalage d'animation, s'assurer que le sous-titre apparaît avec la voix."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "Scène frise « 2027 : reportée d'un an » (18,76 s à 25,86 s) : seul l'item 2026 est visible sur l'image prélevée, l'item 2027 (prévu à 4,96 s de la scène) n'apparaît pas à cet instant.",
+     "correction_demandee": "Confirmer sur une image postérieure à 23,7 s que l'item 2027 est bien affiché."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Scène photo « Le dernier morceau » : la photo montre un paysage de vignobles et de montagne, peu représentatif du Bois de Finges (forêt de pins).",
+     "correction_demandee": "Si possible, remplacer par une photo de la forêt de Finges (mots-clés « Pfyn forest Valais » ou « Finges forest »). Sinon, acceptable en l'état."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 10,
+     "constat": "Scène récapitulatif (55,38 s à 63,82 s) : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « A9 finie : vers 2037 » (prévu à 5,68 s) n'est pas encore affiché à cet instant.",
+     "correction_demandee": "Confirmer sur une image postérieure à 61 s que l'item 3 apparaît bien."
+    }
+   ],
+   "description_tiktok": "Le tunnel de Riedberg ouvre en décembre 2027, mais l'A9 ne sera finie que vers 2037.\nSources : État du Valais, 20 minutes, Blick, Nau\n#Valais #A9 #HautValais #Riedberg #Autoroute",
+   "sources": [
+    {
+     "media": "État du Valais",
+     "titre": "Construction de l'autoroute A9 - Ouverture du tunnel de Riedberg en 2027",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0ZvQmxQVEFETlQyMzAxcldhdXJqNlo0NF9hZ1E4dkR3Q1d4T3NRM2dpUnY4cHdDVlVpOGY0VjdKSXpKSXUtUV9zeWc4Zk5EY3Q1NzE1Q29keFZiSkRqT3NycWplQ1psSzdTb1NZa09GOHdvdlRhV2RIak43UVprWlRMa1B2R19vV1Jfam5tejNab2oyUkoxZW94Y2xXR0EyazJYRl9qX3FkZnZtLVBHWUFPMWFBNUlkMDJ3dHZBN3BkWG5FODdVUVdKbEk5OVFQSDJ1Y0Etak5IUnhxUmk2N3hIeUhzVEpndHh0WnFUbi1laldXVDl1YWRIYWpLQQ?oc=5"
+    },
+    {
+     "media": "20 minutes",
+     "titre": "Chantier de l'autoroute A9: le tunnel de Riedberg devrait ouvrir en décembre 2027, après 23 ans de travaux",
+     "url": "https://www.20min.ch/fr/story/autoroute-a9-le-tunnel-le-plus-attendu-du-valais-ouvrira-en-decembre-2027-103678782"
+    },
+    {
+     "media": "Blick",
+     "titre": "A9 en Valais: le tunnel de Riedberg bientôt achevé",
+     "url": "https://www.blick.ch/fr/suisse/a9-en-valais-le-tunnel-de-riedberg-bientot-acheve/ewtnh0e"
+    },
+    {
+     "media": "Nau",
+     "titre": "Bau der Autobahn im Oberwallis dauert länger als geplant",
+     "url": "https://www.nau.ch/news/schweiz/bau-der-autobahn-im-oberwallis-dauert-langer-als-geplant-66849033"
+    }
+   ],
+   "mp4": "out/a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an/2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.4379,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027/LePouls_2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1wIEML_Oqe4k8Guhne4lcozjOIpw7k0Vs",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/32"
   }
  ]
 }

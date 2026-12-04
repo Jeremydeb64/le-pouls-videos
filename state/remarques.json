@@ -2,12 +2,6 @@
  {
   "date": "vendredi, 13 novembre 2026",
   "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Sur l'image prélevée du versus, la colonne « Contre » est entièrement vide (ni titre « Les opposants », ni points), alors que la colonne « Pour » est remplie : traitement graphique asymétrique entre les deux camps."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
   "type": "frise",
   "constat": "La légende « Cigarettes électroniques jetables » ne correspond pas à la photo : on voit un appareil rechargeable (mod) à écran, et non une puff jetable."
  },
@@ -358,5 +352,11 @@
   "gravite": "important",
   "type": "photo",
   "constat": "Sur l'image prélevée de la scène bigFigure, la valeur « 73 » et le préfixe « Environ » ne sont pas encore affichés alors que le sous-titre dit « perdraient environ ». Si c'est une animation d'entrée, l'image reste à vérifier."
+ },
+ {
+  "date": "vendredi, 4 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Scène bigFigure « 23 ans de travaux » (0,2 s à 4,26 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
  }
 ]
