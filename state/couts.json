@@ -3496,6 +3496,11 @@
    "date": "2026-12-04T13:09:51.809Z",
    "etiquette": "édition jour 2026-12-04",
    "usd": 0.4496
+  },
+  {
+   "date": "2026-12-05T02:36:29.346Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -3681,7 +3686,7 @@
   "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379
  },
  "soldes": {
-  "date": "2026-12-04T13:09:51.825Z",
+  "date": "2026-12-05T02:36:29.414Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 285,
@@ -3695,5 +3700,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-04T13:09:53.218Z"
+ "maj": "2026-12-05T02:36:29.987Z"
 }
