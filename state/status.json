@@ -10,106 +10,6 @@
  "messages": [
   {
    "agent": "veilleur",
-   "texte": "266 articles lus, je regroupe par sujet.",
-   "t": "2026-12-01T03:45:24.005Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Conseil fédéral : le ticket UDC, dont le Valaisan Michael Graber, à J-9 ». Un Valaisan peut entrer au Conseil fédéral dans neuf jours, et le sujet s'explique en une phrase. Le ticket fait aussi polémique (affaires Graber, absence de candidat romand), donc à traiter avec précision.",
-   "t": "2026-12-01T03:45:49.135Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Temps.",
-   "t": "2026-12-01T03:45:49.140Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-01T03:47:21.739Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Faits vérifiés : dates (9 décembre, mardi 1er et mardi 8), âge de Graber, départ d'Amherd, Schnegg, immunité. Tout est juste. Il reste trois points à corriger. 1) Rééquilibre soutiens et critiques, aujourd'hui environ 5 segments contre 13. Condense les critiques, ajoute un élément côté soutiens (par exemple le regret exprimé par les deux candidats) et retire « même ». 2) Précise pourquoi il n'y a pas de poursuites : l'immunité n'a pas été levée. 3) Recale la frise sur la voix : « Fin mars 2025 » à seg 26 ou 27, et l'item « Élection 2026 » ne doit pas tomber sur « 2025 ». Mineurs : titre et recherche de la photo « Un épisode de 2024 », et « Dernières auditions » à remplacer par « Auditions ».",
-   "t": "2026-12-01T03:48:00.996Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-01T03:48:00.999Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-01T03:49:24.393Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Corrections 2, 4 et 5 bien faites (immunité reformulée, titre « L'altercation de 2024 », libellé « Auditions » et Schnegg ajouté aux faits). Il reste deux points mineurs : l'équilibre de temps de parole dans la scène versus (correction 1 partielle) et le calage de la frise sur 2025/2026 (correction 3). Le contrôle passe en OK, ces points peuvent être améliorés sans nouvel aller-retour.",
-   "t": "2026-12-01T03:49:44.561Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-01T03:49:44.563Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 17 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-01T03:50:15.270Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-01T03:50:19.654Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-01T03:50:20.319Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-01T03:50:20.708Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-01T03:50:20.711Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-01T03:51:32.485Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points à corriger : la redondance sur la scène photo (« Palais fédéral » répété) et sur la carte (« Brig-Glis » répété), l'étiquette de carte coupée, et deux scènes photoRonde sans sous-titres sur l'image prélevée. Vérifie aussi que la scène versus est complète une fois les cartes animées. Le reste de la charte et le son sont corrects.",
-   "t": "2026-12-01T03:52:10.158Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.83 $ (Claude + ElevenLabs).",
-   "t": "2026-12-01T03:52:11.416Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-01T03:52:11.418Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 18534 crédits restants ce mois-ci.",
-   "t": "2026-12-02T11:43:13.027Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-02T11:43:13.030Z"
-  },
-  {
-   "agent": "veilleur",
    "texte": "288 articles lus, je regroupe par sujet.",
    "t": "2026-12-02T11:43:20.221Z"
   },
@@ -407,114 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-04T13:09:53.227Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 9715 crédits restants ce mois-ci.",
+   "t": "2026-12-05T13:05:03.304Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-05T13:05:03.308Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "236 articles lus, je regroupe par sujet.",
+   "t": "2026-12-05T13:05:11.122Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « JO 2038 : 200 millions de la Confédération, sans vote populaire ». Décision fédérale récente, 200 millions en jeu, et une grogne visible chez les Valaisans : un sujet qu'on peut résumer en une minute.",
+   "t": "2026-12-05T13:05:28.737Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS.",
+   "t": "2026-12-05T13:05:28.743Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-05T13:07:19.411Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Pas de souci de fond sur les chiffres (200 millions, 2,2 milliards, unanimité du Conseil des États, CIO au printemps 2027), ni sur l'équilibre pour/contre. À corriger : 1) ton sobre sur Crans-Montana (retire [energetic], contexte de l'incendie) ; 2) frise : l'item « Oui du Conseil des États » tombe sur la phrase du calendrier, à réaligner ; 3) « le rapporteur » est probablement une rapporteuse (Mme Revaz, National), à reformuler (« Au Parlement, on a jugé le calendrier trop serré ») ; 4) « sénateur vert » : à vérifier ou dire « un élu vert » ; 5) « Mercredi dernier » devient « Mercredi » ; 6) mineur : ajoute la part des fonds privés au graphique et corrige la source du Nouvelliste.",
+   "t": "2026-12-05T13:08:10.593Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-05T13:08:10.596Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-05T13:09:18.129Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections bloquantes et importantes sont faites : ton sobre sur Crans-Montana, frise recalée sur la voix, « rapporteur » retiré, « Mercredi, le Conseil des États » au lieu de « Mercredi dernier », note sur les fonds privés, Le Nouvelliste retiré des sources. Reste deux points mineurs à arbitrer, sans blocage pour la publication.",
+   "t": "2026-12-05T13:09:34.502Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le dialogue à Lucie et Arthur.",
+   "t": "2026-12-05T13:09:34.505Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 18 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-05T13:10:03.204Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-05T13:10:03.637Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : PhilippeA / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-05T13:10:04.300Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-05T13:10:05.208Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-05T13:10:05.212Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-05T13:11:37.192Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Carte « Crans-Montana » : le sous-titre répète le titre, tu peux le remplacer par une info utile ? Versus : la carte « Les critiques » apparaît-elle bien à l'écran ? Barres : le total doit s'arrêter sur 2200 et « francs » ne doit pas rester seul à la ligne.",
+   "t": "2026-12-05T13:12:02.687Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.82 $ (Claude + ElevenLabs).",
+   "t": "2026-12-05T13:12:03.285Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-05T13:12:03.288Z"
   }
  ],
- "maj": "2026-12-04T13:10:12.310Z",
+ "maj": "2026-12-05T13:12:18.209Z",
  "episodes": [
-  {
-   "id": "2026-11-11-jour-telecabine-de-sion-30-millions-qui-paie",
-   "titre": "Télécabine de Sion : 30 millions, qui paie ?",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "La voix dit « pour monter de la gare de Sion au pied de la piste de l'Ours ». Le trajet de 11 minutes couvre la gare jusqu'aux Mayens de l'Hôpital, la liaison avec la piste se faisant ensuite. La formulation reste approximative, sans être fausse.",
-     "correction_demandee": "Si possible, dire « jusqu'aux Mayens de l'Hôpital, au pied de la piste de l'Ours » dans la voix. Titre : « *11 minutes* de la gare aux Mayens » serait plus précis."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La citation de Philippe Varone est sourcée à la fiche de faits interne, qui renvoie elle-même à Le Nouvelliste du 11.11.2026. La source primaire n'a pas été ajoutée à `faits`.",
-     "correction_demandee": "Ajouter le passage exact du Nouvelliste à `faits` si tu y as accès. Sinon, garder la citation avec la mention de la fiche de faits."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "La photo ronde Thyon 2000 reste générique (« Thyon 2000 winter »). Elle illustre bien le raccord aux pistes, mais la photo ne montre pas la télécabine ni la gare.",
-     "correction_demandee": "Facultatif : chercher une image de la remontée ou de la gare de Sion."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 13,
-     "constat": "La voix finale dit « Et la réponse de Berne au printemps. » sans l'année, alors que le corps de la voix dit « printemps 2027 ». Le récap et la frise sont corrects.",
-     "correction_demandee": "Facultatif : écrire « au printemps 2027 » dans la dernière phrase pour rester cohérent."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Sur la première image (t≈0), le titre « MOINS DE 11 MINUTES » est coupé net à sa base (y≈593). Ça ressemble à un masque d'animation en cours, mais une coupure visible reste un texte tronqué.",
-     "correction_demandee": "Vérifier l'état final du titre après l'animation d'entrée. Si la coupure persiste, corriger le masque ou le délai d'apparition."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "La photo de la gare montre une affiche « Enfin des loisirs ! » et un panneau CFF. C'est un élément de publicité mineur, pas bloquant.",
-     "correction_demandee": "Aucune correction obligatoire. Si une autre photo de la gare est disponible sans affiche, la préférer."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Le sous-titre « Moins de 11 minutes » répète le titre affiché.",
-     "correction_demandee": "Optionnel : faire démarrer le sous-titre à « au pied de la piste de l'Ours » pour éviter la redondance."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Sur la carte, le titre « Sion » et le sous-titre « Sion » sont identiques. C'est redondant, et la carte ne dure que 6 s.",
-     "correction_demandee": "Remplacer le sous-titre par une information utile (par exemple « Départ de la télécabine ») ou le supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Sur les images prélevées de la scène « Qui paie quoi ? », seules les barres Actionnaires et Emprunts apparaissent. La barre « Aides espérées » (18 millions, en accent) n'est pas visible. Le compteur d'Emprunts affiche 2 millions alors que la donnée est de 6 : c'est probablement un compteur en cours d'animation.",
-     "correction_demandee": "Vérifier que les trois barres sont bien présentes à leur moment d'apparition et que les compteurs finissent sur les valeurs exactes (6 millions pour Emprunts)."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Le titre « Dossier à l'examen à Berne » laisse « Berne » seul en deuxième ligne (mot orphelin).",
-     "correction_demandee": "Reformuler plus court (par exemple « Examen du dossier à Berne ») pour tenir sur une ligne ou équilibrer les deux lignes."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Sur l'image prélevée de la frise « Et pour l'ouverture ? », seul le premier item (« Aucune date annoncée ») est visible. Le second item (« Environ 2 ans de travaux », à 3,98 s dans la scène) n'apparaît pas sur l'image.",
-     "correction_demandee": "Vérifier que le second item apparaît bien à son moment prévu et qu'il reste affiché jusqu'à la fin de la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 12,
-     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Réponse de Berne : printemps 2027 » (prévu à 4,8 s) n'apparaît pas.",
-     "correction_demandee": "Vérifier que l'item 3 apparaît bien et reste lisible jusqu'à la fin de la scène, sans chevauchement avec les sous-titres."
-    }
-   ],
-   "description_tiktok": "Une télécabine de 30 millions entre la gare de Sion et la piste de l'Ours : qui paie quoi, et qu'est-ce qui est vraiment confirmé ?\nSources : Le Nouvelliste, Rhône FM, La Télé\n#Valais #Sion #4Vallées #Télécabine #Ski",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Télécabine Sion - piste de l'Ours : la Ville mettra 3,6 millions et en espère 18 du Canton",
-     "url": "https://www.lenouvelliste.ch/valais/valais-central/sion-district/sion-commune/telecabine-sion-piste-de-lours--la-ville-mettra-36-millions-et-en-espere-18-du-canton-1521214"
-    },
-    {
-     "media": "Rhône FM",
-     "titre": "Sion : la liaison câblée entre la ville et son coteau se précise",
-     "url": "https://www.rhonefm.ch/suisse/sion-la-liaison-cablee-entre-la-ville-et-son-coteau-se-precise-1854189"
-    },
-    {
-     "media": "La Télé",
-     "titre": "Sion : la future télécabine vers les Mayens de l'Hôpital se précise",
-     "url": "https://latele.ch/articles/sion-la-liaison-cablee-entre-la-ville-et-son-coteau-se-precise"
-    }
-   ],
-   "mp4": "out/telecabine-sion-piste-de-l-ours-30-millions-qui-pa/2026-11-11-jour-telecabine-de-sion-30-millions-qui-paie.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.7,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-11-jour-telecabine-de-sion-30-millions-qui-paie/LePouls_2026-11-11-jour-telecabine-de-sion-30-millions-qui-paie.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/18Vd7BSLxEYpM12os3pyonMKkislmf18y",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/16"
-  },
   {
    "id": "2026-11-11-histoire-telecabine-de-sion-30-millions-qui-paie",
    "titre": "Télécabine de Sion : 30 millions, qui paie ?",
@@ -2141,6 +2037,79 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027/LePouls_2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1wIEML_Oqe4k8Guhne4lcozjOIpw7k0Vs",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/32"
+  },
+  {
+   "id": "2026-12-05-jour-jo-2038-200-millions-sans-vote",
+   "titre": "JO 2038 : 200 millions sans vote",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "Carte versus « Les critiques » : le point « Pression regrettée par un élu vert » reste présenté comme un argument général alors qu'il vient d'un seul élu (Fabien Fivaz). La correction demandée n'a pas été appliquée.",
+     "correction_demandee": "Remplacer par « Pression ressentie par des sénateurs », ou supprimer le point si la place manque."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "La phrase « Au Parlement, on a jugé le calendrier trop serré » ne précise plus que le calendrier concerne le référendum. Le rapporteur a bien été retiré, donc pas d'erreur de genre ni de lieu.",
+     "correction_demandee": "Optionnel : écrire « trop serré pour un référendum » pour lever toute ambiguïté."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Scène versus (« Deux regards sur le projet ») : sur l'image prélevée, la carte « Les critiques » est entièrement vide (ni titre ni points) alors que la carte « Les partisans » est remplie. Si c'est un décalage d'animation (point contre à 6,78 s), l'image reste incohérente avec la donnée.",
+     "correction_demandee": "Vérifier que la carte « Les critiques » et ses deux points apparaissent bien à l'animation. Si l'image prélevée est bien prise à ce moment, corriger le timing ou l'animation d'entrée."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous.",
+     "correction_demandee": "Remplacer le sous-titre par une information complémentaire courte (par exemple « Ski alpin et ski de fond » si c'est exact, ou « Station valaisanne » avec la source), ou supprimer le sous-titre."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "Scène barres : la valeur « 2195 millions de francs » ne correspond pas à la donnée (2200) ; sur l'image, le libellé se coupe en « 2195 millions de / francs », « francs » restant seul sur la deuxième ligne. Il s'agit probablement d'un comptage en cours, mais la valeur finale devra être 2200 et le libellé doit tenir proprement.",
+     "correction_demandee": "Vérifier que le compteur s'arrête bien sur 2200. Élargir la zone du libellé ou raccourcir le texte pour éviter le mot orphelin « francs »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Scène frise : sur l'image prélevée au début de la scène, aucun item n'est visible (« D'ici le printemps » à 3,7 s, « Printemps 2027 » à 5,6 s). Probablement une animation d'entrée, mais l'image ne permet pas de contrôler le calendrier.",
+     "correction_demandee": "Vérifier sur une image prélevée après 5,6 s que les deux items sont bien affichés et lisibles."
+    }
+   ],
+   "description_tiktok": "200 millions de la Confédération pour les JO d'hiver 2038, sans vote populaire. Ce qui est prévu en Valais, et les arguments des deux côtés.\nSources : RTS, Rhône FM, Blick, Le Temps\n#Valais #CransMontana #JO2038 #Suisse",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Le Parlement soutient l'organisation des Jeux olympiques 2038 en Suisse sans passer par les urnes",
+     "url": "https://www.rts.ch/info/suisse/2026/article/jo-2038-le-parlement-soutient-la-candidature-suisse-sans-vote-29435170.html"
+    },
+    {
+     "media": "Rhône FM",
+     "titre": "Référendum demandé pour la candidature aux Jeux olympiques",
+     "url": "https://www.rhonefm.ch/suisse/referendum-demande-pour-la-candidature-aux-jeux-olympiques-1461208"
+    },
+    {
+     "media": "Blick",
+     "titre": "Ce qu'il faut savoir sur les Jeux d'hiver 2038 en Suisse",
+     "url": "https://www.blick.ch/fr/sport/jeux-olympiques/ce-quil-faut-savoir-sur-les-jeux-dhiver-2038-en-suisse/w2cr3fs"
+    },
+    {
+     "media": "Le Temps",
+     "titre": "La gauche et l'UDC demandent que la candidature de la Suisse aux Jeux olympiques 2038 soit soumise au référendum",
+     "url": "https://www.letemps.ch/sport/la-gauche-et-l-udc-demandent-que-la-candidature-de-la-suisse-aux-jeux-olympiques-2038-soit-soumise-au-referendum"
+    }
+   ],
+   "mp4": "out/jo-2038-200-millions-de-la-confederation-sans-vote/2026-12-05-jour-jo-2038-200-millions-sans-vote.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.8046,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-05-jour-jo-2038-200-millions-sans-vote/LePouls_2026-12-05-jour-jo-2038-200-millions-sans-vote.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1L1fKvPMYDbipPfpHhrPDwa2eU_NnBgz2",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/33"
   }
  ]
 }

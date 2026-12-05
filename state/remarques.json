@@ -2,18 +2,6 @@
  {
   "date": "vendredi, 13 novembre 2026",
   "gravite": "important",
-  "type": "frise",
-  "constat": "La légende « Cigarettes électroniques jetables » ne correspond pas à la photo : on voit un appareil rechargeable (mod) à écran, et non une puff jetable."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Sur l'image prélevée de la frise « La suite », seuls les items « Jeudi » et « Maintenant » sont visibles. Le troisième item « Peut-être / Changement de loi » (prévu à 2,8 s) n'apparaît pas sur cette image."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
   "type": "outro",
   "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 (« Une étude, pas une interdiction », prévu à 4,28 s) et 3 (« Rien ne change pour l'instant », prévu à 6,7 s) n'apparaissent pas."
  },
@@ -358,5 +346,17 @@
   "gravite": "important",
   "type": "photoRonde",
   "constat": "Scène bigFigure « 23 ans de travaux » (0,2 s à 4,26 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "samedi, 5 décembre 2026",
+  "gravite": "important",
+  "type": "versus",
+  "constat": "Scène versus (« Deux regards sur le projet ») : sur l'image prélevée, la carte « Les critiques » est entièrement vide (ni titre ni points) alors que la carte « Les partisans » est remplie. Si c'est un décalage d'animation (point contre à 6,78 s), l'image reste incohérente avec la donnée."
+ },
+ {
+  "date": "samedi, 5 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous."
  }
 ]

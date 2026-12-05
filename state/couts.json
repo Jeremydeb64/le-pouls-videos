@@ -3169,6 +3169,106 @@
    "unite": "tokens",
    "usd": 0.0036,
    "execution": "édition jour 2026-12-04"
+  },
+  {
+   "date": "2026-12-05T13:05:28.735Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 97918,
+   "unite": "tokens",
+   "usd": 0.011,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:07:19.405Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 71736,
+   "unite": "tokens",
+   "usd": 0.2908,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:07:19.405Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:08:10.592Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 94863,
+   "unite": "tokens",
+   "usd": 0.2438,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:08:10.592Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:09:18.126Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39296,
+   "unite": "tokens",
+   "usd": 0.1806,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:09:34.501Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 17496,
+   "unite": "tokens",
+   "usd": 0.0033,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:09:58.186Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "elevenlabs",
+   "operation": "dialogue",
+   "quantite": 348,
+   "unite": "crédits",
+   "usd": 0.0278,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:10:03.195Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 76,
+   "unite": "secondes",
+   "usd": 0.0046,
+   "execution": "édition jour 2026-12-05"
+  },
+  {
+   "date": "2026-12-05T13:12:02.686Z",
+   "contexte": "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20143,
+   "unite": "tokens",
+   "usd": 0.0037,
+   "execution": "édition jour 2026-12-05"
   }
  ],
  "executions": [
@@ -3501,6 +3601,11 @@
    "date": "2026-12-05T02:36:29.346Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-05T13:12:02.692Z",
+   "etiquette": "édition jour 2026-12-05",
+   "usd": 0.8156
   }
  ],
  "par_jour": {
@@ -3635,6 +3740,12 @@
    "elevenlabs": 0.026,
    "higgsfield": 0,
    "total": 0.4496
+  },
+  "2026-12-05": {
+   "anthropic": 0.7832,
+   "elevenlabs": 0.0324,
+   "higgsfield": 0,
+   "total": 0.8156
   }
  },
  "par_mois": {
@@ -3645,10 +3756,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 2.5131,
-   "elevenlabs": 0.1973,
+   "anthropic": 3.2963,
+   "elevenlabs": 0.2297,
    "higgsfield": 0,
-   "total": 2.7104
+   "total": 3.526
   }
  },
  "par_video": {
@@ -3683,22 +3794,23 @@
   "2026-12-01-jour-conseil-federal-le-ticket-udc-dont-le-valaisan-mic": 0.8187,
   "2026-12-02-jour-batiments-historiques-en-valais-des-communes-qui-n": 0.6576,
   "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505,
-  "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379
+  "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379,
+  "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote": 0.8046
  },
  "soldes": {
-  "date": "2026-12-05T02:36:29.414Z",
+  "date": "2026-12-05T13:12:02.717Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 285,
+   "credits_utilises": 645,
    "credits_mois": 10000,
-   "credits_restants": 9715,
+   "credits_restants": 9355,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -6.052,
+   "credit_estime_restant_usd": -6.8352,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-05T02:36:29.987Z"
+ "maj": "2026-12-05T13:12:03.279Z"
 }

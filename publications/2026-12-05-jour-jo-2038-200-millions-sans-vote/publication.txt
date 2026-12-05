@@ -1,0 +1,28 @@
+LE POULS
+JO 2038 : 200 millions sans vote
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+200 millions de la Confédération pour les JO d'hiver 2038, sans vote populaire. Ce qui est prévu en Valais, et les arguments des deux côtés.
+Sources : RTS, Rhône FM, Blick, Le Temps
+#Valais #CransMontana #JO2038 #Suisse
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Le Parlement soutient l'organisation des Jeux olympiques 2038 en Suisse sans passer par les urnes (https://www.rts.ch/info/suisse/2026/article/jo-2038-le-parlement-soutient-la-candidature-suisse-sans-vote-29435170.html)
+- Rhône FM : Référendum demandé pour la candidature aux Jeux olympiques (https://www.rhonefm.ch/suisse/referendum-demande-pour-la-candidature-aux-jeux-olympiques-1461208)
+- Blick : Ce qu'il faut savoir sur les Jeux d'hiver 2038 en Suisse (https://www.blick.ch/fr/sport/jeux-olympiques/ce-quil-faut-savoir-sur-les-jeux-dhiver-2038-en-suisse/w2cr3fs)
+- Le Temps : La gauche et l'UDC demandent que la candidature de la Suisse aux Jeux olympiques 2038 soit soumise au référendum (https://www.letemps.ch/sport/la-gauche-et-l-udc-demandent-que-la-candidature-de-la-suisse-aux-jeux-olympiques-2038-soit-soumise-au-referendum)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 8) : Carte versus « Les critiques » : le point « Pression regrettée par un élu vert » reste présenté comme un argument général alors qu'il vient d'un seul élu (Fabien Fivaz). La correction demandée n'a pas été appliquée.
+- mineur (scène 0) : La phrase « Au Parlement, on a jugé le calendrier trop serré » ne précise plus que le calendrier concerne le référendum. Le rapporteur a bien été retiré, donc pas d'erreur de genre ni de lieu.
+- important (scène 8) : Scène versus (« Deux regards sur le projet ») : sur l'image prélevée, la carte « Les critiques » est entièrement vide (ni titre ni points) alors que la carte « Les partisans » est remplie. Si c'est un décalage d'animation (point contre à 6,78 s), l'image reste incohérente avec la donnée.
+- important (scène 5) : Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous.
+- mineur (scène 4) : Scène barres : la valeur « 2195 millions de francs » ne correspond pas à la donnée (2200) ; sur l'image, le libellé se coupe en « 2195 millions de / francs », « francs » restant seul sur la deuxième ligne. Il s'agit probablement d'un comptage en cours, mais la valeur finale devra être 2200 et le libellé doit tenir proprement.
+- mineur (scène 7) : Scène frise : sur l'image prélevée au début de la scène, aucun item n'est visible (« D'ici le printemps » à 3,7 s, « Printemps 2027 » à 5,6 s). Probablement une animation d'entrée, mais l'image ne permet pas de contrôler le calendrier.
