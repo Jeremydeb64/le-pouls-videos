@@ -3606,6 +3606,11 @@
    "date": "2026-12-05T13:12:02.692Z",
    "etiquette": "édition jour 2026-12-05",
    "usd": 0.8156
+  },
+  {
+   "date": "2026-12-06T01:51:49.198Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -3798,12 +3803,12 @@
   "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote": 0.8046
  },
  "soldes": {
-  "date": "2026-12-05T13:12:02.717Z",
+  "date": "2026-12-06T01:51:49.256Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 645,
+   "credits_utilises": 679,
    "credits_mois": 10000,
-   "credits_restants": 9355,
+   "credits_restants": 9321,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
@@ -3812,5 +3817,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-05T13:12:03.279Z"
+ "maj": "2026-12-06T01:51:49.904Z"
 }
