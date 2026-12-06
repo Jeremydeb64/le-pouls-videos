@@ -1,41 +1,5 @@
 [
  {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 (« Une étude, pas une interdiction », prévu à 4,28 s) et 3 (« Rien ne change pour l'instant », prévu à 6,7 s) n'apparaissent pas."
- },
- {
-  "date": "vendredi, 13 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "La scène récapitulatif (52,74 s à 61,58 s, environ 9 s) n'a pas de sous-titres sur les images, alors que ce n'est pas une scène exemptée (contrairement à statement et outro). Si la voix énonce les items pendant cette scène, la couverture des sous-titres est incomplète."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Le titre « Le départ de Cremo » est répété presque à l'identique par le sous-titre « et aujourd'hui, le départ de Cremo. ». Le mot-clé apparaît deux fois dans le même écran."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Deux noms différents pour le même site : le titre dit « Sierre, Turtmann-Unterems » et le cartouche et le bas d'écran disent « Sierre et Tourtemagne ». Le spectateur voit deux noms pour un seul lieu."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Scène bigFigure « 17 millions de perte » : aucun sous-titre visible sur l'image prélevée. Ce n'est pas une scène exemptée (seuls statement et outro le sont), donc la voix doit être sous-titrée."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Cartouche « PRÈS DE LA MOITIÉ DE LA RACLETTE AOP » sur deux lignes, avec « AOP » seul en deuxième ligne (mot orphelin). Le sous-titre « de la raclette du Valais AOP. » répète le même libellé."
- },
- {
   "date": "samedi, 14 novembre 2026",
   "gravite": "important",
   "type": "bigFigure",
@@ -358,5 +322,41 @@
   "gravite": "important",
   "type": "carte",
   "constat": "Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "avantApres",
+  "constat": "Scène avantApres : la flèche pointe vers le bas alors que le texte annonce « +33 % » et que la valeur passe de 300 à 400 francs. Le visuel contredit la donnée."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Photo de la scène photoRonde « Un projet pour le Parlement » : la légende affiche « Palais fédéral, Berne », mais l'image montre la vieille ville de Berne avec sa tour (cathédrale), pas le Palais fédéral. La légende est trompeuse."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Scène bigFigure « Qui est concerné ? » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seul l'item 1 apparaît ; les items 2 (3,64 s) et 3 (6,20 s) ne sont pas visibles à cet instant."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "versus",
+  "constat": "Scène versus « Deux regards sur le projet » : sur l'image prélevée, la carte « Les critiques / PS Suisse » est entièrement vide alors que la carte « Conseil fédéral » est remplie. Si c'est un décalage d'animation (point contre à 5 s), l'image reste incohérente avec la donnée."
+ },
+ {
+  "date": "dimanche, 6 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé."
  }
 ]

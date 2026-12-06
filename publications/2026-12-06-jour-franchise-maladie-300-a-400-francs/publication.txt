@@ -1,0 +1,30 @@
+LE POULS
+Franchise maladie : 300 à 400 francs ?
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+La franchise minimale pourrait passer de 300 à 400 francs. Ce que ça change, et ce qu'en disent le Conseil fédéral et le PS Suisse.
+Sources : Le Temps, admin.ch, Medinside, PS Suisse
+#Suisse #Valais #AssuranceMaladie #Franchise #Primes
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Temps : Assurance maladie: la franchise minimale devrait être augmentée à 400 francs, une première depuis 2004 (https://www.letemps.ch/suisse/assurance-maladie-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-une-premiere-depuis-2004)
+- admin.ch (Confédération) : Assurance-maladie: le Conseil fédéral propose un mécanisme d'adaptation de la franchise minimale (https://www.admin.ch/fr/newnsb/W1xCVeRHX8ZR)
+- Medinside : Après 22 ans: le Conseil fédéral veut porter la franchise minimale à 400 francs (https://www.medinside.ch/fr/apres-22-ans-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-20261204)
+- PS Suisse : Une franchise minimale plus élevée touche justement les plus malades (https://www.sp-ps.ch/fr/artikel/une-franchise-minimale-plus-elevee-touche-justement-les-plus-malades/)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 1) : La scène statement « 100 francs de plus » couvre les seg 0 à 2 (environ 14 mots). Sa durée réelle ne se vérifie qu'en phase vidéo. Le kicker « Franchise de base » précise le sens, ce qui est suffisant.
+- important (scène 3) : Scène avantApres : la flèche pointe vers le bas alors que le texte annonce « +33 % » et que la valeur passe de 300 à 400 francs. Le visuel contredit la donnée.
+- important (scène 2) : Photo de la scène photoRonde « Un projet pour le Parlement » : la légende affiche « Palais fédéral, Berne », mais l'image montre la vieille ville de Berne avec sa tour (cathédrale), pas le Palais fédéral. La légende est trompeuse.
+- important (scène 9) : Scène bigFigure « Qui est concerné ? » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 11) : Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seul l'item 1 apparaît ; les items 2 (3,64 s) et 3 (6,20 s) ne sont pas visibles à cet instant.
+- important (scène 8) : Scène versus « Deux regards sur le projet » : sur l'image prélevée, la carte « Les critiques / PS Suisse » est entièrement vide alors que la carte « Conseil fédéral » est remplie. Si c'est un décalage d'animation (point contre à 5 s), l'image reste incohérente avec la donnée.
+- important (scène 7) : Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé.
+- mineur (scène 6) : Pastille « CE N'EST PAS TOUT » : apostrophe droite, alors que les autres pastilles utilisent l'apostrophe typographique (C'EST, D'ABORD).

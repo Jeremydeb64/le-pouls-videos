@@ -1,138 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
+  "scenariste": "travaille",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "veilleur",
-   "texte": "288 articles lus, je regroupe par sujet.",
-   "t": "2026-12-02T11:43:20.221Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Bâtiments historiques en Valais : des communes qui ne suivent pas la loi ». Cinq médias valaisans et romands reprennent le même fait le 1er et le 2 décembre, avec une question simple : qui protège le patrimoine de nos villages ?",
-   "t": "2026-12-02T11:43:39.957Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Temps.",
-   "t": "2026-12-02T11:43:39.963Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-02T11:45:04.611Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Bon sujet, clair et bien équilibré, avec une attribution correcte à Patrimoine suisse. Trois points à corriger : 1) supprime ou sources « le Canton a rappelé leurs obligations plusieurs fois », qui n'est pas dans les faits ; 2) remplace « le travail n'a même pas commencé » par une phrase sourcée (« les 104 autres n'ont pas encore leur inventaire validé ») ou supprime-la ; 3) précise « bâtiments locaux » dans l'item 2 du récapitulatif pour garder la nuance de la spécialiste. Côté mineur, mets « jugés menacés » dans la carte et le récapitulatif, et neutralise la légende « Selon Patrimoine suisse » de la photo d'ouverture.",
-   "t": "2026-12-02T11:45:38.428Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-02T11:45:38.432Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-02T11:46:30.392Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : phrases non sourcées retirées, « Les 104 autres » remplace l'affirmation sur le travail non commencé, la nuance « bâtiments locaux » est conservée, l'attribution à Patrimoine suisse est rétablie, la légende de la photo d'Evolène est neutre et « État du Valais » figure dans les sources. Il reste une coquille à corriger sur l'écran : « ne peut forcer » devient « ne peut pas forcer ».",
-   "t": "2026-12-02T11:46:42.100Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-02T11:46:42.102Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 14 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-02T11:47:10.795Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-02T11:47:11.534Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-02T11:47:12.606Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-02T11:47:13.285Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-02T11:47:13.289Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-02T11:48:30.511Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points à vérifier avant publication : le titre de la carte est répété en sous-titre, les items de la frise et du récapitulatif doivent être visibles à leur horodatage, et l'animation du compteur de la scène d'ouverture doit être terminée sur l'image de contrôle. La photo de la scène 6 gagnerait à montrer un village valaisan.",
-   "t": "2026-12-02T11:48:53.143Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.67 $ (Claude + ElevenLabs).",
-   "t": "2026-12-02T11:48:54.516Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-02T11:48:54.519Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 14865 crédits restants ce mois-ci.",
-   "t": "2026-12-03T13:05:14.056Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-03T13:05:14.059Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "269 articles lus, je regroupe par sujet.",
-   "t": "2026-12-03T13:05:22.852Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Valeur locative : fin de l'impôt sur le loyer fictif, impôt immobilier pour les résidences secondaires ? ». Une mise en consultation cantonale publiée aujourd'hui, qui touche directement les propriétaires et les détenteurs de résidences secondaires. Le Scénariste doit vérifier dans le communiqué officiel le montant ou la comparaison avant/après avant de créer les infographies, car le texte de Le Nouvelliste n'est accessible que par son titre.",
-   "t": "2026-12-03T13:05:43.180Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Canton du Valais.",
-   "t": "2026-12-03T13:05:43.187Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-03T13:07:54.514Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Texte globalement juste, les chiffres 73 / 54 / 19, les dates 2029 et 30 janvier correspondent aux sources. Trois points à corriger : 1) la consultation est lancée par le Département des finances et de l'énergie selon La Télé, pas par « le Conseil d'État » avec « sa loi ». Parle du Canton et d'un projet de loi, et remplace la source du Nouvelliste (page d'accueil) par un lien d'article précis. 2) Décale la scène barres pour que 73 et 54 apparaissent quand ils sont dits (début de barres au segment 38, photo prolongée jusqu'au 37). 3) Remplace « valeur cadastrale » par « valeur officielle du bien » ou explique-la.",
-   "t": "2026-12-03T13:08:29.362Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Je reprends le script avec les corrections du contrôle.",
@@ -407,84 +282,135 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-05T13:12:03.288Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 9321 crédits restants ce mois-ci.",
+   "t": "2026-12-06T13:05:12.445Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-06T13:05:12.448Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "251 articles lus, je regroupe par sujet.",
+   "t": "2026-12-06T13:05:19.792Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Franchise maladie : 300 à 400 francs ? ». Tout le monde est concerné, le chiffre est simple (300 → 400 francs) et la communication officielle du Conseil fédéral permet de tout vérifier.",
+   "t": "2026-12-06T13:05:34.131Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Temps.",
+   "t": "2026-12-06T13:05:34.137Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-06T13:06:57.905Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits, les chiffres et les dates sont corrects (vendredi 4 décembre, 300 à 400 francs, 2004, 45 % en 2025). La neutralité est respectée : le Conseil fédéral et le PS Suisse ont chacun 2 points et un temps de parole comparable. Il y a une correction à faire : la frise « Une franchise figée » affiche « Aujourd'hui / Projet à 400 francs », ce qui laisse croire que la franchise est déjà à 400 francs. Corrige l'étiquette et cale l'item 2 sur ce que dit la voix. Deux retouches mineures : ajoute PS Suisse aux sources de l'outro, et source la phrase sur la hausse des coûts de la santé.",
+   "t": "2026-12-06T13:07:28.556Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-06T13:07:28.559Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-06T13:08:15.675Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les quatre corrections sont faites : la frise ne suggère plus une franchise déjà à 400 francs, « Les coûts augmentent » n'a plus de chiffre non sourcé, PS Suisse figure dans l'outro, et le statement d'ouverture est précisé par son kicker. Un seul point reste à vérifier en vidéo : la durée de la première scène (moins de 6 secondes).",
+   "t": "2026-12-06T13:08:23.591Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Arthur.",
+   "t": "2026-12-06T13:08:23.593Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 18 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-06T13:08:44.549Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Maps.interlude / Wikimedia Commons, CC BY 4.0.",
+   "t": "2026-12-06T13:08:45.256Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-06T13:08:45.889Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-06T13:08:46.392Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Superikonoskop / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-06T13:08:47.145Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-06T13:08:47.148Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-06T13:09:47.367Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points bloquants à corriger : la photo de la scène 2 est une carte de monnaies hors sujet (à remplacer), et la carte « Projet » de la scène 4 affiche 395 au lieu de 400. Côté mise en page : le mot « ASSURÉS » est orphelin dans la pastille de la scène 6, la carte « Contre » de la scène 9 reste vide sur l'image prélevée, et les scènes 10 et 12 n'ont pas de sous-titres (la scène 10 affiche 33 au lieu de 45). Peux-tu corriger et renvoyer ?",
+   "t": "2026-12-06T13:10:15.610Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-12-06T13:10:15.614Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "8 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-12-06T13:10:28.738Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-06T13:11:18.053Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à reprendre : la flèche de la scène 300 → 400 francs doit monter, la légende « Palais fédéral » ne correspond pas à la photo de Berne, et il manque des sous-titres sur les scènes bigFigure et recap. Je vérifie aussi que les cartes du versus et les items de la frise apparaissent bien à l'écran. Tu peux corriger et on relance le contrôle ?",
+   "t": "2026-12-06T13:11:45.487Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.55 $ (Claude + ElevenLabs).",
+   "t": "2026-12-06T13:11:45.931Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-06T13:11:45.934Z"
   }
  ],
- "maj": "2026-12-05T13:12:18.209Z",
+ "maj": "2026-12-06T13:12:01.993Z",
  "episodes": [
-  {
-   "id": "2026-11-11-histoire-telecabine-de-sion-30-millions-qui-paie",
-   "titre": "Télécabine de Sion : 30 millions, qui paie ?",
-   "edition": "histoire",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "important",
-     "scene": 0,
-     "constat": "Sur la première image (t≈0), le titre « MOINS DE 11 MINUTES » est coupé net à sa base. Ça ressemble à un masque d'animation en cours, mais une coupure visible reste un texte tronqué. Le sous-titre « Moins de 11 minutes » répète aussi le titre mot pour mot.",
-     "correction_demandee": "Vérifier que l'animation du titre est terminée avant la première seconde. Remplacer le sous-titre par une formulation qui apporte une information (par exemple « de la gare au pied de la piste »)."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Aucun sous-titre n'apparaît sur l'image prélevée entre 10,5 s et 15,2 s. Si la voix est silencieuse sur cette plage, cela dépasse la seconde de silence autorisée.",
-     "correction_demandee": "Vérifier la piste voix sur cette plage et ajouter une phrase d'appui ou raccourcir la scène si un silence est présent."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "L'image prélevée de « Qui paie quoi ? » n'affiche que les barres Actionnaires (6 millions) et Emprunts. La barre « Aides espérées » (18 millions, en accent) n'est pas visible. Le compteur d'Emprunts affiche 4 millions alors que la donnée est de 6, probablement en cours d'animation.",
-     "correction_demandee": "Vérifier que les trois barres apparaissent et que les compteurs atteignent leurs valeurs finales (6, 6, 18) avant la fin de la scène, en particulier avant la phrase « 6 millions sont empruntés »."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Le libellé « Dossier à l'examen à Berne » passe sur deux lignes et laisse « Berne » seul (mot orphelin).",
-     "correction_demandee": "Reformuler pour tenir sur une ligne ou répartir proprement, par exemple « Dossier examiné à Berne » ou « Examen à Berne »."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Sur l'image prélevée de la frise « Et pour l'ouverture ? », seul le premier item (« Aucune date annoncée ») est visible. Le second item (« Environ 2 ans de travaux », prévu à 3,98 s) n'apparaît pas sur l'image.",
-     "correction_demandee": "Vérifier sur une image prise après 4 s que le second item apparaît bien et qu'il reste lisible jusqu'à la fin de la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "Le libellé « Tribunal cantonal » est placé sous une photo de la vieille ville de Sion. Le visuel peut laisser croire qu'il montre le tribunal.",
-     "correction_demandee": "Remplacer le libellé par « Ville de Sion » ou « Tribunal cantonal, Sion » dans la carte du lieu, ou choisir une photo qui correspond au tribunal."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 11,
-     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Réponse de Berne : printemps 2027 » (prévu à 5,18 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier sur une image prise après 5,2 s que l'item 3 apparaît bien."
-    }
-   ],
-   "description_tiktok": "Une télécabine de 30 millions entre la gare de Sion et les Mayens de l'Ours, au pied de la piste : qui paie quoi, et qu'est-ce qui est vraiment confirmé ?\nSources : Le Nouvelliste, Rhône FM, La Télé\n#Valais #Sion #4Vallées #Télécabine #Ski",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Télécabine Sion - piste de l'Ours : la Ville mettra 3,6 millions et en espère 18 du Canton",
-     "url": "https://www.lenouvelliste.ch/valais/valais-central/sion-district/sion-commune/telecabine-sion-piste-de-lours--la-ville-mettra-36-millions-et-en-espere-18-du-canton-1521214"
-    },
-    {
-     "media": "Rhône FM",
-     "titre": "Sion : la liaison câblée entre la ville et son coteau se précise",
-     "url": "https://www.rhonefm.ch/suisse/sion-la-liaison-cablee-entre-la-ville-et-son-coteau-se-precise-1854189"
-    },
-    {
-     "media": "La Télé",
-     "titre": "Sion : la future télécabine vers les Mayens de l'Hôpital se précise",
-     "url": "https://latele.ch/articles/sion-la-liaison-cablee-entre-la-ville-et-son-coteau-se-precise"
-    }
-   ],
-   "mp4": "out/telecabine-de-sion-30-millions-qui-paie/2026-11-11-histoire-telecabine-de-sion-30-millions-qui-paie.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.0548,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-11-histoire-telecabine-de-sion-30-millions-qui-paie/LePouls_2026-11-11-histoire-telecabine-de-sion-30-millions-qui-paie.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/18Vd7BSLxEYpM12os3pyonMKkislmf18y",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/17"
-  },
   {
    "id": "2026-11-12-jour-feux-d-artifice-le-vote-du-29-novembre",
    "titre": "Feux d'artifice : le vote du 29 novembre",
@@ -2110,6 +2036,91 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-05-jour-jo-2038-200-millions-sans-vote/LePouls_2026-12-05-jour-jo-2038-200-millions-sans-vote.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1L1fKvPMYDbipPfpHhrPDwa2eU_NnBgz2",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/33"
+  },
+  {
+   "id": "2026-12-06-jour-franchise-maladie-300-a-400-francs",
+   "titre": "Franchise maladie : 300 à 400 francs ?",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "La scène statement « 100 francs de plus » couvre les seg 0 à 2 (environ 14 mots). Sa durée réelle ne se vérifie qu'en phase vidéo. Le kicker « Franchise de base » précise le sens, ce qui est suffisant.",
+     "correction_demandee": "En phase vidéo, vérifier que la scène reste sous 6 secondes. Sinon, la couper en deux."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Scène avantApres : la flèche pointe vers le bas alors que le texte annonce « +33 % » et que la valeur passe de 300 à 400 francs. Le visuel contredit la donnée.",
+     "correction_demandee": "Remplacer la flèche descendante par une flèche montante (↑) pour l'écart 300 → 400."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Photo de la scène photoRonde « Un projet pour le Parlement » : la légende affiche « Palais fédéral, Berne », mais l'image montre la vieille ville de Berne avec sa tour (cathédrale), pas le Palais fédéral. La légende est trompeuse.",
+     "correction_demandee": "Remplacer la photo par une vue du Palais fédéral, ou changer la légende en « Vieille ville, Berne » (et ajuster le mot-clé de recherche « Bundeshaus Bern »)."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Scène bigFigure « Qui est concerné ? » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier l'affichage des sous-titres sur toute la durée de la scène (0 à 7,56 s)."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seul l'item 1 apparaît ; les items 2 (3,64 s) et 3 (6,20 s) ne sont pas visibles à cet instant.",
+     "correction_demandee": "Vérifier l'animation des items 2 et 3 et l'affichage des sous-titres pendant la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Scène versus « Deux regards sur le projet » : sur l'image prélevée, la carte « Les critiques / PS Suisse » est entièrement vide alors que la carte « Conseil fédéral » est remplie. Si c'est un décalage d'animation (point contre à 5 s), l'image reste incohérente avec la donnée.",
+     "correction_demandee": "Vérifier que les deux cartes sont remplies à la fin de l'animation, puis reprélever une image après 5 s."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé.",
+     "correction_demandee": "Vérifier l'apparition de l'item 2 et la fin du fondu du sous-titre, puis reprélever une image."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "Pastille « CE N'EST PAS TOUT » : apostrophe droite, alors que les autres pastilles utilisent l'apostrophe typographique (C'EST, D'ABORD).",
+     "correction_demandee": "Remplacer l'apostrophe droite par l'apostrophe typographique ’ pour homogénéiser la typographie."
+    }
+   ],
+   "description_tiktok": "La franchise minimale pourrait passer de 300 à 400 francs. Ce que ça change, et ce qu'en disent le Conseil fédéral et le PS Suisse.\nSources : Le Temps, admin.ch, Medinside, PS Suisse\n#Suisse #Valais #AssuranceMaladie #Franchise #Primes",
+   "sources": [
+    {
+     "media": "Le Temps",
+     "titre": "Assurance maladie: la franchise minimale devrait être augmentée à 400 francs, une première depuis 2004",
+     "url": "https://www.letemps.ch/suisse/assurance-maladie-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-une-premiere-depuis-2004"
+    },
+    {
+     "media": "admin.ch (Confédération)",
+     "titre": "Assurance-maladie: le Conseil fédéral propose un mécanisme d'adaptation de la franchise minimale",
+     "url": "https://www.admin.ch/fr/newnsb/W1xCVeRHX8ZR"
+    },
+    {
+     "media": "Medinside",
+     "titre": "Après 22 ans: le Conseil fédéral veut porter la franchise minimale à 400 francs",
+     "url": "https://www.medinside.ch/fr/apres-22-ans-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-20261204"
+    },
+    {
+     "media": "PS Suisse",
+     "titre": "Une franchise minimale plus élevée touche justement les plus malades",
+     "url": "https://www.sp-ps.ch/fr/artikel/une-franchise-minimale-plus-elevee-touche-justement-les-plus-malades/"
+    }
+   ],
+   "mp4": "out/franchise-maladie-300-a-400-francs/2026-12-06-jour-franchise-maladie-300-a-400-francs.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.5362,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-06-jour-franchise-maladie-300-a-400-francs/LePouls_2026-12-06-jour-franchise-maladie-300-a-400-francs.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1aqYgFcMHPprotT-MmIjBgtBX-o7bS3Zq",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/34"
   }
  ]
 }
