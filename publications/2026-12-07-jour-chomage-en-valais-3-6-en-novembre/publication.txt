@@ -1,0 +1,29 @@
+LE POULS
+Chômage en Valais : 3,6 % en novembre
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le chômage passe de 3,3 % à 3,6 % en Valais fin novembre : une hausse qui n'a rien d'inhabituel pour la saison, mais l'hiver peut encore peser.
+Sources : État du Valais, Rhône FM, Watson, Seco
+#Valais #Chômage #Emploi #Économie
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- État du Valais : Situation sur le marché du travail en novembre 2026 (https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnBaR2N0MHZXZ2l0eWtqOW5pdjJLMVdoTU5TZW5wOHoyNVl2S2dYR3B0a2dIZ0dibUwwV2o4U20yb3p1TURtXzVpaE03azVTcndWVnVCc3dVMVRvNW94YkE0ZlF0SUx4S3EtS3dkSHJoNFpPNWJWVHFmNGRPNk5DMEU5dFhJdHNKUWtSRkxNeHR2c0w4UUU0TzZiZw?oc=5)
+- Rhône FM : En Valais, le chômage progresse nettement en décembre (https://www.rhonefm.ch/valais/en-valais-le-chomage-progresse-nettement-en-decembre-1354653)
+- Watson : Les cantons frontaliers au sommet du chômage en Suisse (https://www.watson.ch/fr/suisse/economie/196398388-les-cantons-frontaliers-au-sommet-du-chomage-en-suisse)
+- Seco : Le taux de chômage remonte à 3,1 % en novembre (https://www.boursorama.com/actualite-economique/actualites/suisse-le-taux-de-chomage-remonte-a-3-1-en-novembre-ministere-de-l-economie-c62187c3cfa9f70f100845d44b5fdb81)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 3) : La source du chiffre d'octobre 2026 (3,3 %) est maintenant cominmag.ch, et non plus licorn.ch. Cette source reste faible et n'est pas le communiqué cantonal. Le chiffre est exact.
+- mineur (scène 10) : Le libellé du récapitulatif « Prochains chiffres en janvier » est correct, mais s'écarte de la formulation suggérée. Il ne crée plus d'ambiguïté.
+- mineur (scène 7) : La photo de la scène 7 utilise « Rhone valley farmland autumn ». Le lien avec le chômage reste indirect, mais l'image n'est pas trompeuse.
+- important (scène 5) : Sur l'image prélevée de la scène barres « Fin novembre 2026 », la barre Valais affiche « 3,2 % » alors que les données donnent 3,6 %. Le Suisse affiche déjà sa valeur finale (3,1 %). Si c'est un compteur en cours d'animation, l'image reste incohérente avec la donnée.
+- important (scène 7) : Le crédit photo est dupliqué et illisible : « Photo : Unknown authorUnknown author, possibly Heinz Baumann… ». Le texte visible est défectueux, même si le crédit est présent.
+- mineur (scène 4) : Titre « Près de 4 actifs sur 100 » : le chiffre « 100 » est seul sur la troisième ligne (mot orphelin en fin de titre).
+- mineur (scène 9) : Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Prochains chiffres en janvier » (prévu à 5,86 s) n'apparaît pas à cet instant. Si l'image a été prise tôt dans la scène, c'est normal.

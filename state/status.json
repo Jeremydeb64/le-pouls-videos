@@ -1,108 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-03T13:08:29.365Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-03T13:09:12.473Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les corrections 1, 3 et 4 sont faites : la consultation est attribuée au Canton (le Nouvelliste est retiré des sources), « valeur officielle » remplace « valeur cadastrale », et « projet de loi » remplace « sa loi ». La correction 2 (synchronisation barres et photo, segments 38 à 39) n'est pas appliquée : c'est à reprendre en phase image. Aucun point bloquant.",
-   "t": "2026-12-03T13:09:22.010Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-03T13:09:22.012Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 15 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-03T13:09:55.456Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-03T13:09:57.209Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-03T13:09:58.903Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Vaquins / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-03T13:10:00.107Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Snapshots Of  The Past / Wikimedia Commons, CC BY-SA 2.0.",
-   "t": "2026-12-03T13:10:01.000Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-03T13:10:01.004Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-03T13:11:39.544Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points à corriger : la scène barres (« Pertes » touche « 73 millions »), la scène statement qui dure 6,44 s (max 6 s), et le récapitulatif où seul l'item 1 est visible sans sous-titres. Ajoute aussi les sous-titres sur la photo d'ouverture et évite « IMPÔT » seul en fin de titre.",
-   "t": "2026-12-03T13:12:12.357Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-12-03T13:12:12.361Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "5 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-12-03T13:12:24.928Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-03T13:13:52.353Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Ta vidéo est proche du but. Trois points à corriger : la carte « Fin du loyer fictif » dure 6,4 s, il faut la ramener à 6 s max. Le récapitulatif laisse « locative » seul sur sa ligne, raccourcis l'item 1. Vérifie aussi que les sous-titres sont bien affichés sur la scène photo « Logement et impôt » et sur le récapitulatif, et que « 73 millions » apparaît bien dans la scène chiffre.",
-   "t": "2026-12-03T13:14:18.611Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.76 $ (Claude + ElevenLabs).",
-   "t": "2026-12-03T13:14:19.876Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-03T13:14:19.879Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 10000 crédits restants ce mois-ci.",
-   "t": "2026-12-04T13:05:09.473Z"
-  },
   {
    "agent": "veilleur",
    "texte": "Édition du jour, je fais le tour des sources.",
@@ -407,125 +312,105 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-06T13:11:45.934Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 9012 crédits restants ce mois-ci.",
+   "t": "2026-12-07T13:05:15.091Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-07T13:05:15.094Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "249 articles lus, je regroupe par sujet.",
+   "t": "2026-12-07T13:05:22.553Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Chômage en Valais : la hausse continue, mais reste légère ». Chiffre officiel publié aujourd'hui qui touche directement l'emploi de tous les Valaisans, avec une tendance facile à montrer en graphique.",
+   "t": "2026-12-07T13:05:45.958Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Canton du Valais.",
+   "t": "2026-12-07T13:05:45.963Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-07T13:07:14.450Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les chiffres sont justes : Valais 3,6 % (Seco, lundi 7 décembre), Suisse 3,1 %, octobre 3,3 %, +0,3 point. Novembre 2025 à 3,3 % et décembre 2025 à 3,9 % sont aussi corrects. Trois corrections à faire. 1) La fin : les chiffres de décembre sortent en janvier, pas en décembre. 2) Le ton rassurant (« pas de panique », « hausse habituelle », « reste légère ») va plus loin que les sources, qui ne documentent la saisonnalité que pour 2025. Attribue-la au Canton et reste prudent. 3) La phrase sur la construction, l'agriculture et le tourisme n'est pas sourcée. Remplace-la par le fait chiffré de décembre 2025 (+0,6 point).",
+   "t": "2026-12-07T13:07:52.093Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-07T13:07:52.096Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-07T13:09:06.611Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : récapitulatif et voix du point 3 corrigés, hausse de saison présentée avec prudence et sourcée à 2025, tourisme et « hausse légère » retirés. Il reste trois remarques mineures, sans blocage.",
+   "t": "2026-12-07T13:09:16.860Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Arthur.",
+   "t": "2026-12-07T13:09:16.862Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 31 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-07T13:09:53.429Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-07T13:09:53.859Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Unknown authorUnknown author, possibly Heinz Baumann, Comet  / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-07T13:09:54.762Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-07T13:09:54.764Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-07T13:10:41.278Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Deux points à corriger : la barre Valais affiche 3,2 % au lieu de 3,6 % sur l'image prélevée (vérifier l'image finale), et le crédit photo de la scène 7 est dupliqué (« Unknown author » en double). Le titre « 100 » seul en fin de ligne est à rééquilibrer si possible.",
+   "t": "2026-12-07T13:11:01.545Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.32 $ (Claude + ElevenLabs).",
+   "t": "2026-12-07T13:11:03.231Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-07T13:11:03.234Z"
   }
  ],
- "maj": "2026-12-06T13:12:01.993Z",
+ "maj": "2026-12-07T13:11:22.542Z",
  "episodes": [
-  {
-   "id": "2026-11-12-jour-feux-d-artifice-le-vote-du-29-novembre",
-   "titre": "Feux d'artifice : le vote du 29 novembre",
-   "edition": "jour",
-   "decision": "BLOQUE",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La scène statement « 300 à 350 emplois en jeu » démarre toujours au segment 26 (« et craignent pour ») au lieu du segment 27. Le chiffre s'affiche avant d'être prononcé. La correction demandée n'a pas été appliquée.",
-     "correction_demandee": "Faire démarrer le statement au segment 27 et laisser le segment 26 sur la photo ronde précédente."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Le kicker de la carte reste « Saint-Sylvestre 2026 ». Il ne porte pas la nuance sobre (sécheresse, respect après Crans-Montana) demandée pour que le sous-titre et la carte soient cohérents.",
-     "correction_demandee": "Ajouter une nuance sobre au kicker, par exemple « Saint-Sylvestre 2026 : sécheresse et respect »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 3,
-     "constat": "Les sources des faits ne sont pas resserrées : le fait parle toujours de « feux de Bengale » (la source évoque cierges magiques et volcans), et les URL admin.ch de la liste `faits` n'ont pas été vérifiées ni corrigées.",
-     "correction_demandee": "Vérifier la formulation sur la page officielle (« feux de Bengale » ou « cierges magiques ») et contrôler les URL admin.ch/ch.ch avant publication."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 2,
-     "constat": "Le libellé « VOTATION » en haut à gauche chevauche la pastille « VOTATION FÉDÉRALE » et l'icône du logo : les textes se superposent.",
-     "correction_demandee": "Supprimer le doublon (garder un seul libellé de rubrique) ou décaler la pastille sous l'en-tête, sans chevauchement."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 10,
-     "constat": "Le libellé « VOTATION » chevauche la pastille « APRÈS LE 29 NOVEMBRE » et l'icône du logo.",
-     "correction_demandee": "Même correction que la scène 2 : un seul libellé de rubrique, sans superposition."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 10,
-     "constat": "Le titre de la carte « SI LE OUI L'EMPORTE » est coupé à droite : le E final de « L'EMPORTE » sort de la carte.",
-     "correction_demandee": "Réduire la taille du titre ou passer à la ligne proprement pour que le mot entier tienne dans la carte."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Sur l'image prélevée, la colonne « Si le non l'emporte » est vide alors que la colonne « Si le oui » est remplie : traitement graphique asymétrique entre les deux camps.",
-     "correction_demandee": "Faire apparaître le titre et les points de la colonne « Contre » exactement au même rythme que « Pour », et vérifier l'image à l'instant où les deux sont affichés."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Le titre « Val de Bagnes, Nendaz » est suivi du sous-titre « Bagnes et Nendaz » : redondance. « Nendaz » reste seul en deuxième ligne du titre.",
-     "correction_demandee": "Supprimer le sous-titre ou le remplacer par une information complémentaire courte, et reformuler le titre pour éviter le mot orphelin."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Le titre « Sécheresse et respect » est illustré par une photo de chalet enneigé : l'image n'illustre pas le thème annoncé.",
-     "correction_demandee": "Choisir une photo en lien avec le titre (eau, restrictions, ressources) ou adapter le titre au contenu de la photo."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Animaux ou tradition » (prévu à 4,76 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier l'apparition de l'item 3 à son instant prévu et confirmer qu'il reste affiché jusqu'à la fin de la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Le compteur affiche « 11 jours » au début de la scène alors que la valeur finale est 17 : l'animation part d'une valeur qui ne correspond pas à la donnée.",
-     "correction_demandee": "Si c'est une animation de comptage, vérifier que la valeur de départ est cohérente ; sinon afficher 17 dès le début."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Aucun sous-titre n'apparaît sur l'image prélevée à t≈0, et la première image ne correspond pas à la scène chrono (le titre « Les feux bruyants » de la scène photo apparaît).",
-     "correction_demandee": "Vérifier l'ordre de rendu des premières secondes et qu'il n'y a pas plus d'une seconde de silence sans sous-titre au début."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Dans la question, « » ? » se retrouve seul sur une ligne, et le sous-titre « un texte lancé par des citoyens » se trouve sous le bloc de question.",
-     "correction_demandee": "Équilibrer le retour à la ligne de la question pour éviter une ligne contenant uniquement « » ? »."
-    }
-   ],
-   "description_tiktok": "Le 29 novembre, la Suisse vote sur les feux d'artifice bruyants des particuliers. Les deux camps, expliqués simplement.\nSources : RTS, Confédération, 24 heures, Le Nouvelliste\n#Valais #Votation #FeuxDArtifice #Votation29Novembre",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "Tradition festive ou nuisance bruyante ? Le peuple suisse se prononce sur une restriction des feux d'artifice",
-     "url": "https://www.rts.ch/info/suisse/2026/article/feux-d-artifice-les-enjeux-de-la-votation-du-29-novembre-29411543.html"
-    },
-    {
-     "media": "Confédération",
-     "titre": "Votation sur l'initiative sur les feux d'artifice",
-     "url": "https://www.admin.ch/fr/votation-sur-linitiative-populaire-pour-une-limitation-des-feux-dartifice-initiative-sur-les-feux-dartifice-221026"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Ces stations valaisannes renoncent aux feux d'artifice pour le Nouvel-An",
-     "url": "https://www.24heures.ch/bagnes-feux-dartifice-interdits-a-nouvel-an-par-respect-515565514165"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Nouvel An 2027 : Val de Bagnes interdit feux d'artifice et pétards sur tout son territoire",
-     "url": "https://www.lenouvelliste.ch/valais/bas-valais/entremont-district/val-de-bagnes/nouvel-an-2027-val-de-bagnes-interdit-feux-dartifice-et-petards-sur-tout-son-territoire-secheresse-oblige-1520592"
-    }
-   ],
-   "mp4": "out/feux-d-artifice-ce-que-dit-le-vote-du-29-novembre/2026-11-12-jour-feux-d-artifice-le-vote-du-29-novembre.mp4",
-   "etat": "bloque",
-   "cout_usd": 0.8989,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-12-jour-feux-d-artifice-le-vote-du-29-novembre/LePouls_2026-11-12-jour-feux-d-artifice-le-vote-du-29-novembre.mp4",
-   "lien_drive": null,
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/18"
-  },
   {
    "id": "2026-11-12-histoire-feux-d-artifice-le-vote-du-29-novembre",
    "titre": "Feux d'artifice : le vote du 29 novembre",
@@ -2121,6 +2006,85 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-06-jour-franchise-maladie-300-a-400-francs/LePouls_2026-12-06-jour-franchise-maladie-300-a-400-francs.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1aqYgFcMHPprotT-MmIjBgtBX-o7bS3Zq",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/34"
+  },
+  {
+   "id": "2026-12-07-jour-chomage-en-valais-3-6-en-novembre",
+   "titre": "Chômage en Valais : 3,6 % en novembre",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "La source du chiffre d'octobre 2026 (3,3 %) est maintenant cominmag.ch, et non plus licorn.ch. Cette source reste faible et n'est pas le communiqué cantonal. Le chiffre est exact.",
+     "correction_demandee": "Si possible, citer le communiqué de l'État du Valais ou Rhône FM pour ce fait. Ce n'est pas bloquant."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 10,
+     "constat": "Le libellé du récapitulatif « Prochains chiffres en janvier » est correct, mais s'écarte de la formulation suggérée. Il ne crée plus d'ambiguïté.",
+     "correction_demandee": "Aucune correction nécessaire. Option : « Chiffres de décembre en janvier » pour coller à la voix."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "La photo de la scène 7 utilise « Rhone valley farmland autumn ». Le lien avec le chômage reste indirect, mais l'image n'est pas trompeuse.",
+     "correction_demandee": "Aucune correction nécessaire."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Sur l'image prélevée de la scène barres « Fin novembre 2026 », la barre Valais affiche « 3,2 % » alors que les données donnent 3,6 %. Le Suisse affiche déjà sa valeur finale (3,1 %). Si c'est un compteur en cours d'animation, l'image reste incohérente avec la donnée.",
+     "correction_demandee": "Vérifier l'image finale de la scène (après l'animation) et confirmer que « 3,6 % » s'affiche bien. Si le compteur n'atteint pas la valeur finale avant la fin de la scène, corriger l'animation."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Le crédit photo est dupliqué et illisible : « Photo : Unknown authorUnknown author, possibly Heinz Baumann… ». Le texte visible est défectueux, même si le crédit est présent.",
+     "correction_demandee": "Corriger le champ credit pour supprimer la répétition « Unknown author » et afficher un crédit propre (auteur + licence + Wikimedia Commons)."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "Titre « Près de 4 actifs sur 100 » : le chiffre « 100 » est seul sur la troisième ligne (mot orphelin en fin de titre).",
+     "correction_demandee": "Si possible, rééquilibrer le retour à la ligne (par exemple « Près de 4 actifs / sur 100 ») ou réduire légèrement la taille du titre."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Prochains chiffres en janvier » (prévu à 5,86 s) n'apparaît pas à cet instant. Si l'image a été prise tôt dans la scène, c'est normal.",
+     "correction_demandee": "Vérifier sur une image prise après 6 s que les trois items sont affichés et lisibles."
+    }
+   ],
+   "description_tiktok": "Le chômage passe de 3,3 % à 3,6 % en Valais fin novembre : une hausse qui n'a rien d'inhabituel pour la saison, mais l'hiver peut encore peser.\nSources : État du Valais, Rhône FM, Watson, Seco\n#Valais #Chômage #Emploi #Économie",
+   "sources": [
+    {
+     "media": "État du Valais",
+     "titre": "Situation sur le marché du travail en novembre 2026",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnBaR2N0MHZXZ2l0eWtqOW5pdjJLMVdoTU5TZW5wOHoyNVl2S2dYR3B0a2dIZ0dibUwwV2o4U20yb3p1TURtXzVpaE03azVTcndWVnVCc3dVMVRvNW94YkE0ZlF0SUx4S3EtS3dkSHJoNFpPNWJWVHFmNGRPNk5DMEU5dFhJdHNKUWtSRkxNeHR2c0w4UUU0TzZiZw?oc=5"
+    },
+    {
+     "media": "Rhône FM",
+     "titre": "En Valais, le chômage progresse nettement en décembre",
+     "url": "https://www.rhonefm.ch/valais/en-valais-le-chomage-progresse-nettement-en-decembre-1354653"
+    },
+    {
+     "media": "Watson",
+     "titre": "Les cantons frontaliers au sommet du chômage en Suisse",
+     "url": "https://www.watson.ch/fr/suisse/economie/196398388-les-cantons-frontaliers-au-sommet-du-chomage-en-suisse"
+    },
+    {
+     "media": "Seco",
+     "titre": "Le taux de chômage remonte à 3,1 % en novembre",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/suisse-le-taux-de-chomage-remonte-a-3-1-en-novembre-ministere-de-l-economie-c62187c3cfa9f70f100845d44b5fdb81"
+    }
+   ],
+   "mp4": "out/chomage-en-valais-la-hausse-continue-mais-reste-le/2026-12-07-jour-chomage-en-valais-3-6-en-novembre.mp4",
+   "etat": "a_valider",
+   "cout_usd": 1.3098,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-07-jour-chomage-en-valais-3-6-en-novembre/LePouls_2026-12-07-jour-chomage-en-valais-3-6-en-novembre.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1Qvb9Gp9gEa90KZ5eOkKO6RSTBiz7Z6JI",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/35"
   }
  ]
 }

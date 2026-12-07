@@ -3379,6 +3379,116 @@
    "unite": "tokens",
    "usd": 0.0042,
    "execution": "édition jour 2026-12-06"
+  },
+  {
+   "date": "2026-12-07T13:05:45.957Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95026,
+   "unite": "tokens",
+   "usd": 0.0113,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:07:14.447Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 173830,
+   "unite": "tokens",
+   "usd": 0.4515,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:07:14.447Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 6,
+   "unite": "recherches",
+   "usd": 0.06,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:07:52.091Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 78358,
+   "unite": "tokens",
+   "usd": 0.1963,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:07:52.091Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:09:06.609Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 197269,
+   "unite": "tokens",
+   "usd": 0.4847,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:09:06.609Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 6,
+   "unite": "recherches",
+   "usd": 0.06,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:09:16.859Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 13656,
+   "unite": "tokens",
+   "usd": 0.0023,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:09:50.035Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 233,
+   "unite": "crédits",
+   "usd": 0.0186,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:09:53.425Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 50,
+   "unite": "secondes",
+   "usd": 0.0031,
+   "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-07T13:11:01.544Z",
+   "contexte": "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 17957,
+   "unite": "tokens",
+   "usd": 0.0033,
+   "execution": "édition jour 2026-12-07"
   }
  ],
  "executions": [
@@ -3731,6 +3841,11 @@
    "date": "2026-12-07T02:01:17.252Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-07T13:11:01.549Z",
+   "etiquette": "édition jour 2026-12-07",
+   "usd": 1.3211
   }
  ],
  "par_jour": {
@@ -3877,6 +3992,12 @@
    "elevenlabs": 0.0277,
    "higgsfield": 0,
    "total": 0.5464
+  },
+  "2026-12-07": {
+   "anthropic": 1.2994,
+   "elevenlabs": 0.0217,
+   "higgsfield": 0,
+   "total": 1.3211
   }
  },
  "par_mois": {
@@ -3887,10 +4008,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 3.815,
-   "elevenlabs": 0.2574,
+   "anthropic": 5.1144,
+   "elevenlabs": 0.2791,
    "higgsfield": 0,
-   "total": 4.0724
+   "total": 5.3935
   }
  },
  "par_video": {
@@ -3927,22 +4048,23 @@
   "2026-12-03-jour-valeur-locative-fin-de-l-impot-sur-le-loyer-fictif": 0.7505,
   "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379,
   "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote": 0.8046,
-  "2026-12-06-jour-franchise-maladie-300-a-400-francs": 0.5362
+  "2026-12-06-jour-franchise-maladie-300-a-400-francs": 0.5362,
+  "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le": 1.3098
  },
  "soldes": {
-  "date": "2026-12-07T02:01:17.317Z",
+  "date": "2026-12-07T13:11:01.564Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 988,
+   "credits_utilises": 1229,
    "credits_mois": 10000,
-   "credits_restants": 9012,
+   "credits_restants": 8771,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -7.3539,
+   "credit_estime_restant_usd": -8.6533,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-07T02:01:18.039Z"
+ "maj": "2026-12-07T13:11:03.227Z"
 }

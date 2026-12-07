@@ -2,18 +2,6 @@
  {
   "date": "samedi, 14 novembre 2026",
   "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Le titre « Sierre » est répété par le sous-titre « Sierre » juste en dessous. Redondance visible."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène bigFigure « 130 emplois menacés » : aucun sous-titre visible sur l'image prélevée alors que la voix énonce le chiffre. Même problème de couverture que la scène 5."
- },
- {
-  "date": "samedi, 14 novembre 2026",
-  "gravite": "important",
   "type": "photoRonde",
   "constat": "La frise utilise « Aussi » comme libellé de date (troisième item). Ce n'est pas une date et le spectateur ne comprend pas le repère temporel. Sur l'image prélevée, le troisième item « Walker se dit intéressée » (prévu à 5,48 s) n'apparaît pas encore."
  },
@@ -358,5 +346,17 @@
   "gravite": "important",
   "type": "frise",
   "constat": "Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé."
+ },
+ {
+  "date": "lundi, 7 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Sur l'image prélevée de la scène barres « Fin novembre 2026 », la barre Valais affiche « 3,2 % » alors que les données donnent 3,6 %. Le Suisse affiche déjà sa valeur finale (3,1 %). Si c'est un compteur en cours d'animation, l'image reste incohérente avec la donnée."
+ },
+ {
+  "date": "lundi, 7 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Le crédit photo est dupliqué et illisible : « Photo : Unknown authorUnknown author, possibly Heinz Baumann… ». Le texte visible est défectueux, même si le crédit est présent."
  }
 ]
