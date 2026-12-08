@@ -3961,6 +3961,11 @@
    "date": "2026-12-08T02:59:25.767Z",
    "etiquette": "édition jour 2026-12-08",
    "usd": 0.699
+  },
+  {
+   "date": "2026-12-08T06:51:37.017Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -4174,7 +4179,7 @@
   "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre": 0.6878
  },
  "soldes": {
-  "date": "2026-12-08T02:59:25.778Z",
+  "date": "2026-12-08T06:51:37.087Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 1515,
@@ -4188,5 +4193,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-08T02:59:26.233Z"
+ "maj": "2026-12-08T06:51:37.728Z"
 }
