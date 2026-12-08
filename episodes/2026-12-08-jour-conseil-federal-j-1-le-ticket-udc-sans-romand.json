@@ -1,0 +1,474 @@
+{
+ "id": "2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand",
+ "rubrique": "POLITIQUE",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand.mp3",
+ "duration": 72.4,
+ "captions": [
+  [
+   0.1,
+   1.56,
+   "Demain, le Parlement élit"
+  ],
+  [
+   1.6,
+   2.96,
+   "un nouveau conseiller fédéral."
+  ],
+  [
+   3.26,
+   4.22,
+   "Et aucun Romand"
+  ],
+  [
+   4.26,
+   5.44,
+   "n'est sur le ticket de l'UDC."
+  ],
+  [
+   6.24,
+   7.04,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   7.22,
+   8.66,
+   "et aujourd'hui, on fait le point"
+  ],
+  [
+   8.72,
+   9.66,
+   "à la veille de l'élection."
+  ],
+  [
+   10.3,
+   11.34,
+   "Guy Parmelin s'en va."
+  ],
+  [
+   11.66,
+   13.28,
+   "Son siège revient à l'UDC."
+  ],
+  [
+   13.68,
+   15.42,
+   "Le Parlement choisira son successeur"
+  ],
+  [
+   15.54,
+   16.82,
+   "mercredi 9 décembre."
+  ],
+  [
+   17.36,
+   18.4,
+   "Le parti avait présenté"
+  ],
+  [
+   18.46,
+   20.14,
+   "le Haut-Valaisan Michael Graber"
+  ],
+  [
+   20.28,
+   21.6,
+   "et le Zougois Thomas Aeschi."
+  ],
+  [
+   22,
+   24.3,
+   "Mais dimanche, Michael Graber s'est retiré,"
+  ],
+  [
+   24.36,
+   25.46,
+   "en invoquant sa vie privée."
+  ],
+  [
+   25.94,
+   26.56,
+   "Une vidéo de 2016,"
+  ],
+  [
+   27.44,
+   29.24,
+   "d'une dispute avec son ex-beau-frère,"
+  ],
+  [
+   29.46,
+   30.38,
+   "venait d'être diffusée."
+  ],
+  [
+   31.16,
+   32.44,
+   "Lundi, le groupe UDC"
+  ],
+  [
+   32.48,
+   34.46,
+   "a choisi le Tessinois Marco Chiesa."
+  ],
+  [
+   34.72,
+   36.36,
+   "Il a obtenu 44 voix,"
+  ],
+  [
+   36.4,
+   37.28,
+   "au troisième tour."
+  ],
+  [
+   38.1,
+   39.4,
+   "Mais ce ticket est critiqué"
+  ],
+  [
+   39.46,
+   40.24,
+   "en Suisse romande."
+  ],
+  [
+   40.5,
+   41.9,
+   "Les élus romands auraient préféré"
+  ],
+  [
+   41.96,
+   42.6,
+   "un des leurs."
+  ],
+  [
+   42.82,
+   44.04,
+   "Le Parlement n'est pas obligé"
+  ],
+  [
+   44.08,
+   44.92,
+   "de suivre le ticket."
+  ],
+  [
+   45.66,
+   47.22,
+   "Aujourd'hui, la Suisse romande"
+  ],
+  [
+   47.28,
+   47.94,
+   "a 2 sièges"
+  ],
+  [
+   47.96,
+   48.9,
+   "au Conseil fédéral."
+  ],
+  [
+   49.22,
+   50.64,
+   "Si l'un des deux candidats UDC"
+  ],
+  [
+   50.66,
+   51.04,
+   "est élu,"
+  ],
+  [
+   51.26,
+   52.18,
+   "elle n'en aura plus qu'un."
+  ],
+  [
+   52.82,
+   54.62,
+   "Marco Chiesa assure que sa candidature"
+  ],
+  [
+   54.64,
+   55.8,
+   "est pour la Suisse latine,"
+  ],
+  [
+   56.02,
+   57.14,
+   "pas contre la Romandie."
+  ],
+  [
+   57.94,
+   58.68,
+   "À retenir :"
+  ],
+  [
+   59.06,
+   60.1,
+   "1, l'élection a lieu"
+  ],
+  [
+   60.22,
+   61.48,
+   "demain dès 8 h."
+  ],
+  [
+   62.02,
+   63.54,
+   "2 : Graber s'est retiré,"
+  ],
+  [
+   63.8,
+   64.84,
+   "Chiesa le remplace."
+  ],
+  [
+   65.42,
+   66.82,
+   "3 : aucun Romand"
+  ],
+  [
+   66.9,
+   67.84,
+   "sur le ticket UDC."
+  ],
+  [
+   68.4,
+   69.34,
+   "C'était Lucie, pour Le Pouls."
+  ],
+  [
+   69.88,
+   70.6,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "chrono",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Conseil fédéral",
+    "label": "Élection dans",
+    "value": 1,
+    "unit": "jour",
+    "headline": "Qui succède à Guy Parmelin ?"
+   },
+   "to": 6.14
+  },
+  {
+   "type": "photo",
+   "from": 6.14,
+   "theme": "green",
+   "props": {
+    "recherche": "Federal Palace of Switzerland Bern",
+    "kicker": "Succession Parmelin",
+    "title": "Le *Parlement* vote demain",
+    "nom": "Palais fédéral",
+    "role": "Berne",
+    "src": "photo-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand-1.jpg",
+    "credit": "Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 17.26
+  },
+  {
+   "type": "frise",
+   "from": 17.26,
+   "theme": "green",
+   "props": {
+    "kicker": "Le ticket UDC en trois dates",
+    "items": [
+     {
+      "date": "20 nov.",
+      "label": "Graber sur le ticket",
+      "at": 1.2
+     },
+     {
+      "date": "6 déc.",
+      "label": "Graber se retire",
+      "at": 4.74
+     },
+     {
+      "date": "7 déc.",
+      "label": "Chiesa le remplace",
+      "at": 13.9
+     }
+    ]
+   },
+   "to": 32.38
+  },
+  {
+   "type": "photoRonde",
+   "from": 32.38,
+   "theme": "green",
+   "props": {
+    "recherche": "Lugano",
+    "kicker": "Le nouveau candidat",
+    "title": "Marco Chiesa, *Tessinois*",
+    "legende": "Lugano, au Tessin",
+    "src": "photo-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand-3.jpg",
+    "credit": "Photo : Aconcagua / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "to": 38
+  },
+  {
+   "type": "statement",
+   "from": 38,
+   "theme": "green",
+   "props": {
+    "kicker": "Réactions",
+    "text": "Un ticket *critiqué* en Romandie"
+   },
+   "to": 42.72
+  },
+  {
+   "type": "photoRonde",
+   "from": 42.72,
+   "theme": "green",
+   "props": {
+    "recherche": "Nationalratssaal Bundeshaus Bern",
+    "kicker": "Pas lié par le ticket",
+    "title": "Libre de *voter* autrement",
+    "legende": "Salle du Conseil national, Berne",
+    "src": "photo-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand-5.jpg",
+    "credit": "Photo : Superikonoskop / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 45.56
+  },
+  {
+   "type": "avantApres",
+   "from": 45.56,
+   "theme": "green",
+   "props": {
+    "kicker": "Sièges romands au Conseil fédéral",
+    "avant": {
+     "label": "Aujourd'hui",
+     "value": 2
+    },
+    "apres": {
+     "label": "Si un UDC du ticket est élu",
+     "value": 1
+    },
+    "at": 5.7
+   },
+   "to": 52.72
+  },
+  {
+   "type": "statement",
+   "from": 52.72,
+   "theme": "green",
+   "props": {
+    "kicker": "Marco Chiesa dit",
+    "text": "Pour la Suisse *latine*, pas contre la Romandie"
+   },
+   "to": 57.84
+  },
+  {
+   "type": "recap",
+   "from": 57.84,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Élection demain dès 8 h",
+      "at": 1.22
+     },
+     {
+      "n": 2,
+      "label": "Chiesa remplace Graber",
+      "at": 4.18
+     },
+     {
+      "n": 3,
+      "label": "Aucun Romand sur le ticket",
+      "at": 7.58
+     }
+    ]
+   },
+   "to": 68.3
+  },
+  {
+   "type": "outro",
+   "from": 68.3,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Nouvelliste, RTS, 24 heures, 20 minutes, Blick"
+   },
+   "to": 72.4
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Conseil fédéral: en misant sur Marco Chiesa, l'UDC apaise les Romands et complique les plans des frondeurs",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmR4OTkwYlMtb0J6alIzSWFQVENYX3pqeVFWbzRNTi1ILXRsbjA3VVByVDBUZHlrc3JxMGl3cVdoUU9BbWNDQXpZUkFpNVlGT2V2R1p3QU5NTWtQMTRhb0lMSGs3ZUVhUktuNzVhbVBJRFhpOGY5My1SNm9OQ0FzVFJVaUpGSUJWOFVuZ0pEUU43ajlwc2piVHcyUzlaZGlWeTJQbVNSTWEtQlVOQ0Z1RlFyZmFGclA4MXBMczFrRlJfWGJhVDdaSGVrcTRHQ25IYjJZTGg4QkwtbDVyS2ZyZA?oc=5"
+   },
+   {
+    "media": "RTS",
+    "titre": "Marco Chiesa rejoint le ticket de l'UDC",
+    "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Conseil fédéral: le nouveau ticket UDC déçoit les Romands",
+    "url": "https://www.24heures.ch/conseil-federal-le-nouveau-ticket-udc-decoit-les-romands-650920266480"
+   },
+   {
+    "media": "20 minutes",
+    "titre": "UDC: Marco Chiesa choisi, Pierre Alain Schnegg écarté du ticket officiel",
+    "url": "https://www.20min.ch/fr/story/succession-de-parmelin-l-udc-choisit-le-tessinois-marco-chiesa-schnegg-ecarte-103676379"
+   },
+   {
+    "media": "Blick",
+    "titre": "Conseil fédéral: Chiesa écarte les Romands du ticket UDC",
+    "url": "https://www.blick.ch/fr/opinion/commentaire/conseil-federal-chiesa-ecarte-les-romands-du-ticket-udc/shnr9v4"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "L'Assemblée fédérale élit le successeur de Guy Parmelin le mercredi 9 décembre, à bulletins secrets",
+    "source": "https://www.rts.ch/info/suisse/2026/article/election-au-conseil-federal-date-heure-et-mode-d-emploi-29397911.html"
+   },
+   {
+    "fait": "Le 20 novembre 2026, le groupe UDC avait choisi Thomas Aeschi et Michael Graber pour son premier ticket, écartant les candidats romands",
+    "source": "https://www.blick.ch/fr/opinion/commentaire/conseil-federal-chiesa-ecarte-les-romands-du-ticket-udc/shnr9v4"
+   },
+   {
+    "fait": "Le dimanche 6 décembre 2026, Michael Graber a annoncé son retrait en invoquant la protection de sa sphère privée",
+    "source": "https://www.24heures.ch/michael-graber-l-udc-retire-sa-candidature-au-conseil-federal-983920158446"
+   },
+   {
+    "fait": "La vidéo publiée par le SonntagsBlick date de 2016 et montre une altercation avec son beau-frère de l'époque (ancien beau-frère aujourd'hui)",
+    "source": "https://www.rts.ch/info/suisse/2026/article/michael-graber-une-video-de-dispute-familiale-refait-surface-29438815.html"
+   },
+   {
+    "fait": "Le lundi 7 décembre 2026, le groupe UDC a désigné Marco Chiesa (TI) au troisième tour avec 44 voix, premier candidat tessinois présenté par l'UDC",
+    "source": "https://www.20min.ch/fr/story/succession-de-parmelin-l-udc-choisit-le-tessinois-marco-chiesa-schnegg-ecarte-103676379"
+   },
+   {
+    "fait": "Le ticket UDC est composé de Thomas Aeschi (ZG) et Marco Chiesa (TI), sans candidat romand",
+    "source": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html"
+   },
+   {
+    "fait": "Les élus romands auraient préféré avoir un des leurs sur le ticket ; le nouveau ticket est critiqué en Suisse romande (Verts, PLR notamment)",
+    "source": "https://www.24heures.ch/conseil-federal-le-nouveau-ticket-udc-decoit-les-romands-650920266480"
+   },
+   {
+    "fait": "Le Conseil fédéral compte deux francophones ; l'élection d'un UDC non romand les réduirait à un",
+    "source": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-plusieurs-equilibres-en-jeu-pour-l-election-29437487.html"
+   },
+   {
+    "fait": "L'UDC espère que l'Assemblée fédérale respectera son ticket ; les parlementaires ne sont pas tenus de le suivre et des voix hors ticket sont attendues",
+    "source": "https://www.watson.ch/fr/suisse/conseil-federal/802389981-udc-des-elus-romands-reagissent-au-ticket-avc-chiesa"
+   },
+   {
+    "fait": "Chiesa dit que sa candidature est pour la Suisse latine, pas contre la Romandie",
+    "source": "https://www.watson.ch/fr/suisse/politique/914273055-conseil-federal-thomas-aeschi-et-marco-chiesa-sur-le-ticket-udc"
+   }
+  ],
+  "sensible": true
+ }
+}

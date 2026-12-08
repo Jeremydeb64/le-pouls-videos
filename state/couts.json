@@ -3489,6 +3489,116 @@
    "unite": "tokens",
    "usd": 0.0033,
    "execution": "édition jour 2026-12-07"
+  },
+  {
+   "date": "2026-12-08T02:54:29.998Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 96698,
+   "unite": "tokens",
+   "usd": 0.0112,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:55:38.200Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 68393,
+   "unite": "tokens",
+   "usd": 0.2254,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:55:38.200Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:56:18.233Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 41274,
+   "unite": "tokens",
+   "usd": 0.1256,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:56:18.233Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:57:28.344Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 74138,
+   "unite": "tokens",
+   "usd": 0.2438,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:57:28.344Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:57:42.630Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15840,
+   "unite": "tokens",
+   "usd": 0.0029,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:57:58.714Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 275,
+   "unite": "crédits",
+   "usd": 0.022,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:58:01.674Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 71,
+   "unite": "secondes",
+   "usd": 0.0043,
+   "execution": "édition jour 2026-12-08"
+  },
+  {
+   "date": "2026-12-08T02:59:25.762Z",
+   "contexte": "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19246,
+   "unite": "tokens",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-08"
   }
  ],
  "executions": [
@@ -3846,6 +3956,11 @@
    "date": "2026-12-07T13:11:01.549Z",
    "etiquette": "édition jour 2026-12-07",
    "usd": 1.3211
+  },
+  {
+   "date": "2026-12-08T02:59:25.767Z",
+   "etiquette": "édition jour 2026-12-08",
+   "usd": 0.699
   }
  ],
  "par_jour": {
@@ -3998,6 +4113,12 @@
    "elevenlabs": 0.0217,
    "higgsfield": 0,
    "total": 1.3211
+  },
+  "2026-12-08": {
+   "anthropic": 0.6727,
+   "elevenlabs": 0.0263,
+   "higgsfield": 0,
+   "total": 0.699
   }
  },
  "par_mois": {
@@ -4008,10 +4129,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 5.1144,
-   "elevenlabs": 0.2791,
+   "anthropic": 5.7871,
+   "elevenlabs": 0.3054,
    "higgsfield": 0,
-   "total": 5.3935
+   "total": 6.0925
   }
  },
  "par_video": {
@@ -4049,22 +4170,23 @@
   "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-2027-apres-23-an": 0.4379,
   "2026-12-05-jour-jo-2038-200-millions-de-la-confederation-sans-vote": 0.8046,
   "2026-12-06-jour-franchise-maladie-300-a-400-francs": 0.5362,
-  "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le": 1.3098
+  "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le": 1.3098,
+  "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre": 0.6878
  },
  "soldes": {
-  "date": "2026-12-07T13:11:01.564Z",
+  "date": "2026-12-08T02:59:25.778Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 1229,
+   "credits_utilises": 1515,
    "credits_mois": 10000,
-   "credits_restants": 8771,
+   "credits_restants": 8485,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -8.6533,
+   "credit_estime_restant_usd": -9.326,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-07T13:11:03.227Z"
+ "maj": "2026-12-08T02:59:26.233Z"
 }

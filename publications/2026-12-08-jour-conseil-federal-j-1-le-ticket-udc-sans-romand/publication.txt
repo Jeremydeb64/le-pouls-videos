@@ -1,0 +1,31 @@
+LE POULS
+Conseil fédéral : J-1, le ticket UDC sans Romand
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Demain, le Parlement élit le successeur de Guy Parmelin. Michael Graber s'est retiré, Marco Chiesa le remplace : aucun Romand sur le ticket UDC.
+Sources : Le Nouvelliste, RTS, 24 heures, 20 minutes, Blick
+#Valais #ConseilFédéral #UDC #Politique
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Conseil fédéral: en misant sur Marco Chiesa, l'UDC apaise les Romands et complique les plans des frondeurs (https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmR4OTkwYlMtb0J6alIzSWFQVENYX3pqeVFWbzRNTi1ILXRsbjA3VVByVDBUZHlrc3JxMGl3cVdoUU9BbWNDQXpZUkFpNVlGT2V2R1p3QU5NTWtQMTRhb0lMSGs3ZUVhUktuNzVhbVBJRFhpOGY5My1SNm9OQ0FzVFJVaUpGSUJWOFVuZ0pEUU43ajlwc2piVHcyUzlaZGlWeTJQbVNSTWEtQlVOQ0Z1RlFyZmFGclA4MXBMczFrRlJfWGJhVDdaSGVrcTRHQ25IYjJZTGg4QkwtbDVyS2ZyZA?oc=5)
+- RTS : Marco Chiesa rejoint le ticket de l'UDC (https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html)
+- 24 heures : Conseil fédéral: le nouveau ticket UDC déçoit les Romands (https://www.24heures.ch/conseil-federal-le-nouveau-ticket-udc-decoit-les-romands-650920266480)
+- 20 minutes : UDC: Marco Chiesa choisi, Pierre Alain Schnegg écarté du ticket officiel (https://www.20min.ch/fr/story/succession-de-parmelin-l-udc-choisit-le-tessinois-marco-chiesa-schnegg-ecarte-103676379)
+- Blick : Conseil fédéral: Chiesa écarte les Romands du ticket UDC (https://www.blick.ch/fr/opinion/commentaire/conseil-federal-chiesa-ecarte-les-romands-du-ticket-udc/shnr9v4)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 1) : Les corrections demandées sont faites : [warm] remplacé par [serious] sur la présentation, « 2016 » et « ex-beau-frère » sont dans la voix, la frise a ses trois dates et « 20 nov. » est sourcé dans `faits`, la phrase « pas contre la Romandie » est complète dans le statement, et le fait sur la critique romande est ajouté.
+- mineur (scène 6) : La voix dit « Si l'un des deux candidats UDC est élu ». La formule reprend bien les candidats du ticket, mais elle ne précise pas « du ticket » comme demandé. L'affichage « Si un UDC du ticket est élu » est correct.
+- mineur (scène 3) : « dès huit heures » (et « dès 8 h » à l'écran) n'a pas de fait dédié dans `faits`. L'URL RTS suggère que l'heure figure dans l'article, mais la liste ne la contient pas.
+- mineur (scène 2) : Plusieurs affirmations de la voix n'ont pas de fait dédié : « Guy Parmelin s'en va », « Son siège revient à l'UDC » et « Michael Graber, Haut-Valaisan ».
+- important (scène 6) : Scène avantApres « Sièges romands au Conseil fédéral » : sur l'image prélevée, il n'y a que le bandeau de titre, sans les colonnes « Aujourd'hui 2 » et « Si un UDC du ticket est élu 1 ». Aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.
+- mineur (scène 6) : Bandeau kicker « SIÈGES ROMANDS AU CONSEIL FÉDÉRAL » : « FÉDÉRAL » passe seul à la deuxième ligne.
+- mineur (scène 2) : Titre de la scène photo « LE PARLEMENT VOTE DEMAIN » : « DEMAIN » est seul sur la deuxième ligne (mot orphelin en fin de titre).
+- mineur (scène 9) : Scène recap, item 1 « Élection demain dès 8 h » suivi du sous-titre « demain dès 8 h. » : la même information est affichée et dite deux fois, ce qui alourdit l'écran.
