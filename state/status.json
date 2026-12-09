@@ -3,61 +3,11 @@
  "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
-  "controleur": "termine",
+  "scenariste": "travaille",
+  "controleur": "travaille",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS.",
-   "t": "2026-12-05T13:05:28.743Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-05T13:07:19.411Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Pas de souci de fond sur les chiffres (200 millions, 2,2 milliards, unanimité du Conseil des États, CIO au printemps 2027), ni sur l'équilibre pour/contre. À corriger : 1) ton sobre sur Crans-Montana (retire [energetic], contexte de l'incendie) ; 2) frise : l'item « Oui du Conseil des États » tombe sur la phrase du calendrier, à réaligner ; 3) « le rapporteur » est probablement une rapporteuse (Mme Revaz, National), à reformuler (« Au Parlement, on a jugé le calendrier trop serré ») ; 4) « sénateur vert » : à vérifier ou dire « un élu vert » ; 5) « Mercredi dernier » devient « Mercredi » ; 6) mineur : ajoute la part des fonds privés au graphique et corrige la source du Nouvelliste.",
-   "t": "2026-12-05T13:08:10.593Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-05T13:08:10.596Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-05T13:09:18.129Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections bloquantes et importantes sont faites : ton sobre sur Crans-Montana, frise recalée sur la voix, « rapporteur » retiré, « Mercredi, le Conseil des États » au lieu de « Mercredi dernier », note sur les fonds privés, Le Nouvelliste retiré des sources. Reste deux points mineurs à arbitrer, sans blocage pour la publication.",
-   "t": "2026-12-05T13:09:34.502Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le dialogue à Lucie et Arthur.",
-   "t": "2026-12-05T13:09:34.505Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 18 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-05T13:10:03.204Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-05T13:10:03.637Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : PhilippeA / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-05T13:10:04.300Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
@@ -407,35 +357,60 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-08T02:59:26.239Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 8485 crédits restants ce mois-ci.",
+   "t": "2026-12-08T23:59:30.234Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-08T23:59:30.237Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "238 articles lus, je regroupe par sujet.",
+   "t": "2026-12-08T23:59:38.962Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Élection au Conseil fédéral : qui succède à Guy Parmelin ? ». L'Assemblée fédérale élit aujourd'hui le successeur de Guy Parmelin après le retrait du Haut-Valaisan Michael Graber : un sujet du jour, avec un Valais impliqué, à expliquer sans annoncer le résultat avant qu'il soit officiel.",
+   "t": "2026-12-08T23:59:56.742Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Suisse.",
+   "t": "2026-12-08T23:59:56.750Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-09T00:01:08.967Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Bloqué : la vidéo sort vers 17 h 30, après l'élection de 8 h, et le script parle encore d'un vote à venir. Il faut le résultat officiel pour réécrire l'accroche, la scène avantApres et le récap. Corriger aussi la règle d'élimination (3e tour), la formulation sur la vidéo de Graber et « Le parti UDC ».",
+   "t": "2026-12-09T00:01:39.451Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je bloque ce sujet, il ne part pas au montage.",
+   "t": "2026-12-09T00:01:39.452Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.44 $ (Claude + ElevenLabs).",
+   "t": "2026-12-09T00:01:39.948Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-12-09T00:01:39.954Z"
   }
  ],
- "maj": "2026-12-08T02:59:43.401Z",
+ "maj": "2026-12-09T00:01:39.954Z",
  "episodes": [
-  {
-   "id": "2026-11-13-jour-cremo-quitte-le-valais-la-raclette-aop-en-danger",
-   "titre": "Cremo quitte le Valais : la raclette AOP en danger ?",
-   "etat": "bloque",
-   "problemes": [
-    {
-     "gravite": "bloquant",
-     "scene": 0,
-     "constat": "Le titre « Une meule sur deux » supprime la nuance de la source (« près de la moitié » de la production totale, selon l'État du Valais). La voix dit bien « Près d'une meule sur deux », mais le titre présente le chiffre comme exact.",
-     "correction_demandee": "Titre : « Près d'une meule *sur deux* » ou « Près de la *moitié* du raclette AOP ». Adapter aussi le kicker de la scène 0 si besoin."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "Dans la scène stats, le label « millions perdus » n'indique pas l'année. Le kicker « Pertes de Cremo en 2025 » la donne, donc l'information est présente à l'écran.",
-     "correction_demandee": "Optionnel : label « millions perdus en 2025 »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La sauvegarde des emplois fait partie des priorités de la task force selon l'État du Valais, mais elle n'apparaît pas dans le récapitulatif des priorités. Ce n'est pas faux, c'est incomplet.",
-     "correction_demandee": "Optionnel : ajouter « Sauvegarder les emplois » comme quatrième item, ou laisser tel quel."
-    }
-   ]
-  },
   {
    "id": "2026-11-13-histoire-cremo-veut-quitter-le-valais-d-ici-2030",
    "titre": "Cremo veut quitter le Valais d'ici 2030",
@@ -2080,6 +2055,43 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand/LePouls_2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/145VDDuzEVwEZyf6ttBFE5mh0v6RgxfZI",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/36"
+  },
+  {
+   "id": "2026-12-09-jour-election-au-conseil-federal-qui-succede-a-guy-parm",
+   "titre": "Élection au Conseil fédéral : qui succède à Guy Parmelin ?",
+   "etat": "bloque",
+   "problemes": [
+    {
+     "gravite": "bloquant",
+     "scene": 0,
+     "constat": "La publication est prévue vers 17 h 30 le 9 décembre. L'élection commence à 8 h le même jour, donc son résultat sera presque certainement connu. Le script la présente pourtant comme à venir : « aujourd'hui, le Parlement choisit », « Le Parlement choisit » en titre de la scène photo, « si l'un des deux est élu », et la scène avantApres au conditionnel. À 17 h 30, la vidéo serait fausse ou périmée. Je n'ai pas trouvé le résultat officiel dans mes recherches, qui ne montrent que des articles d'avant le vote. Le Scénariste ne peut donc pas le deviner non plus.",
+     "correction_demandee": "Alerte humaine : confirmer le résultat officiel avant publication. Si l'élection a eu lieu, réécrire l'accroche et l'intro au passé (« ce matin, le Parlement a élu… »). Réécrire aussi l'explication du vote, la scène avantApres (valeur réelle : 1 francophone si Aeschi ou Chiesa est élu) et le récapitulatif. Si la publication est décalée avant le vote, garder le script mais vérifier les formulations de temps."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Le script dit que « le dernier est éliminé » à chaque tour. Selon la source RTS, aucune nouvelle candidature n'est admise dès le 3e tour. Le script ne distingue pas les premiers tours de la suite et ne mentionne pas la troisième personne auditionnée (Delphine Klopfenstein Broggini). « Le vote reste ouvert » reste donc vague.",
+     "correction_demandee": "Préciser en une phrase simple : « Dès le troisième tour, plus de nouveau nom, et le dernier est éliminé. » Nommer éventuellement les autres personnes en lice, sans pronostic, par neutralité."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Le motif du retrait de Michael Graber est sensible et les sources divergent. La source RTS parle d'une vidéo. Le Matin indique qu'il a renoncé pour protéger sa famille. « Vidéo polémique » est sobre mais présente un seul motif comme certain.",
+     "correction_demandee": "Rester neutre et factuel : « a retiré sa candidature » sans lien causal affirmé, ou « après la diffusion d'une vidéo », comme dans la source RTS, sans qualificatif."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "« Le parti UDC » est redondant (UDC signifie déjà Union démocratique du centre). La première occurrence du sigle n'est pas expliquée.",
+     "correction_demandee": "Écrire « L'UDC a dû trouver un autre nom en urgence »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Risque de photo trompeuse. Un cas précédent a présenté la vieille ville de Berne sous une légende « Palais fédéral ». La recherche « Bundeshaus Bern Federal Palace » doit donner un vrai Palais fédéral, et la légende de la photoRonde doit correspondre à l'image.",
+     "correction_demandee": "Vérifier que la photo montre bien le Palais fédéral ou la salle du Conseil national. Sinon, adapter le nom ou la légende (« Berne »)."
+    }
+   ]
   }
  ]
 }
