@@ -3649,6 +3649,116 @@
    "unite": "recherches",
    "usd": 0.02,
    "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:18:41.226Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 93087,
+   "unite": "tokens",
+   "usd": 0.0106,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:20:46.365Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 116305,
+   "unite": "tokens",
+   "usd": 0.3841,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:20:46.365Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:21:35.029Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 45882,
+   "unite": "tokens",
+   "usd": 0.1476,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:21:35.029Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:23:18.185Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 84572,
+   "unite": "tokens",
+   "usd": 0.3031,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:23:18.185Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:23:32.003Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 16586,
+   "unite": "tokens",
+   "usd": 0.0029,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:23:51.736Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "elevenlabs",
+   "operation": "dialogue",
+   "quantite": 291,
+   "unite": "crédits",
+   "usd": 0.0233,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:23:54.294Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 67,
+   "unite": "secondes",
+   "usd": 0.0041,
+   "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-09T00:25:41.912Z",
+   "contexte": "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 24012,
+   "unite": "tokens",
+   "usd": 0.0052,
+   "execution": "édition jour 2026-12-09"
   }
  ],
  "executions": [
@@ -4021,6 +4131,11 @@
    "date": "2026-12-09T00:01:39.456Z",
    "etiquette": "édition jour 2026-12-09",
    "usd": 0.4392
+  },
+  {
+   "date": "2026-12-09T00:25:41.919Z",
+   "etiquette": "édition jour 2026-12-09",
+   "usd": 0.9409
   }
  ],
  "par_jour": {
@@ -4181,10 +4296,10 @@
    "total": 0.699
   },
   "2026-12-09": {
-   "anthropic": 0.4392,
-   "elevenlabs": 0,
+   "anthropic": 1.3527,
+   "elevenlabs": 0.0274,
    "higgsfield": 0,
-   "total": 0.4392
+   "total": 1.3801
   }
  },
  "par_mois": {
@@ -4195,10 +4310,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 6.2263,
-   "elevenlabs": 0.3054,
+   "anthropic": 7.1398,
+   "elevenlabs": 0.3328,
    "higgsfield": 0,
-   "total": 6.5317
+   "total": 7.4726
   }
  },
  "par_video": {
@@ -4238,22 +4353,23 @@
   "2026-12-06-jour-franchise-maladie-300-a-400-francs": 0.5362,
   "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le": 1.3098,
   "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre": 0.6878,
-  "2026-12-08-jour-election-au-conseil-federal-qui-succede-a-guy-parm": 0.4283
+  "2026-12-08-jour-election-au-conseil-federal-qui-succede-a-guy-parm": 0.4283,
+  "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher": 0.9303
  },
  "soldes": {
-  "date": "2026-12-09T00:01:39.469Z",
+  "date": "2026-12-09T00:25:41.934Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 1515,
+   "credits_utilises": 1816,
    "credits_mois": 10000,
-   "credits_restants": 8485,
+   "credits_restants": 8184,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -9.7652,
+   "credit_estime_restant_usd": -10.6787,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-09T00:01:39.943Z"
+ "maj": "2026-12-09T00:25:42.483Z"
 }

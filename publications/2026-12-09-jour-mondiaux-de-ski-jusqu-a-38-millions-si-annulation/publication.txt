@@ -1,0 +1,33 @@
+LE POULS
+Mondiaux de ski : jusqu'à 38 millions si annulation
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Jusqu'à 38 millions de francs si les Mondiaux de ski étaient annulés : ce que révèle la RTS, et ce que répondent les communes.
+Sources : RTS, 24 heures, Le Matin, Commune de Crans-Montana
+#Valais #CransMontana #Mondiaux2027 #Ski
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Crans-Montana assure les Mondiaux de ski à l'insu des citoyens (https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html)
+- 24 heures : Crans-Montana: une bisbille autour d'une somme de 38 millions pour les Mondiaux (https://www.24heures.ch/crans-montana-une-assurance-secrete-de-38-millions-pour-les-mondiaux-917010180803)
+- Le Matin : Mondiaux de ski de Crans-Montana: 38 millions cachés aux citoyens (https://www.lematin.ch/story/ski-alpin-mondiaux-de-crans-montana-38-millions-caches-aux-citoyens-103670001)
+- Commune de Crans-Montana : Communication officielle sur la clause de responsabilité liée aux CM27 (https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 4) : La nuance sur l'assurance annulation est partiellement reprise : la voix dit « Le comité a une assurance annulation » sans préciser qu'elle ne couvre pas tout. Le constat reste ouvert, mais le script n'affirme plus qu'aucune assurance n'existe.
+- mineur (scène 11) : La source affichée « Commune de Crans-Montana » est désormais courte et correcte. La description TikTok ne cite plus le titre de l'article RTS.
+- important (scène 1) : Sur l'image prélevée du bigFigure, la valeur affiche « 21 » et le libellé « MILLIONS DE FRANCS » est coupé par le bas, alors que le sous-titre dit « Jusqu'à 38 millions de francs ». Si c'est une animation d'entrée, l'image reste à vérifier.
+- important (scène 3) : Redondance : le titre « Du 1er au 14 février » est répété à l'identique par le sous-titre « du 1er au 14 février. ».
+- important (scène 4) : Scène barres « Deux montants à distinguer » (12,96 s à 23,6 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 6) : Sur l'image prélevée de la scène barres « Qui paierait ? », aucune barre ni libellé (FIS, Communes maximum) n'est visible alors que la note « Plafond de la clause » apparaît seule. Si c'est une animation d'entrée (points à 3,84 s et 4,8 s), l'image reste à vérifier.
+- important (scène 7) : Redondance : le sous-titre « Seule une annulation joue » sous la photo répète la légende et le sous-titre au-dessus, et le caption « Seule une annulation » répète à nouveau la même phrase.
+- mineur (scène 7) : La même photo (cette photo de piste au coucher du soleil) est réutilisée de la scène 3 à la scène 7.
+- important (scène 9) : Scène versus « Deux regards sur la clause » : sur l'image prélevée, le point de la carte « Selon les communes » est coupé en « Pas à mettre au » (la fin de la phrase n'est pas visible). Si c'est une animation (point à 2,58 s), l'image reste à vérifier.
+- important (scène 12) : Scène recap « À retenir » : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « Clause hors budget » (4,7 s) n'apparaît pas à cet instant. Le sous-titre « jusqu'à 38 millions en plus » reprend le contenu de l'item 2.
+- mineur (scène 13) : Dans la source « Commune de Crans-Montana », le nom coupé au trait d'union (« Crans- / Montana ») forme une coupure peu lisible.

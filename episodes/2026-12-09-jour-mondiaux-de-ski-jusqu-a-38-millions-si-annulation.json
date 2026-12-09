@@ -1,0 +1,554 @@
+{
+ "id": "2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation",
+ "rubrique": "POLITIQUE",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp3",
+ "duration": 68.72,
+ "captions": [
+  [
+   0.18,
+   1.66,
+   "Jusqu'à 38 millions de francs."
+  ],
+  [
+   2.2,
+   3.08,
+   "C'est ce que trois communes"
+  ],
+  [
+   3.12,
+   4.52,
+   "valaisannes pourraient devoir payer,"
+  ],
+  [
+   4.74,
+   5.48,
+   "si les Mondiaux"
+  ],
+  [
+   5.56,
+   6.18,
+   "étaient annulés."
+  ],
+  [
+   6.78,
+   8.42,
+   "Salut, c'est Lucie, et aujourd'hui,"
+  ],
+  [
+   8.7,
+   9.9,
+   "les Mondiaux de Crans-Montana,"
+  ],
+  [
+   10.08,
+   11.7,
+   "du 1er au 14 février."
+  ],
+  [
+   11.96,
+   12.86,
+   "Moi, c'est Arthur."
+  ],
+  [
+   13.06,
+   13.82,
+   "Le chiffre officiel :"
+  ],
+  [
+   14.68,
+   15.02,
+   "42 millions,"
+  ],
+  [
+   15.52,
+   16.3,
+   "votés par Crans-Montana,"
+  ],
+  [
+   16.58,
+   17.6,
+   "Lens et Icogne."
+  ],
+  [
+   17.78,
+   18.9,
+   "Mais la RTS a révélé"
+  ],
+  [
+   18.94,
+   19.84,
+   "un autre montant,"
+  ],
+  [
+   19.92,
+   21.3,
+   "après 3 ans de procédure."
+  ],
+  [
+   21.6,
+   22.92,
+   "Jusqu'à 38 millions"
+  ],
+  [
+   22.98,
+   23.5,
+   "en plus."
+  ],
+  [
+   23.7,
+   24.84,
+   "Concrètement, ça veut dire quoi ?"
+  ],
+  [
+   25.16,
+   26.22,
+   "Si les Mondiaux sont annulés"
+  ],
+  [
+   26.26,
+   27.16,
+   "pour force majeure,"
+  ],
+  [
+   27.26,
+   28.04,
+   "comme une pandémie"
+  ],
+  [
+   28.18,
+   29.1,
+   "ou une cyberattaque,"
+  ],
+  [
+   29.26,
+   30.94,
+   "la fédération internationale de ski"
+  ],
+  [
+   31,
+   31.7,
+   "ne perdrait rien."
+  ],
+  [
+   31.96,
+   33.22,
+   "Les communes pourraient payer."
+  ],
+  [
+   33.46,
+   34.36,
+   "Attention : ce n'est pas"
+  ],
+  [
+   34.4,
+   35.64,
+   "un déficit ordinaire."
+  ],
+  [
+   35.96,
+   36.92,
+   "Seule une annulation"
+  ],
+  [
+   37.08,
+   37.86,
+   "déclenche la clause."
+  ],
+  [
+   38.06,
+   39.84,
+   "Le comité a une assurance annulation."
+  ],
+  [
+   40.1,
+   41.18,
+   "Mais selon la RTS,"
+  ],
+  [
+   41.36,
+   42.62,
+   "les assureurs ont refusé"
+  ],
+  [
+   42.7,
+   43.54,
+   "ce risque précis."
+  ],
+  [
+   43.8,
+   44.52,
+   "Cette somme n'est"
+  ],
+  [
+   44.56,
+   46.1,
+   "dans aucun budget communal."
+  ],
+  [
+   46.28,
+   47.72,
+   "L'Association des communes répond :"
+  ],
+  [
+   47.94,
+   49.56,
+   "c'est une clause de responsabilité,"
+  ],
+  [
+   49.8,
+   50.56,
+   "pas une garantie."
+  ],
+  [
+   50.78,
+   52.4,
+   "Le conseiller d'État Stéphane Ganzer"
+  ],
+  [
+   52.58,
+   53.54,
+   "assure que les trois Conseils"
+  ],
+  [
+   53.58,
+   54.7,
+   "communaux la connaissaient."
+  ],
+  [
+   54.96,
+   55.84,
+   "Si les Mondiaux ont lieu,"
+  ],
+  [
+   56.18,
+   56.84,
+   "elle ne coûte rien."
+  ],
+  [
+   57.1,
+   58.06,
+   "Mais la transparence"
+  ],
+  [
+   58.24,
+   58.66,
+   "fait débat."
+  ],
+  [
+   58.86,
+   59.4,
+   "À retenir :"
+  ],
+  [
+   59.96,
+   60.56,
+   "42 millions votés,"
+  ],
+  [
+   60.8,
+   62.3,
+   "jusqu'à 38 millions en plus"
+  ],
+  [
+   62.38,
+   63.1,
+   "si annulation,"
+  ],
+  [
+   63.46,
+   64.64,
+   "et une clause hors budget."
+  ],
+  [
+   64.92,
+   65.52,
+   "C'était Lucie…"
+  ],
+  [
+   65.72,
+   66.92,
+   "…et Arthur, pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Mondiaux de ski 2027",
+    "prefix": "Jusqu'à",
+    "value": 38,
+    "label": "millions de francs",
+    "at": 0.18
+   },
+   "to": 2.1
+  },
+  {
+   "type": "carte",
+   "from": 2.1,
+   "theme": "green",
+   "props": {
+    "kicker": "Trois communes concernées",
+    "communes": [
+     "Crans-Montana",
+     "Lens",
+     "Icogne"
+    ],
+    "titre": "Haut-Plateau"
+   },
+   "to": 6.68
+  },
+  {
+   "type": "photo",
+   "from": 6.68,
+   "theme": "green",
+   "props": {
+    "recherche": "Crans-Montana ski slope",
+    "kicker": "Mondiaux de ski alpin",
+    "title": "Du 1er au *14 février*",
+    "src": "photo-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation-2.jpg",
+    "credit": "Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 12.96
+  },
+  {
+   "type": "barres",
+   "from": 12.96,
+   "theme": "green",
+   "props": {
+    "kicker": "Deux montants à distinguer",
+    "items": [
+     {
+      "label": "Montant voté",
+      "value": 42,
+      "at": 1.72
+     },
+     {
+      "label": "Clause (plafond)",
+      "value": 38,
+      "at": 8.64,
+      "accent": true
+     }
+    ],
+    "unite": "millions de francs",
+    "note": "La clause ne joue qu'en cas d'annulation"
+   },
+   "to": 23.6
+  },
+  {
+   "type": "statement",
+   "from": 23.6,
+   "theme": "green",
+   "props": {
+    "kicker": "Force majeure",
+    "text": "Et si c'est *annulé*"
+   },
+   "to": 27.16
+  },
+  {
+   "type": "barres",
+   "from": 27.16,
+   "theme": "green",
+   "props": {
+    "kicker": "Qui paierait ?",
+    "items": [
+     {
+      "label": "FIS",
+      "value": 0,
+      "at": 3.84
+     },
+     {
+      "label": "Communes (maximum)",
+      "value": 38,
+      "at": 4.8,
+      "accent": true
+     }
+    ],
+    "unite": "millions de francs",
+    "note": "Plafond de la clause"
+   },
+   "to": 33.36
+  },
+  {
+   "type": "photoRonde",
+   "from": 33.36,
+   "theme": "green",
+   "props": {
+    "recherche": "Crans-Montana ski slope",
+    "kicker": "Attention",
+    "title": "Pas un simple *déficit*",
+    "legende": "Seule une annulation joue",
+    "src": "photo-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation-6.jpg",
+    "credit": "Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 37.96
+  },
+  {
+   "type": "photo",
+   "from": 37.96,
+   "theme": "green",
+   "props": {
+    "recherche": "Crans-Montana",
+    "kicker": "Le comité d'organisation",
+    "title": "Une *assurance* annulation",
+    "src": "photo-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation-7.jpg",
+    "credit": "Photo : Raph75014 / Wikimedia Commons, CC BY 4.0"
+   },
+   "to": 43.7
+  },
+  {
+   "type": "versus",
+   "from": 43.7,
+   "theme": "green",
+   "props": {
+    "kicker": "Deux regards sur la clause",
+    "pour": {
+     "titre": "Selon la RTS",
+     "points": [
+      "Somme hors budget",
+      "Assureurs : refus"
+     ],
+     "at": 0.1
+    },
+    "contre": {
+     "titre": "Selon les communes",
+     "points": [
+      "Clause, pas garantie",
+      "Pas à mettre au budget"
+     ],
+     "at": 2.58
+    }
+   },
+   "to": 50.68
+  },
+  {
+   "type": "photoRonde",
+   "from": 50.68,
+   "theme": "green",
+   "props": {
+    "recherche": "Lens Valais",
+    "kicker": "Les trois communes",
+    "title": "Des Conseils *informés*",
+    "legende": "Selon Stéphane Ganzer",
+    "src": "photo-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation-9.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 54.86
+  },
+  {
+   "type": "statement",
+   "from": 54.86,
+   "theme": "green",
+   "props": {
+    "kicker": "La clause",
+    "text": "*Aucun coût* si ça a lieu"
+   },
+   "to": 58.76
+  },
+  {
+   "type": "recap",
+   "from": 58.76,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "42 millions votés",
+      "at": 1.2
+     },
+     {
+      "n": 2,
+      "label": "Jusqu'à 38 millions si annulation",
+      "at": 2.04
+     },
+     {
+      "n": 3,
+      "label": "Clause hors budget",
+      "at": 4.7
+     }
+    ]
+   },
+   "to": 64.82
+  },
+  {
+   "type": "outro",
+   "from": 64.82,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : RTS, 24 heures, Le Matin, Commune de Crans-Montana"
+   },
+   "to": 68.72
+  }
+ ],
+ "meta": {
+  "presentateur": "duo",
+  "sources": [
+   {
+    "media": "RTS",
+    "titre": "Crans-Montana assure les Mondiaux de ski à l'insu des citoyens",
+    "url": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Crans-Montana: une bisbille autour d'une somme de 38 millions pour les Mondiaux",
+    "url": "https://www.24heures.ch/crans-montana-une-assurance-secrete-de-38-millions-pour-les-mondiaux-917010180803"
+   },
+   {
+    "media": "Le Matin",
+    "titre": "Mondiaux de ski de Crans-Montana: 38 millions cachés aux citoyens",
+    "url": "https://www.lematin.ch/story/ski-alpin-mondiaux-de-crans-montana-38-millions-caches-aux-citoyens-103670001"
+   },
+   {
+    "media": "Commune de Crans-Montana",
+    "titre": "Communication officielle sur la clause de responsabilité liée aux CM27",
+    "url": "https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Les communes de Crans-Montana, Lens et Icogne ont voté 42 millions de francs pour les Mondiaux (budget et infrastructures)",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+   },
+   {
+    "fait": "Document obtenu par la RTS après trois ans de procédure en transparence : engagement supplémentaire de près de 38 millions, resté confidentiel",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+   },
+   {
+    "fait": "Plafond : les communes pourraient être appelées en responsabilité jusqu'à 37,8 millions de francs envers la FIS en cas de force majeure",
+    "source": "https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779"
+   },
+   {
+    "fait": "En cas d'annulation pour force majeure (pandémie, cyberattaque, catastrophe naturelle), la FIS ne perdrait rien et les communes pourraient devoir verser jusqu'à 38 millions",
+    "source": "https://www.watson.ch/fr/suisse/ski-alpin/392856965-crans-montana-2027-les-contribuables-assurent-secretement-38-millions"
+   },
+   {
+    "fait": "La clause ne joue qu'en cas d'annulation des Mondiaux pour une raison exceptionnelle",
+    "source": "https://www.lematin.ch/story/ski-alpin-mondiaux-de-crans-montana-38-millions-caches-aux-citoyens-103670001"
+   },
+   {
+    "fait": "Le comité d'organisation a souscrit une assurance annulation, dont les communes et Swiss-Ski sont aussi couverts",
+    "source": "https://www.24heures.ch/crans-montana-une-assurance-secrete-de-38-millions-pour-les-mondiaux-917010180803"
+   },
+   {
+    "fait": "Selon la RTS, l'Association des communes a cherché à assurer ce risque précis, mais toutes les compagnies d'assurance ont refusé",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+   },
+   {
+    "fait": "L'Association des communes parle d'une clause de responsabilité et non d'une garantie, qui n'a pas à figurer au budget",
+    "source": "https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779"
+   },
+   {
+    "fait": "Stéphane Ganzer : pas de votation, mais les trois Conseils communaux et les délégués de l'Association en avaient parfaitement conscience",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+   },
+   {
+    "fait": "Mondiaux de ski alpin du 1er au 14 février 2027 à Crans-Montana",
+    "source": "https://www.commune-cransmontana.ch/"
+   }
+  ],
+  "sensible": true
+ }
+}

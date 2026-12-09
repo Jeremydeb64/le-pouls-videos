@@ -3,116 +3,11 @@
  "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
-  "controleur": "travaille",
+  "scenariste": "termine",
+  "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-05T13:10:05.208Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-05T13:10:05.212Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-05T13:11:37.192Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Carte « Crans-Montana » : le sous-titre répète le titre, tu peux le remplacer par une info utile ? Versus : la carte « Les critiques » apparaît-elle bien à l'écran ? Barres : le total doit s'arrêter sur 2200 et « francs » ne doit pas rester seul à la ligne.",
-   "t": "2026-12-05T13:12:02.687Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.82 $ (Claude + ElevenLabs).",
-   "t": "2026-12-05T13:12:03.285Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-05T13:12:03.288Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 9321 crédits restants ce mois-ci.",
-   "t": "2026-12-06T13:05:12.445Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-06T13:05:12.448Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "251 articles lus, je regroupe par sujet.",
-   "t": "2026-12-06T13:05:19.792Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Franchise maladie : 300 à 400 francs ? ». Tout le monde est concerné, le chiffre est simple (300 → 400 francs) et la communication officielle du Conseil fédéral permet de tout vérifier.",
-   "t": "2026-12-06T13:05:34.131Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Temps.",
-   "t": "2026-12-06T13:05:34.137Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-06T13:06:57.905Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les faits, les chiffres et les dates sont corrects (vendredi 4 décembre, 300 à 400 francs, 2004, 45 % en 2025). La neutralité est respectée : le Conseil fédéral et le PS Suisse ont chacun 2 points et un temps de parole comparable. Il y a une correction à faire : la frise « Une franchise figée » affiche « Aujourd'hui / Projet à 400 francs », ce qui laisse croire que la franchise est déjà à 400 francs. Corrige l'étiquette et cale l'item 2 sur ce que dit la voix. Deux retouches mineures : ajoute PS Suisse aux sources de l'outro, et source la phrase sur la hausse des coûts de la santé.",
-   "t": "2026-12-06T13:07:28.556Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-06T13:07:28.559Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-06T13:08:15.675Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les quatre corrections sont faites : la frise ne suggère plus une franchise déjà à 400 francs, « Les coûts augmentent » n'a plus de chiffre non sourcé, PS Suisse figure dans l'outro, et le statement d'ouverture est précisé par son kicker. Un seul point reste à vérifier en vidéo : la durée de la première scène (moins de 6 secondes).",
-   "t": "2026-12-06T13:08:23.591Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Arthur.",
-   "t": "2026-12-06T13:08:23.593Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 18 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-06T13:08:44.549Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Maps.interlude / Wikimedia Commons, CC BY 4.0.",
-   "t": "2026-12-06T13:08:45.256Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-06T13:08:45.889Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-06T13:08:46.392Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Photo trouvée sur Wikimedia : Photo : Superikonoskop / Wikimedia Commons, CC BY-SA 4.0.",
@@ -407,113 +302,115 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-12-09T00:01:39.954Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 8485 crédits restants ce mois-ci.",
+   "t": "2026-12-09T00:18:17.443Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-09T00:18:17.447Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "238 articles lus, je regroupe par sujet.",
+   "t": "2026-12-09T00:18:25.833Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Mondiaux de ski 2027 : qui paie si ça coûte cher ? ». Un chiffre précis (38 millions), une garantie dont les citoyens n'ont pas été informés, et un impact possible sur les finances communales valaisannes. Le sujet n'apparaît pas dans l'historique.",
+   "t": "2026-12-09T00:18:41.227Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Valais.",
+   "t": "2026-12-09T00:18:41.297Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-09T00:20:46.368Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les chiffres sont bons : 42 millions, 37,8 millions, 1er au 14 février, unanimité des trois Conseils, assureurs et Ganzer. Il reste cinq corrections. 1) Dis « jusqu'à 38 millions » (c'est un plafond) à l'écran, dans la voix et dans le récap. 2) Ajoute dans `faits` la source qui dit que la FIS ne perd rien et que la clause ne joue qu'en cas d'annulation. 3) Ajoute la nuance : le comité a une assurance, mais elle ne couvre pas tout. 4) Fais démarrer la scène « transparence » au seg 44. 5) Garde un ton sobre sans [warm] (contexte Constellation) et des photos neutres. Mineur : raccourcis le nom de l'ACCM dans les sources et retire le titre d'article de la description.",
+   "t": "2026-12-09T00:21:35.030Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-09T00:21:35.034Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-09T00:23:18.187Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : « jusqu'à » partout, faits FIS et clause ajoutés aux sources, statement « Aucun coût » qui couvre la nuance, ton sobre sans [warm], scène statement raccourcie et sources courtes. Il reste une remarque mineure sur la nuance de l'assurance, à traiter si le texte le permet.",
+   "t": "2026-12-09T00:23:32.003Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le dialogue à Lucie et Arthur.",
+   "t": "2026-12-09T00:23:32.005Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 10 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-09T00:23:54.300Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-09T00:23:54.830Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-09T00:23:54.876Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Raph75014 / Wikimedia Commons, CC BY 4.0.",
+   "t": "2026-12-09T00:23:55.432Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-09T00:23:56.320Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-09T00:23:56.324Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-09T00:25:04.304Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Quelques corrections visuelles à faire avant validation : supprime le doublon entre le titre et le sous-titre de la scène 3 et entre la légende et le caption de la scène 7, ajoute les sous-titres sur la scène barres 4, et vérifie que les barres de la scène 6 et les trois items du récap sont bien affichés à l'état final. Vérifie aussi que le point « Pas à mettre au budget » de la scène versus n'est pas coupé. Le reste de la charte et le son sont corrects.",
+   "t": "2026-12-09T00:25:41.913Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.94 $ (Claude + ElevenLabs).",
+   "t": "2026-12-09T00:25:42.488Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-09T00:25:42.494Z"
   }
  ],
- "maj": "2026-12-09T00:01:39.954Z",
+ "maj": "2026-12-09T00:26:00.338Z",
  "episodes": [
-  {
-   "id": "2026-11-13-histoire-cremo-veut-quitter-le-valais-d-ici-2030",
-   "titre": "Cremo veut quitter le Valais d'ici 2030",
-   "edition": "histoire",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Sur l'image t≈0, le titre « PRÈS D'UNE MEULE SUR DEUX » est coupé à sa base (« SUR DEUX » tronqué, y≈610). Probablement un masque d'animation, mais la coupure est visible sur l'image.",
-     "correction_demandee": "Vérifier l'image à t≈1 s. Si la coupure persiste, ajuster l'animation d'entrée ou décaler le titre. Si elle disparaît, la scène est conforme."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Crédit photo malformé : « Photo : Template:Bild-picswiss / Wikimedia Commons, CC BY-SA 3.0 ». Le nom d'auteur est absent et « Template:… » est un artefact technique.",
-     "correction_demandee": "Corriger le crédit avec le vrai auteur (ou la photothèque) et la licence, par exemple « Photo : [auteur] / Wikimedia Commons, CC BY-SA 3.0 »."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "Redondance : le titre « NÉ EN 1927 » est répété par le sous-titre « né en 1927. » en bas d'écran.",
-     "correction_demandee": "Remplacer la phrase du bas d'écran par une information nouvelle, ou supprimer le sous-titre répété."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Le nom « Sierre et Tourtemagne » apparaît trois fois dans la scène (sous-titre de carte, bas d'écran, titre). Le titre utilise « Turtmann-Unterems » alors que les autres éléments disent « Tourtemagne » : deux noms pour le même site à l'écran.",
-     "correction_demandee": "Supprimer la répétition du bas d'écran et harmoniser le nom du site (Tourtemagne partout, ou Turtmann-Unterems partout)."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Mot orphelin : le libellé « MILLIONS DE FRANCS DE PERTE EN 2025 » passe sur deux lignes et « 2025 » reste seul en deuxième ligne. Le sous-titre « en 2025. » répète la fin du libellé.",
-     "correction_demandee": "Raccourcir le libellé (par ex. « millions de perte en 2025 ») pour tenir sur une ligne, et supprimer la répétition « en 2025. » du bas d'écran."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Sur l'image prélevée, le grand chiffre affiche 88 alors que la donnée et le sous-titre disent 130 (« 130 emplois »). Probablement un compteur en cours d'animation, mais le chiffre affiché diffère de la donnée.",
-     "correction_demandee": "Vérifier l'image sur la valeur finale (130). Si le compteur n'atteint pas 130 avant la fin de la scène, allonger la scène ou corriger l'animation."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Sur l'image prélevée de « À Sierre, chaque année », seule la barre « Lait pris en charge » apparaît. La barre accentuée « Devenu raclette AOP » (9 millions de kilos) n'est pas visible.",
-     "correction_demandee": "Vérifier que les deux barres sont présentes à la fin de l'animation (9 s à 4,18 s) et corriger le délai d'apparition si nécessaire."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Mot orphelin : le sous-titre « Lait, fabrication et affinage dans le canton » laisse « canton » seul sur la deuxième ligne.",
-     "correction_demandee": "Reformuler pour que la ligne ne soit pas orpheline, par exemple « Lait, fabrication et affinage en Valais »."
-    },
-    {
-     "gravite": "important",
-     "scene": 12,
-     "constat": "Sur l'image prélevée de « Trois priorités », seuls les items 1 et 2 sont visibles. L'item 3 « Fromagerie de Tourtemagne » (prévu à 4,12 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier que l'item 3 est affiché à son temps prévu. Si le récapitulatif est coupé ou trop court, ajuster l'animation ou la durée de la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 13,
-     "constat": "Le sous-titre « et les sites continuent de tourner. » répète le sens de la pastille « LES SITES CONTINUENT » et laisse « tourner. » seul en fin de ligne.",
-     "correction_demandee": "Remplacer la pastille ou le sous-titre pour éviter la répétition, et rééquilibrer les lignes du sous-titre."
-    },
-    {
-     "gravite": "important",
-     "scene": 15,
-     "constat": "Sur l'image prélevée de « À retenir », seul l'item 1 est visible. Les items 2 (« 130 emplois… », prévu à 3,9 s) et 3 (prévu à 7,12 s) n'apparaissent pas sur cette image.",
-     "correction_demandee": "Vérifier l'apparition des items 2 et 3 à leur temps prévu. Raccourcir le libellé de l'item 2 s'il est trop long pour la ligne."
-    }
-   ],
-   "description_tiktok": "Cremo veut quitter Sierre et Tourtemagne d'ici 2030. 130 emplois et près de la moitié du Raclette du Valais AOP sont concernés. Ce qu'on sait, et ce qui n'est pas encore décidé.\nSources : État du Valais, Le Nouvelliste, RTS, Canal9\n#Valais #Sierre #Cremo #Raclette #Économie",
-   "sources": [
-    {
-     "media": "État du Valais",
-     "titre": "Cremo SA",
-     "url": "https://www.vs.ch/web/communication/w/cremo-sa"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Cremo va quitter Sierre : 130 emplois en jeu",
-     "url": "https://www.lenouvelliste.ch/valais/valais-central/sierre-district/sierre-commune/cremo-va-quitter-sierre-130-emplois-en-jeu-et-des-incertitudes-pour-la-filiere-du-raclette-du-valais-aop-1521496"
-    },
-    {
-     "media": "RTS",
-     "titre": "Cremo veut regrouper ses activités à Villars-sur-Glâne d'ici 2030",
-     "url": "https://www.rts.ch/info/economie/2026/article/cremo-veut-regrouper-ses-activites-a-villars-sur-glane-d-ici-2030-29414138.html"
-    },
-    {
-     "media": "Canal9",
-     "titre": "Sierre et Tourtemagne : Cremo va quitter le Valais d'ici 2030",
-     "url": "https://canal9.ch/fr/sierre-et-tourtemagne-cremo-va-quitter-le-valais-dici-2030/"
-    }
-   ],
-   "mp4": "out/cremo-veut-quitter-le-valais-d-ici-2030/2026-11-13-histoire-cremo-veut-quitter-le-valais-d-ici-2030.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.0617,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-13-histoire-cremo-veut-quitter-le-valais-d-ici-2030/LePouls_2026-11-13-histoire-cremo-veut-quitter-le-valais-d-ici-2030.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1UGMWyHXW_V0OOwf5ZHFj0qgWsVs6-g2h",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/20"
-  },
   {
    "id": "2026-11-13-jour-snus-le-valais-etudie-une-interdiction",
    "titre": "Snus : le Valais étudie une interdiction",
@@ -2092,6 +1989,109 @@
      "correction_demandee": "Vérifier que la photo montre bien le Palais fédéral ou la salle du Conseil national. Sinon, adapter le nom ou la légende (« Berne »)."
     }
    ]
+  },
+  {
+   "id": "2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation",
+   "titre": "Mondiaux de ski : jusqu'à 38 millions si annulation",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "La nuance sur l'assurance annulation est partiellement reprise : la voix dit « Le comité a une assurance annulation » sans préciser qu'elle ne couvre pas tout. Le constat reste ouvert, mais le script n'affirme plus qu'aucune assurance n'existe.",
+     "correction_demandee": "Si possible, ajouter « mais elle ne couvre pas tout » après « assurance annulation », ou reformuler « Les communes paieraient ce que l'assurance ne couvre pas ». Pas bloquant."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "La source affichée « Commune de Crans-Montana » est désormais courte et correcte. La description TikTok ne cite plus le titre de l'article RTS.",
+     "correction_demandee": "Aucune. Remarque résolue."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Sur l'image prélevée du bigFigure, la valeur affiche « 21 » et le libellé « MILLIONS DE FRANCS » est coupé par le bas, alors que le sous-titre dit « Jusqu'à 38 millions de francs ». Si c'est une animation d'entrée, l'image reste à vérifier.",
+     "correction_demandee": "Vérifier l'image à la fin du compteur (38 visible, libellé entier). Si le libellé est rogné en fin d'animation, corriger la mise en page ou le délai."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Redondance : le titre « Du 1er au 14 février » est répété à l'identique par le sous-titre « du 1er au 14 février. ».",
+     "correction_demandee": "Remplacer le sous-titre par une information complémentaire, ou le supprimer pour cette scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Scène barres « Deux montants à distinguer » (12,96 s à 23,6 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Ajouter les sous-titres synchronisés sur toute la durée de la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Sur l'image prélevée de la scène barres « Qui paierait ? », aucune barre ni libellé (FIS, Communes maximum) n'est visible alors que la note « Plafond de la clause » apparaît seule. Si c'est une animation d'entrée (points à 3,84 s et 4,8 s), l'image reste à vérifier.",
+     "correction_demandee": "Vérifier l'état final de la scène : barre FIS à 0, barre Communes à 38 avec accent, libellés complets. Corriger le délai si l'état final est incohérent."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Redondance : le sous-titre « Seule une annulation joue » sous la photo répète la légende et le sous-titre au-dessus, et le caption « Seule une annulation » répète à nouveau la même phrase.",
+     "correction_demandee": "Garder une seule formulation à l'écran : supprimer le doublon entre le sous-titre de la photo et la légende, et varier le caption."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "La même photo (cette photo de piste au coucher du soleil) est réutilisée de la scène 3 à la scène 7.",
+     "correction_demandee": "Choisir une autre photo pour la scène 7 ou accepter la réutilisation en le justifiant."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Scène versus « Deux regards sur la clause » : sur l'image prélevée, le point de la carte « Selon les communes » est coupé en « Pas à mettre au » (la fin de la phrase n'est pas visible). Si c'est une animation (point à 2,58 s), l'image reste à vérifier.",
+     "correction_demandee": "Vérifier que « Pas à mettre au budget » est entièrement affiché à l'état final, sans coupure."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Scène recap « À retenir » : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « Clause hors budget » (4,7 s) n'apparaît pas à cet instant. Le sous-titre « jusqu'à 38 millions en plus » reprend le contenu de l'item 2.",
+     "correction_demandee": "Vérifier l'apparition des trois items à leurs horaires. Reformuler le sous-titre pour ne pas répéter l'item 2."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 13,
+     "constat": "Dans la source « Commune de Crans-Montana », le nom coupé au trait d'union (« Crans- / Montana ») forme une coupure peu lisible.",
+     "correction_demandee": "Forcer le retour à la ligne avant « Commune » ou réduire la taille pour garder « Crans-Montana » sur une seule ligne."
+    }
+   ],
+   "description_tiktok": "Jusqu'à 38 millions de francs si les Mondiaux de ski étaient annulés : ce que révèle la RTS, et ce que répondent les communes.\nSources : RTS, 24 heures, Le Matin, Commune de Crans-Montana\n#Valais #CransMontana #Mondiaux2027 #Ski",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Crans-Montana assure les Mondiaux de ski à l'insu des citoyens",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Crans-Montana: une bisbille autour d'une somme de 38 millions pour les Mondiaux",
+     "url": "https://www.24heures.ch/crans-montana-une-assurance-secrete-de-38-millions-pour-les-mondiaux-917010180803"
+    },
+    {
+     "media": "Le Matin",
+     "titre": "Mondiaux de ski de Crans-Montana: 38 millions cachés aux citoyens",
+     "url": "https://www.lematin.ch/story/ski-alpin-mondiaux-de-crans-montana-38-millions-caches-aux-citoyens-103670001"
+    },
+    {
+     "media": "Commune de Crans-Montana",
+     "titre": "Communication officielle sur la clause de responsabilité liée aux CM27",
+     "url": "https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779"
+    }
+   ],
+   "mp4": "out/mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher/2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.9303,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation/LePouls_2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1lgZBM3_QzuuIzLYnCAnQFV78t5dZZvGZ",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/37"
   }
  ]
 }
