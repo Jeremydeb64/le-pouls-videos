@@ -1,0 +1,34 @@
+LE POULS
+Syngenta à Monthey : une quinzaine de postes menacés
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Une quinzaine d'emplois pourraient disparaître chez Syngenta à Monthey, selon Unia. L'entreprise ne confirme pas, le Conseil d'État se dit préoccupé selon Le Nouvelliste.
+Sources : Le Nouvelliste, 24 heures, Keystone-ATS, Radio Chablais
+#Valais #Monthey #Syngenta #Emploi #Chablais
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Syngenta: vers la suppression d'une quinzaine de postes à Monthey? Le Conseil d'Etat «préoccupé» (https://news.google.com/rss/articles/CBMihwJBVV95cUxQajlQOEZxNGtHNGFtWGR6ekw0RGpXeFBuR0Npb2R2azY0Vkg1QjUzMWdZOU9idF9ZaEo1SFlnckFrNmtMU003MmRmeWVaYmtISUR0b19sbWhhQVUwT0k5V1JDcVlDY3lPQ2JONXNGS3JncDJqYTZWSmtUUTJwaENtVGFqTVRkRUN3eHFGcGc2T3FJUGtEc1pwa1kwQlJ1TnhYWmNfcTJFN1hlSWFyQXp5RXBhMGlVNHp5a2NrT0dwNlhETzJfSG1ueEFEeDVROXJtR1RkZmN4V25KczNZLXRXZHRnZkFPdkZUMjZCU2hBdHQ4U1RqQ1VEanNIeTVSQkVEUjVqckMxSQ?oc=5)
+- 24 heures : Syngenta: des licenciements menacent le site de Monthey (https://www.24heures.ch/syngenta-des-licenciements-menacent-le-site-de-monthey-738653317880)
+- Keystone-ATS : Syngenta: postes menacés à Monthey (VS) (https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs)
+- Radio Chablais : Restructuration mondiale : 15 emplois sont menacés sur le site chimique de Syngenta à Monthey (https://radiochablais.ch/infos/chablais/103340-restructuration-15-emplois-sont-menaces-sur-le-site-chimique-de-syngenta-a-monthey)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 5) : Le libellé de la bigFigure « personnes y travaillent » reste ambigu : « y » peut désigner tout le site chimique. La correction demandait « personnes travaillent chez Syngenta à Monthey ». Le kicker « Syngenta à Monthey » atténue le problème.
+- mineur (scène 8) : Le récap reprend « Conseil d'État préoccupé » sans attribution. La voix dit « selon Le Nouvelliste », mais l'item du récap ne l'indique pas. La fiche des faits n'a pas été complétée avec le détail de l'article du Nouvelliste.
+- mineur (scène 5) : Le ratio « à peu près un emploi sur soixante » est un calcul personnel (15 / 900). Il est atténué par « à peu près », donc acceptable, mais la phrase « Syngenta emploie environ 900 personnes » n'a pas de source précise dans le tableau des faits : elle s'appuie sur Radio Chablais (« 900 des 2000 emplois »).
+- mineur (scène 0) : La phrase « Elle assure seulement que Monthey reste très important pour elle » n'apparaît pas dans la liste des faits. C'est une prise de position de l'entreprise.
+- mineur (scène 2) : La recherche photo « Monthey chemical site » est conservée. Il faudra vérifier en phase image qu'aucune enseigne Syngenta ni mise en scène dramatique n'apparaît.
+- important (scène 5) : Scène barres « Postes menacés (selon Unia) » (17,9 s à 24,76 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seule la barre Suisse est visible à cet instant, Bâle et Monthey ne sont pas encore affichés.
+- important (scène 10) : Scène recap « À retenir » (53,48 s à 60,38 s) : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Canton préoccupé » (3,8 s) n'apparaît pas à cet instant. Aucun sous-titre distinct n'est visible alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 7) : Scène photo « Un canton préoccupé » : la carte « CONSEIL D'ÉTAT / VALAIS » commence au bord gauche de l'écran (x ≈ 0) et son texte débute à x ≈ 42, hors de la zone de sécurité TikTok (x = 100 à 900).
+- important (scène 4) : Scène photoRonde « Un site important » : le mot « important » est répété dans le titre et dans le sous-titre « que Monthey reste très important pour elle. », ce qui alourdit la compréhension.
+- mineur (scène 9) : Scène statement « Syngenta ne confirme pas » : le mot « NE » est seul sur la deuxième ligne, ce qui donne une mise en page peu lisible.
+- mineur (scène 12) : Scène outro : la ligne de sources passe à la ligne et « Chablais » est seul sur la deuxième ligne (mot orphelin).
+- mineur (scène 8) : Scène statement « Des craintes, pas une annonce » : virgule finale après « craintes » inutile pour un titre d'écran.

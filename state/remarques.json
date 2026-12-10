@@ -1,29 +1,5 @@
 [
  {
-  "date": "dimanche, 15 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Dans la scène outro, la ligne « Sources : Le Nouvelliste, Le Temps, 24 heures, Ville de Sierre » laisse « Sierre » seul sur la deuxième ligne (mot orphelin)."
- },
- {
-  "date": "lundi, 16 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Le grand chiffre affiche 7 alors que le sous-titre dit « de 8 % » et que la donnée est 8. Probablement un compteur en cours d'animation, mais l'image prélevée est incohérente avec la donnée."
- },
- {
-  "date": "lundi, 16 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Le libellé « % DES ASSURÉS CHANGENT DE CAISSE » laisse « CAISSE » seul sur la deuxième ligne (mot orphelin). Le libellé commence aussi par « % », détaché du chiffre."
- },
- {
-  "date": "lundi, 16 novembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Le premier item de la frise « Le Conseil fédéral dit oui » laisse « oui » seul sur la deuxième ligne (mot orphelin)."
- },
- {
   "date": "lundi, 16 novembre 2026",
   "gravite": "important",
   "type": "photo",
@@ -358,5 +334,29 @@
   "gravite": "important",
   "type": "outro",
   "constat": "Scène recap « À retenir » : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « Clause hors budget » (4,7 s) n'apparaît pas à cet instant. Le sous-titre « jusqu'à 38 millions en plus » reprend le contenu de l'item 2."
+ },
+ {
+  "date": "jeudi, 10 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Scène barres « Postes menacés (selon Unia) » (17,9 s à 24,76 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seule la barre Suisse est visible à cet instant, Bâle et Monthey ne sont pas encore affichés."
+ },
+ {
+  "date": "jeudi, 10 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Scène recap « À retenir » (53,48 s à 60,38 s) : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Canton préoccupé » (3,8 s) n'apparaît pas à cet instant. Aucun sous-titre distinct n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "jeudi, 10 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Scène photo « Un canton préoccupé » : la carte « CONSEIL D'ÉTAT / VALAIS » commence au bord gauche de l'écran (x ≈ 0) et son texte débute à x ≈ 42, hors de la zone de sécurité TikTok (x = 100 à 900)."
+ },
+ {
+  "date": "jeudi, 10 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Scène photoRonde « Un site important » : le mot « important » est répété dans le titre et dans le sous-titre « que Monthey reste très important pour elle. », ce qui alourdit la compréhension."
  }
 ]

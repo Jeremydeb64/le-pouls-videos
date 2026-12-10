@@ -3759,6 +3759,136 @@
    "unite": "tokens",
    "usd": 0.0052,
    "execution": "édition jour 2026-12-09"
+  },
+  {
+   "date": "2026-12-10T04:02:58.599Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 94462,
+   "unite": "tokens",
+   "usd": 0.0117,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:04:17.996Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 102643,
+   "unite": "tokens",
+   "usd": 0.3037,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:04:17.996Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:04:52.867Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 51127,
+   "unite": "tokens",
+   "usd": 0.143,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:04:52.867Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:05:58.618Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 72461,
+   "unite": "tokens",
+   "usd": 0.2351,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:05:58.618Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:06:10.776Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15448,
+   "unite": "tokens",
+   "usd": 0.0026,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:06:28.936Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 295,
+   "unite": "crédits",
+   "usd": 0.0236,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:06:32.057Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 62,
+   "unite": "secondes",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:08:22.811Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20448,
+   "unite": "tokens",
+   "usd": 0.0037,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:08:30.493Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 12883,
+   "unite": "tokens",
+   "usd": 0.0337,
+   "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-10T04:10:11.268Z",
+   "contexte": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20811,
+   "unite": "tokens",
+   "usd": 0.0039,
+   "execution": "édition jour 2026-12-10"
   }
  ],
  "executions": [
@@ -4141,6 +4271,11 @@
    "date": "2026-12-09T04:58:47.520Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-10T04:10:11.274Z",
+   "etiquette": "édition jour 2026-12-10",
+   "usd": 0.8348
   }
  ],
  "par_jour": {
@@ -4305,6 +4440,12 @@
    "elevenlabs": 0.0274,
    "higgsfield": 0,
    "total": 1.3801
+  },
+  "2026-12-10": {
+   "anthropic": 0.8074,
+   "elevenlabs": 0.0274,
+   "higgsfield": 0,
+   "total": 0.8348
   }
  },
  "par_mois": {
@@ -4315,10 +4456,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 7.1398,
-   "elevenlabs": 0.3328,
+   "anthropic": 7.9472,
+   "elevenlabs": 0.3602,
    "higgsfield": 0,
-   "total": 7.4726
+   "total": 8.3074
   }
  },
  "par_video": {
@@ -4359,22 +4500,23 @@
   "2026-12-07-jour-chomage-en-valais-la-hausse-continue-mais-reste-le": 1.3098,
   "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre": 0.6878,
   "2026-12-08-jour-election-au-conseil-federal-qui-succede-a-guy-parm": 0.4283,
-  "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher": 0.9303
+  "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher": 0.9303,
+  "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces": 0.8231
  },
  "soldes": {
-  "date": "2026-12-09T04:58:47.581Z",
+  "date": "2026-12-10T04:10:11.303Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 1816,
+   "credits_utilises": 3016,
    "credits_mois": 10000,
-   "credits_restants": 8184,
+   "credits_restants": 6984,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -10.6787,
+   "credit_estime_restant_usd": -11.4861,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-09T04:58:48.300Z"
+ "maj": "2026-12-10T04:10:12.059Z"
 }

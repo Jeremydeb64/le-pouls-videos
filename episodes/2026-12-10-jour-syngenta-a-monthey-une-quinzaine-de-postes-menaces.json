@@ -1,0 +1,485 @@
+{
+ "id": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+ "rubrique": "ÉCONOMIE",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces.mp3",
+ "duration": 63.38,
+ "captions": [
+  [
+   0.14,
+   0.9,
+   "Selon un syndicat,"
+  ],
+  [
+   1.2,
+   1.74,
+   "15 emplois pourraient"
+  ],
+  [
+   1.78,
+   2.78,
+   "disparaître à Monthey."
+  ],
+  [
+   3.04,
+   3.9,
+   "Mais rien n'est confirmé."
+  ],
+  [
+   4.24,
+   4.96,
+   "Salut, c'est Arthur,"
+  ],
+  [
+   5.1,
+   5.82,
+   "et aujourd'hui, on fait le tri"
+  ],
+  [
+   5.86,
+   6.74,
+   "entre ce qui est sûr"
+  ],
+  [
+   6.82,
+   7.52,
+   "et ce qui ne l'est pas."
+  ],
+  [
+   7.96,
+   9.12,
+   "Le syndicat Unia Valais"
+  ],
+  [
+   9.18,
+   10.2,
+   "s'inquiète pour le site chimique"
+  ],
+  [
+   10.24,
+   10.92,
+   "de Syngenta."
+  ],
+  [
+   11.32,
+   12.78,
+   "Selon lui, une quinzaine de personnes"
+  ],
+  [
+   12.82,
+   13.76,
+   "pourraient perdre leur emploi."
+  ],
+  [
+   14.14,
+   15.28,
+   "Ce chiffre vient d'Unia,"
+  ],
+  [
+   15.38,
+   16.7,
+   "dans le cadre d'une restructuration"
+  ],
+  [
+   16.78,
+   17.6,
+   "mondiale du groupe."
+  ],
+  [
+   18,
+   19.18,
+   "Selon le Tages-Anzeiger,"
+  ],
+  [
+   19.84,
+   21.22,
+   "80 postes seraient supprimés en Suisse,"
+  ],
+  [
+   21.5,
+   22.54,
+   "dont 55 à Bâle."
+  ],
+  [
+   22.92,
+   24.06,
+   "Unia en compte une quinzaine"
+  ],
+  [
+   24.1,
+   24.44,
+   "à Monthey."
+  ],
+  [
+   24.86,
+   26,
+   "Syngenta emploie environ"
+  ],
+  [
+   26.42,
+   27.18,
+   "900 personnes à Monthey."
+  ],
+  [
+   27.54,
+   28.36,
+   "Une quinzaine de postes,"
+  ],
+  [
+   28.42,
+   29.2,
+   "c'est donc à peu près"
+  ],
+  [
+   29.26,
+   29.92,
+   "1 emploi sur 60."
+  ],
+  [
+   30.78,
+   31.6,
+   "Et c'est là que ça se complique."
+  ],
+  [
+   31.82,
+   33.08,
+   "Syngenta ne confirme pas."
+  ],
+  [
+   33.44,
+   34.56,
+   "Elle ne dément pas non plus."
+  ],
+  [
+   34.9,
+   35.54,
+   "Elle assure seulement"
+  ],
+  [
+   35.6,
+   37.42,
+   "que Monthey reste très important pour elle."
+  ],
+  [
+   37.84,
+   38.28,
+   "Et le canton ?"
+  ],
+  [
+   38.68,
+   40.06,
+   "Contacté par Keystone-ATS,"
+  ],
+  [
+   40.16,
+   41.3,
+   "le Département de l'économie"
+  ],
+  [
+   41.36,
+   42.5,
+   "disait ne pas être au courant."
+  ],
+  [
+   42.86,
+   43.92,
+   "Mais selon Le Nouvelliste,"
+  ],
+  [
+   44.08,
+   45.72,
+   "le Conseil d'État se dit préoccupé."
+  ],
+  [
+   46.14,
+   47.38,
+   "Unia lui demande d'intervenir"
+  ],
+  [
+   47.48,
+   48.62,
+   "pour obtenir des garanties."
+  ],
+  [
+   49.02,
+   50.36,
+   "Concrètement, rien n'est décidé."
+  ],
+  [
+   50.7,
+   51.88,
+   "Pour l'instant, ce sont des craintes,"
+  ],
+  [
+   52.02,
+   53.16,
+   "pas une annonce officielle."
+  ],
+  [
+   53.58,
+   54.1,
+   "À retenir :"
+  ],
+  [
+   54.28,
+   55.66,
+   "Une quinzaine de postes menacés,"
+  ],
+  [
+   55.72,
+   56.34,
+   "selon Unia."
+  ],
+  [
+   56.76,
+   58.02,
+   "Syngenta ne confirme pas."
+  ],
+  [
+   58.4,
+   60.12,
+   "Le Conseil d'État se dit préoccupé."
+  ],
+  [
+   60.48,
+   61.4,
+   "C'était Arthur, pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Selon le syndicat Unia",
+    "prefix": "Environ",
+    "value": 15,
+    "label": "emplois menacés",
+    "at": 1.2
+   },
+   "to": 4.14
+  },
+  {
+   "type": "photo",
+   "from": 4.14,
+   "theme": "green",
+   "props": {
+    "recherche": "Monthey chemical site",
+    "kicker": "Monthey",
+    "title": "Le site *chimique*",
+    "src": "photo-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces-1.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 7.86
+  },
+  {
+   "type": "carte",
+   "from": 7.86,
+   "theme": "green",
+   "props": {
+    "kicker": "Site chimique de Syngenta",
+    "communes": [
+     "Monthey"
+    ]
+   },
+   "to": 17.9
+  },
+  {
+   "type": "barres",
+   "from": 17.9,
+   "theme": "green",
+   "props": {
+    "kicker": "Postes menacés (selon Unia)",
+    "items": [
+     {
+      "label": "Suisse",
+      "value": 80,
+      "at": 1.94
+     },
+     {
+      "label": "Bâle",
+      "value": 55,
+      "at": 3.6
+     },
+     {
+      "label": "Monthey",
+      "value": 15,
+      "at": 5.02,
+      "accent": true
+     }
+    ],
+    "unite": "postes",
+    "note": "Estimation non confirmée"
+   },
+   "to": 24.76
+  },
+  {
+   "type": "bigFigure",
+   "from": 24.76,
+   "theme": "green",
+   "props": {
+    "kicker": "Syngenta à Monthey",
+    "prefix": "Environ",
+    "value": 900,
+    "label": "personnes y travaillent",
+    "at": 1.66
+   },
+   "to": 30.68
+  },
+  {
+   "type": "statement",
+   "from": 30.68,
+   "theme": "green",
+   "props": {
+    "kicker": "Côté entreprise",
+    "text": "Syngenta ne *confirme* pas"
+   },
+   "to": 34.8
+  },
+  {
+   "type": "photoRonde",
+   "from": 34.8,
+   "theme": "green",
+   "props": {
+    "recherche": "Monthey Switzerland",
+    "kicker": "Selon Syngenta",
+    "title": "Un site *important*",
+    "legende": "Monthey, Chablais",
+    "src": "photo-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces-6-r.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 37.74
+  },
+  {
+   "type": "photoRonde",
+   "from": 37.74,
+   "theme": "green",
+   "props": {
+    "recherche": "Sion Valais",
+    "kicker": "Côté canton",
+    "title": "Le canton *contacté*",
+    "legende": "Selon Keystone-ATS",
+    "src": "photo-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces-7.jpg",
+    "credit": "Photo : Chensiyuan / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 42.76
+  },
+  {
+   "type": "photo",
+   "from": 42.76,
+   "theme": "green",
+   "props": {
+    "recherche": "Palais du Gouvernement Sion",
+    "kicker": "Selon Le Nouvelliste",
+    "title": "Un canton *préoccupé*",
+    "nom": "Conseil d'État",
+    "role": "Valais",
+    "src": "photo-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces-8.jpg",
+    "credit": "Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 48.92
+  },
+  {
+   "type": "statement",
+   "from": 48.92,
+   "theme": "green",
+   "props": {
+    "kicker": "Pour l'instant",
+    "text": "Des *craintes*, pas une annonce"
+   },
+   "to": 53.48
+  },
+  {
+   "type": "recap",
+   "from": 53.48,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "15 postes menacés (Unia)",
+      "at": 0.6
+     },
+     {
+      "n": 2,
+      "label": "Chiffre non confirmé",
+      "at": 2.4
+     },
+     {
+      "n": 3,
+      "label": "Canton préoccupé",
+      "at": 3.8
+     }
+    ]
+   },
+   "to": 60.38
+  },
+  {
+   "type": "outro",
+   "from": 60.38,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Nouvelliste, 24 heures, Keystone-ATS, Radio Chablais"
+   },
+   "to": 63.38
+  }
+ ],
+ "meta": {
+  "presentateur": "arthur",
+  "sources": [
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Syngenta: vers la suppression d'une quinzaine de postes à Monthey? Le Conseil d'Etat «préoccupé»",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQajlQOEZxNGtHNGFtWGR6ekw0RGpXeFBuR0Npb2R2azY0Vkg1QjUzMWdZOU9idF9ZaEo1SFlnckFrNmtMU003MmRmeWVaYmtISUR0b19sbWhhQVUwT0k5V1JDcVlDY3lPQ2JONXNGS3JncDJqYTZWSmtUUTJwaENtVGFqTVRkRUN3eHFGcGc2T3FJUGtEc1pwa1kwQlJ1TnhYWmNfcTJFN1hlSWFyQXp5RXBhMGlVNHp5a2NrT0dwNlhETzJfSG1ueEFEeDVROXJtR1RkZmN4V25KczNZLXRXZHRnZkFPdkZUMjZCU2hBdHQ4U1RqQ1VEanNIeTVSQkVEUjVqckMxSQ?oc=5"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Syngenta: des licenciements menacent le site de Monthey",
+    "url": "https://www.24heures.ch/syngenta-des-licenciements-menacent-le-site-de-monthey-738653317880"
+   },
+   {
+    "media": "Keystone-ATS",
+    "titre": "Syngenta: postes menacés à Monthey (VS)",
+    "url": "https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs"
+   },
+   {
+    "media": "Radio Chablais",
+    "titre": "Restructuration mondiale : 15 emplois sont menacés sur le site chimique de Syngenta à Monthey",
+    "url": "https://radiochablais.ch/infos/chablais/103340-restructuration-15-emplois-sont-menaces-sur-le-site-chimique-de-syngenta-a-monthey"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Selon Unia Valais, une quinzaine de collaborateurs pourraient perdre leur emploi à Monthey",
+    "source": "https://www.24heures.ch/syngenta-des-licenciements-menacent-le-site-de-monthey-738653317880"
+   },
+   {
+    "fait": "Syngenta ne confirme ni n'infirme ; l'entreprise n'a pas formellement confirmé de licenciements à Monthey et à Bâle",
+    "source": "https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs"
+   },
+   {
+    "fait": "Selon le Tages-Anzeiger (relayé par Keystone-ATS) : 80 postes supprimés en Suisse, dont 55 à Bâle ; la quinzaine de Monthey est le chiffre d'Unia",
+    "source": "https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs"
+   },
+   {
+    "fait": "Syngenta occupe environ 900 des 2000 emplois du site chimique de Monthey",
+    "source": "https://radiochablais.ch/infos/chablais/103340-restructuration-15-emplois-sont-menaces-sur-le-site-chimique-de-syngenta-a-monthey"
+   },
+   {
+    "fait": "Contacté par Keystone-ATS, le Département de l'économie et de la formation disait ne pas être au courant d'éventuels licenciements",
+    "source": "https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs"
+   },
+   {
+    "fait": "Unia attend du Conseil d'État qu'il intervienne pour obtenir des garanties sur le site",
+    "source": "https://www.24heures.ch/syngenta-des-licenciements-menacent-le-site-de-monthey-738653317880"
+   },
+   {
+    "fait": "Le Conseil d'État se dit préoccupé (titre du Nouvelliste, article non consulté en entier)",
+    "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQajlQOEZxNGtHNGFtWGR6ekw0RGpXeFBuR0Npb2R2azY0Vkg1QjUzMWdZOU9idF9ZaEo1SFlnckFrNmtMU003MmRmeWVaYmtISUR0b19sbWhhQVUwT0k5V1JDcVlDY3lPQ2JONXNGS3JncDJqYTZWSmtUUTJwaENtVGFqTVRkRUN3eHFGcGc2T3FJUGtEc1pwa1kwQlJ1TnhYWmNfcTJFN1hlSWFyQXp5RXBhMGlVNHp5a2NrT0dwNlhETzJfSG1ueEFEeDVROXJtR1RkZmN4V25KczNZLXRXZHRnZkFPdkZUMjZCU2hBdHQ4U1RqQ1VEanNIeTVSQkVEUjVqckMxSQ?oc=5"
+   }
+  ],
+  "sensible": true
+ }
+}

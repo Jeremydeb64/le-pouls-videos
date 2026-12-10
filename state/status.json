@@ -1,138 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
+  "scenariste": "travaille",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Superikonoskop / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-06T13:08:47.145Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-06T13:08:47.148Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-06T13:09:47.367Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points bloquants à corriger : la photo de la scène 2 est une carte de monnaies hors sujet (à remplacer), et la carte « Projet » de la scène 4 affiche 395 au lieu de 400. Côté mise en page : le mot « ASSURÉS » est orphelin dans la pastille de la scène 6, la carte « Contre » de la scène 9 reste vide sur l'image prélevée, et les scènes 10 et 12 n'ont pas de sous-titres (la scène 10 affiche 33 au lieu de 45). Peux-tu corriger et renvoyer ?",
-   "t": "2026-12-06T13:10:15.610Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-12-06T13:10:15.614Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "8 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-12-06T13:10:28.738Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-06T13:11:18.053Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points à reprendre : la flèche de la scène 300 → 400 francs doit monter, la légende « Palais fédéral » ne correspond pas à la photo de Berne, et il manque des sous-titres sur les scènes bigFigure et recap. Je vérifie aussi que les cartes du versus et les items de la frise apparaissent bien à l'écran. Tu peux corriger et on relance le contrôle ?",
-   "t": "2026-12-06T13:11:45.487Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.55 $ (Claude + ElevenLabs).",
-   "t": "2026-12-06T13:11:45.931Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-06T13:11:45.934Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 9012 crédits restants ce mois-ci.",
-   "t": "2026-12-07T13:05:15.091Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-07T13:05:15.094Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "249 articles lus, je regroupe par sujet.",
-   "t": "2026-12-07T13:05:22.553Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Chômage en Valais : la hausse continue, mais reste légère ». Chiffre officiel publié aujourd'hui qui touche directement l'emploi de tous les Valaisans, avec une tendance facile à montrer en graphique.",
-   "t": "2026-12-07T13:05:45.958Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Canton du Valais.",
-   "t": "2026-12-07T13:05:45.963Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-07T13:07:14.450Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les chiffres sont justes : Valais 3,6 % (Seco, lundi 7 décembre), Suisse 3,1 %, octobre 3,3 %, +0,3 point. Novembre 2025 à 3,3 % et décembre 2025 à 3,9 % sont aussi corrects. Trois corrections à faire. 1) La fin : les chiffres de décembre sortent en janvier, pas en décembre. 2) Le ton rassurant (« pas de panique », « hausse habituelle », « reste légère ») va plus loin que les sources, qui ne documentent la saisonnalité que pour 2025. Attribue-la au Canton et reste prudent. 3) La phrase sur la construction, l'agriculture et le tourisme n'est pas sourcée. Remplace-la par le fait chiffré de décembre 2025 (+0,6 point).",
-   "t": "2026-12-07T13:07:52.093Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-07T13:07:52.096Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-07T13:09:06.611Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : récapitulatif et voix du point 3 corrigés, hausse de saison présentée avec prudence et sourcée à 2025, tourisme et « hausse légère » retirés. Il reste trois remarques mineures, sans blocage.",
-   "t": "2026-12-07T13:09:16.860Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Arthur.",
-   "t": "2026-12-07T13:09:16.862Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 31 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-07T13:09:53.429Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-07T13:09:53.859Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Unknown authorUnknown author, possibly Heinz Baumann, Comet  / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-07T13:09:54.762Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-07T13:09:54.764Z"
-  },
   {
    "agent": "controleur",
    "texte": "Je regarde les images clés de la vidéo.",
@@ -407,119 +282,135 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-09T00:25:42.494Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 7288 crédits restants ce mois-ci.",
+   "t": "2026-12-10T04:02:20.500Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-10T04:02:20.503Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "222 articles lus, je regroupe par sujet.",
+   "t": "2026-12-10T04:02:29.002Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Syngenta à Monthey : une quinzaine de postes menacés ». Des emplois valaisans sont menacés, le Conseil d'Etat s'en inquiète et plusieurs médias concordent, mais rien n'est encore confirmé par l'entreprise.",
+   "t": "2026-12-10T04:02:58.601Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-10T04:02:58.609Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-10T04:04:18.001Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits sont bien sourcés et le ton est sobre, avec des estimations bien signalées. Il reste deux corrections de précision. 1) Le chiffre de 15 vient d'Unia. Le Tages-Anzeiger donne 80 postes en Suisse, dont 55 à Bâle, et il ne cite pas Monthey. Corrige la voix, le kicker de la scène barres et l'origine du chiffre. 2) Les 900 personnes sont les employés de Syngenta à Monthey, pas tout le site chimique (environ 2 000 emplois). Reformule, et dis « environ 1 emploi sur 60 » ou retire le ratio. Précise aussi « selon Le Nouvelliste » pour le Conseil d'État dans le récap.",
+   "t": "2026-12-10T04:04:52.868Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-10T04:04:52.873Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-10T04:05:58.620Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les corrections importantes sont faites : attribution du chiffre de 80 postes au Tages-Anzeiger, kicker de la scène barres, et 900 personnes attribuées à Syngenta dans la voix. Il reste quelques points mineurs : le libellé « y travaillent » de la scène 5, l'attribution « Le Nouvelliste » dans le récap, et l'ajout de la déclaration de Syngenta « Monthey reste très important » à la liste des faits.",
+   "t": "2026-12-10T04:06:10.777Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Arthur.",
+   "t": "2026-12-10T04:06:10.780Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-10T04:06:32.065Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-10T04:06:32.794Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-10T04:06:33.576Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-10T04:06:34.453Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-10T04:06:35.483Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-10T04:06:35.487Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-10T04:07:59.449Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Remplace la photo « Un site important » (l'orgue d'église n'a rien à voir avec le site chimique) par une vue de Monthey/Syngenta avec le bon crédit. Raccourcis aussi le crédit du canton (illisible), vérifie l'affichage des barres Bâle/Monthey et de l'item 3 du récap, et évite la répétition « Syngenta ne confirme pas » entre l'item 2 et le sous-titre.",
+   "t": "2026-12-10T04:08:22.812Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-12-10T04:08:22.817Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "4 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-12-10T04:08:31.618Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-10T04:09:43.990Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à corriger avant rendu : la scène barres n'a pas de sous-titres et la barre Monthey n'apparaît pas dans l'image prélevée ; l'item 3 du récapitulatif n'est pas visible à son temps prévu et la scène n'a pas de sous-titre ; la carte « Conseil d'État » déborde à gauche de la zone TikTok. Pense aussi à éviter la répétition de « important » dans la scène photoRonde et à corriger le « NE » isolé dans le statement.",
+   "t": "2026-12-10T04:10:11.268Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.83 $ (Claude + ElevenLabs).",
+   "t": "2026-12-10T04:10:12.064Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-10T04:10:12.067Z"
   }
  ],
- "maj": "2026-12-09T00:26:00.338Z",
+ "maj": "2026-12-10T04:10:29.682Z",
  "episodes": [
-  {
-   "id": "2026-11-13-jour-snus-le-valais-etudie-une-interdiction",
-   "titre": "Snus : le Valais étudie une interdiction",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "Le parti UDC figure à la fois parmi les auteurs du texte (Rhône FM) et parmi les opposants. La liste des faits le confirme : « Texte porté par quatre élus (Vert·e·s, Centre, neo, UDC) ». Le spectateur peut être dérouté entre « quatre élus de partis différents » et « les opposants, le PLR et l'UDC ».",
-     "correction_demandee": "Facultatif : préciser « une partie de l'UDC » à l'oral ou à l'écran, la source le permet. Sinon, laisser tel quel."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "Frise : l'item 1 « Jeudi, Postulat accepté » est visible dès le début de la scène (seg 45), ce qui est conforme à la demande. L'item 2 apparaît au seg 46 (« du Conseil d'État ») et l'item 3 au seg 48 (« par un changement de loi »). Le calage est cohérent avec la voix, mais diffère de la répartition demandée (seg 48 et 49).",
-     "correction_demandee": "Vérifier à l'image que les trois items sont bien lisibles dans la fenêtre de la scène. Pas de changement obligatoire."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La formulation des opposants n'a pas repris la suggestion « dont le PLR et l'UDC » mais « le PLR et l'UDC ». Le temps de parole des deux camps est désormais équilibré (environ 19 mots pour les auteurs, 21 pour les opposants, écart inférieur à 15 %) et les deux colonnes du versus comptent deux points chacune.",
-     "correction_demandee": "Aucune. Correction jugée satisfaisante."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "À t≈0, le grand chiffre affiche 45 avec le libellé « voix pour », mais la ligne du bas affiche « 62 contre », centrée, sans le format des autres lignes. Le libellé « voix contre » (61) n'apparaît pas à cet instant : affichage incohérent avec les données.",
-     "correction_demandee": "Vérifier l'animation des deux items : chaque ligne doit garder le même format (chiffre + libellé à droite), sans élément « 62 contre » qui apparaît seul en bas d'écran."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Le titre « Sion » est répété par le sous-titre « Sion » sous la carte : redondance.",
-     "correction_demandee": "Remplacer le sous-titre par une information utile (ex. « Grand Conseil valaisan » est déjà dans le kicker, donc viser le canton : « Valais ») ou supprimer le sous-titre."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 3,
-     "constat": "Sur la photo du snus, une marque partiellement lisible apparaît sur la boîte. Tolérable pour une photo de lieu, mais c'est une enseigne de produit.",
-     "correction_demandee": "Si une autre photo sans marque est disponible, la préférer ; sinon, laisser en l'état."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Sur l'image prélevée du versus, la colonne « Contre » est entièrement vide (ni titre « Les opposants », ni points), alors que la colonne « Pour » est remplie : traitement graphique asymétrique entre les deux camps.",
-     "correction_demandee": "Faire apparaître titre et points de la colonne « Contre » au même instant que la colonne « Pour », ou vérifier que l'image prélevée est bien prise après l'apparition des deux colonnes."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "La légende « Cigarettes électroniques jetables » ne correspond pas à la photo : on voit un appareil rechargeable (mod) à écran, et non une puff jetable.",
-     "correction_demandee": "Choisir une photo de cigarette électronique jetable (mots-clés plus précis) ou adapter la légende à ce qui est montré."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Répétition : le titre dit « depuis 2025 » et le sous-titre « depuis le 1er mai ».",
-     "correction_demandee": "Reformuler le sous-titre pour donner une info nouvelle (ex. « Le 1er mai » ou « Vente et usage interdits »)."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Sur l'image prélevée de la frise « La suite », seuls les items « Jeudi » et « Maintenant » sont visibles. Le troisième item « Peut-être / Changement de loi » (prévu à 2,8 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier que le troisième item est affiché complètement sur l'image prélevée à son moment d'apparition et qu'il ne sort pas de la zone utile."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 (« Une étude, pas une interdiction », prévu à 4,28 s) et 3 (« Rien ne change pour l'instant », prévu à 6,7 s) n'apparaissent pas.",
-     "correction_demandee": "Vérifier que chaque item est présent sur l'image à son moment d'apparition et que les trois items restent lisibles jusqu'à la fin de la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "La scène récapitulatif (52,74 s à 61,58 s, environ 9 s) n'a pas de sous-titres sur les images, alors que ce n'est pas une scène exemptée (contrairement à statement et outro). Si la voix énonce les items pendant cette scène, la couverture des sous-titres est incomplète.",
-     "correction_demandee": "Vérifier que la voix du récapitulatif est sous-titrée ; ajouter les sous-titres correspondants, ou confirmer qu'aucune voix n'est diffusée sur cette scène (sans silence de plus d'une seconde)."
-    }
-   ],
-   "description_tiktok": "62 voix contre 61 : le Grand Conseil valaisan veut faire étudier une interdiction du snus. Pour l'instant, rien ne change.\nSources : Rhône FM, Le Nouvelliste, Watson, 20 Minuten\n#Valais #Snus #GrandConseil #Santé",
-   "sources": [
-    {
-     "media": "Rhône FM",
-     "titre": "Le grand Conseil pour une interdiction du snus en Valais",
-     "url": "https://www.rhonefm.ch/valais/apres-la-puff-le-grand-conseil-sattaque-au-snus-1820148"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Snus: le Valais pourrait devenir le premier canton suisse à en interdire la vente généralisée",
-     "url": "https://www.lenouvelliste.ch/valais/snus-le-valais-pourrait-devenir-le-premier-canton-suisse-a-en-interdire-la-vente-generalisee-1521490"
-    },
-    {
-     "media": "Watson",
-     "titre": "Le Valais pourrait interdire le snus, et ça agace le PLR et l'UDC",
-     "url": "https://www.watson.ch/fr/suisse/politique/124112898-le-valais-pourrait-interdire-le-snus-et-ca-agace-le-plr-et-l-udc"
-    },
-    {
-     "media": "20 Minuten",
-     "titre": "Knappes Resultat: Gibt es bald ein Snus-Verbot?",
-     "url": "https://www.20min.ch/story/knappes-resultat-gibt-es-bald-ein-snus-verbot-wallis-will-verkauf-stoppen-103666648"
-    }
-   ],
-   "mp4": "out/snus-en-valais-le-grand-conseil-veut-etudier-une-i/2026-11-13-jour-snus-le-valais-etudie-une-interdiction.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.6467,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-13-jour-snus-le-valais-etudie-une-interdiction/LePouls_2026-11-13-jour-snus-le-valais-etudie-une-interdiction.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1UGMWyHXW_V0OOwf5ZHFj0qgWsVs6-g2h",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/21"
-  },
   {
    "id": "2026-11-14-jour-cremo-quitte-sierre-et-tourtemagne-la-raclette-aop",
    "titre": "Cremo quitte Sierre et Tourtemagne : la raclette AOP inquiète",
@@ -2092,6 +1983,115 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation/LePouls_2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1lgZBM3_QzuuIzLYnCAnQFV78t5dZZvGZ",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/37"
+  },
+  {
+   "id": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
+   "titre": "Syngenta à Monthey : une quinzaine de postes menacés",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le libellé de la bigFigure « personnes y travaillent » reste ambigu : « y » peut désigner tout le site chimique. La correction demandait « personnes travaillent chez Syngenta à Monthey ». Le kicker « Syngenta à Monthey » atténue le problème.",
+     "correction_demandee": "Remplace le label par « personnes travaillent chez Syngenta à Monthey »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "Le récap reprend « Conseil d'État préoccupé » sans attribution. La voix dit « selon Le Nouvelliste », mais l'item du récap ne l'indique pas. La fiche des faits n'a pas été complétée avec le détail de l'article du Nouvelliste.",
+     "correction_demandee": "Dans le récap, écris « Canton préoccupé (Le Nouvelliste) » ou « Le Conseil d'État se dit préoccupé ». Ajoute au tableau des faits le détail de l'article, si tu l'as consulté."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le ratio « à peu près un emploi sur soixante » est un calcul personnel (15 / 900). Il est atténué par « à peu près », donc acceptable, mais la phrase « Syngenta emploie environ 900 personnes » n'a pas de source précise dans le tableau des faits : elle s'appuie sur Radio Chablais (« 900 des 2000 emplois »).",
+     "correction_demandee": "Facultatif : ajoute « soit environ 1 emploi sur 60 » pour montrer que c'est un calcul."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "La phrase « Elle assure seulement que Monthey reste très important pour elle » n'apparaît pas dans la liste des faits. C'est une prise de position de l'entreprise.",
+     "correction_demandee": "Ajoute cette déclaration à la liste des faits avec sa source, ou vérifie qu'elle figure dans un des articles listés."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "La recherche photo « Monthey chemical site » est conservée. Il faudra vérifier en phase image qu'aucune enseigne Syngenta ni mise en scène dramatique n'apparaît.",
+     "correction_demandee": "Lors de la sélection, choisir une vue neutre du site ou de la ville."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Scène barres « Postes menacés (selon Unia) » (17,9 s à 24,76 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seule la barre Suisse est visible à cet instant, Bâle et Monthey ne sont pas encore affichés.",
+     "correction_demandee": "Vérifier que les sous-titres s'affichent pendant toute la scène barres. Si les barres sont en animation d'entrée, s'assurer que la barre Monthey et ses libellés sont visibles à la fin de la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Scène recap « À retenir » (53,48 s à 60,38 s) : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Canton préoccupé » (3,8 s) n'apparaît pas à cet instant. Aucun sous-titre distinct n'est visible alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que les trois items sont affichés à leur temps prévu et que les sous-titres apparaissent pendant la scène. Vérifier aussi que la ligne « Syngenta ne confirme pas. » ne fait pas office de sous-titre sans être elle-même un élément de la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Scène photo « Un canton préoccupé » : la carte « CONSEIL D'ÉTAT / VALAIS » commence au bord gauche de l'écran (x ≈ 0) et son texte débute à x ≈ 42, hors de la zone de sécurité TikTok (x = 100 à 900).",
+     "correction_demandee": "Replacer la carte « Conseil d'État / Valais » à l'intérieur de la zone x = 100 à 900, texte compris."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Scène photoRonde « Un site important » : le mot « important » est répété dans le titre et dans le sous-titre « que Monthey reste très important pour elle. », ce qui alourdit la compréhension.",
+     "correction_demandee": "Reformuler le titre ou le sous-titre pour éviter la répétition, par exemple « Un site clé » ou « Un site stratégique » en titre."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "Scène statement « Syngenta ne confirme pas » : le mot « NE » est seul sur la deuxième ligne, ce qui donne une mise en page peu lisible.",
+     "correction_demandee": "Ajuster la coupure du titre pour éviter « NE » isolé, par exemple en élargissant la ligne ou en regroupant « NE CONFIRME ». "
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "Scène outro : la ligne de sources passe à la ligne et « Chablais » est seul sur la deuxième ligne (mot orphelin).",
+     "correction_demandee": "Réduire légèrement la taille ou reformuler la ligne de sources pour que « Radio Chablais » tienne sur une ligne, ou accepter la coupure en fin de deuxième ligne."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "Scène statement « Des craintes, pas une annonce » : virgule finale après « craintes » inutile pour un titre d'écran.",
+     "correction_demandee": "Retirer la virgule finale ou la conserver seulement si elle sert la lecture à l'oral."
+    }
+   ],
+   "description_tiktok": "Une quinzaine d'emplois pourraient disparaître chez Syngenta à Monthey, selon Unia. L'entreprise ne confirme pas, le Conseil d'État se dit préoccupé selon Le Nouvelliste.\nSources : Le Nouvelliste, 24 heures, Keystone-ATS, Radio Chablais\n#Valais #Monthey #Syngenta #Emploi #Chablais",
+   "sources": [
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Syngenta: vers la suppression d'une quinzaine de postes à Monthey? Le Conseil d'Etat «préoccupé»",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQajlQOEZxNGtHNGFtWGR6ekw0RGpXeFBuR0Npb2R2azY0Vkg1QjUzMWdZOU9idF9ZaEo1SFlnckFrNmtMU003MmRmeWVaYmtISUR0b19sbWhhQVUwT0k5V1JDcVlDY3lPQ2JONXNGS3JncDJqYTZWSmtUUTJwaENtVGFqTVRkRUN3eHFGcGc2T3FJUGtEc1pwa1kwQlJ1TnhYWmNfcTJFN1hlSWFyQXp5RXBhMGlVNHp5a2NrT0dwNlhETzJfSG1ueEFEeDVROXJtR1RkZmN4V25KczNZLXRXZHRnZkFPdkZUMjZCU2hBdHQ4U1RqQ1VEanNIeTVSQkVEUjVqckMxSQ?oc=5"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Syngenta: des licenciements menacent le site de Monthey",
+     "url": "https://www.24heures.ch/syngenta-des-licenciements-menacent-le-site-de-monthey-738653317880"
+    },
+    {
+     "media": "Keystone-ATS",
+     "titre": "Syngenta: postes menacés à Monthey (VS)",
+     "url": "https://www.watson.ch/fr/suisse/economie/838827730-syngenta-postes-menaces-a-monthey-vs"
+    },
+    {
+     "media": "Radio Chablais",
+     "titre": "Restructuration mondiale : 15 emplois sont menacés sur le site chimique de Syngenta à Monthey",
+     "url": "https://radiochablais.ch/infos/chablais/103340-restructuration-15-emplois-sont-menaces-sur-le-site-chimique-de-syngenta-a-monthey"
+    }
+   ],
+   "mp4": "out/syngenta-a-monthey-une-quinzaine-de-postes-menaces/2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.8231,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces/LePouls_2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1EjC8icFwueV5gAaO_NBecu6M5auxbLS2",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/38"
   }
  ]
 }
