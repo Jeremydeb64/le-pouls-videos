@@ -4276,6 +4276,11 @@
    "date": "2026-12-10T04:10:11.274Z",
    "etiquette": "édition jour 2026-12-10",
    "usd": 0.8348
+  },
+  {
+   "date": "2026-12-10T08:58:40.169Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -4504,7 +4509,7 @@
   "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces": 0.8231
  },
  "soldes": {
-  "date": "2026-12-10T04:10:11.303Z",
+  "date": "2026-12-10T08:58:40.237Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 3016,
@@ -4518,5 +4523,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-10T04:10:12.059Z"
+ "maj": "2026-12-10T08:58:41.012Z"
 }
