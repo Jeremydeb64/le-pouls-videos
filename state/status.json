@@ -1,118 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-07T13:10:41.278Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux points à corriger : la barre Valais affiche 3,2 % au lieu de 3,6 % sur l'image prélevée (vérifier l'image finale), et le crédit photo de la scène 7 est dupliqué (« Unknown author » en double). Le titre « 100 » seul en fin de ligne est à rééquilibrer si possible.",
-   "t": "2026-12-07T13:11:01.545Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 1.32 $ (Claude + ElevenLabs).",
-   "t": "2026-12-07T13:11:03.231Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-07T13:11:03.234Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 8771 crédits restants ce mois-ci.",
-   "t": "2026-12-08T02:54:02.948Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-08T02:54:02.951Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "227 articles lus, je regroupe par sujet.",
-   "t": "2026-12-08T02:54:11.293Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Élection au Conseil fédéral : J-1, le ticket UDC après le retrait de Michael Graber ». Élection fédérale demain, avec un rebondissement récent (retrait de Graber, Valaisan) et une vraie question de représentation romande, expliquable en trois étapes : qui se retire, qui le remplace, qui est élu.",
-   "t": "2026-12-08T02:54:29.999Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-08T02:54:30.043Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-08T02:55:38.203Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Faits, dates et noms vérifiés, et la neutralité est respectée. Une correction importante : à la scène 6, précise « candidat du ticket UDC » (voix et label), car un UDC romand pourrait être élu hors ticket. Ajoute aussi le 20 nov., le 6 déc. et le 7 déc. dans `faits` avec leurs sources. Côté mineur : adoucis le [warm] pour le sujet sensible, précise que la vidéo est ancienne (ex-beau-frère), et pense à la formule complète de Chiesa en scène 7.",
-   "t": "2026-12-08T02:56:18.234Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-08T02:56:18.237Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-08T02:57:28.345Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites, le script peut passer en phase image. Quatre remarques mineures restent : ajouter le fait sur l'heure de l'élection (8 h), sur le départ de Parmelin et le siège UDC, et sur l'origine haut-valaisanne de Graber. Précisions facultatives sur « ancienne » et « du ticket » dans la voix.",
-   "t": "2026-12-08T02:57:42.631Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-08T02:57:42.633Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-08T02:58:01.678Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Axel Tschentscher / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-08T02:58:02.490Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Aconcagua / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-08T02:58:03.176Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Superikonoskop / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-08T02:58:03.613Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-08T02:58:03.616Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-08T02:59:01.222Z"
-  },
   {
    "agent": "controleur",
    "texte": "Deux points à reprendre : la scène « Sièges romands » apparaît vide sur l'image prélevée (valeurs et flèche absentes, sans sous-titre), à vérifier ou à corriger ; et « Élection demain dès 8 h » répète le sous-titre de la scène récap, à reformuler. Petites retouches possibles sur le kicker « Sièges romands » et sur « DEMAIN » seul en fin de titre.",
@@ -407,119 +302,115 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-10T04:10:12.067Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 6984 crédits restants ce mois-ci.",
+   "t": "2026-12-11T06:31:37.140Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-11T06:31:37.143Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "255 articles lus, je regroupe par sujet.",
+   "t": "2026-12-11T06:31:47.218Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Personnel de l'État : 0,8% de renchérissement demandé ». Concerne les salaires de tous les employés de l'État du Valais, et le Grand Conseil doit trancher bientôt : une décision qui touche directement le budget cantonal.",
+   "t": "2026-12-11T06:32:13.673Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-11T06:32:13.679Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-11T06:33:57.471Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits globalement exacts : 0,8 %, mardi 15 décembre, dix exercices avec excédent, 180 millions d'ici 2030, FMEP. Deux simplifications trop absolues à corriger : (1) « Si non, salaires au même niveau / inchangés » devient « pas de renchérissement en 2027 », car la loi oblige à en accorder un tôt ou tard ; (2) l'amendement du Centre du Haut-Valais vise « un » renchérissement, dont le montant n'est pas confirmé. Ajoute aussi « au moins » devant les 180 millions. Le reste est bon : ton sobre, pas de souci de droits, exemple des 40 francs correct (5000 × 0,8 %).",
+   "t": "2026-12-11T06:34:27.793Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-11T06:34:27.796Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-11T06:35:59.567Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les quatre corrections de la deuxième lecture sont faites (frise « Pas de renchérissement en 2027 », « au moins » à l'écran, formulation du Centre du Haut-Valais, sources alignées). Deux remarques mineures restent : vérifier le lien de la FMEP avec un fait cité, et préciser le contenu des amendements si la source le permet.",
+   "t": "2026-12-11T06:36:12.322Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-11T06:36:12.325Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 32 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-11T06:36:43.488Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-11T06:36:44.353Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-11T06:36:45.375Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Maps.interlude / Wikimedia Commons, CC BY 4.0.",
+   "t": "2026-12-11T06:36:46.046Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-11T06:36:47.242Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-11T06:36:47.245Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-11T06:38:01.508Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Plusieurs points à corriger : la flèche et le « +1 % » de la scène avantApres (la donnée est +0,8 %), la photo FMEP hors sujet, des redondances titre/sous-titre (scènes 6, 9, 11, 13, 14), des sous-titres absents sur avantApres et des animations à vérifier (48/180, 10 ans).",
+   "t": "2026-12-11T06:38:43.720Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.00 $ (Claude + ElevenLabs).",
+   "t": "2026-12-11T06:38:44.138Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-11T06:38:44.140Z"
   }
  ],
- "maj": "2026-12-10T04:10:29.682Z",
+ "maj": "2026-12-11T06:39:07.219Z",
  "episodes": [
-  {
-   "id": "2026-11-14-jour-cremo-quitte-sierre-et-tourtemagne-la-raclette-aop",
-   "titre": "Cremo quitte Sierre et Tourtemagne : la raclette AOP inquiète",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "La carte affiche encore « Turtmann-Unterems » comme commune, alors que la voix, les sous-titres et le kicker disent « Tourtemagne ». Le kicker a bien été corrigé, donc la confusion est atténuée.",
-     "correction_demandee": "Si la carte le permet, remplacer « Turtmann-Unterems » par « Tourtemagne » dans les communes."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "La frise est désormais calée sur la voix (Vendredi : première séance, seg 27 ; Walker, seg 31). Le libellé « Samedi » pour « Partenaires optimistes » date la communication, pas l'événement, et « Aussi » pour Walker est peu clair.",
-     "correction_demandee": "Remplacer « Samedi » par un libellé plus juste (par exemple « Ce week-end ») et « Aussi » par « Et aussi » ou « Autre signal »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "« Près d'une raclette du Valais sur deux est en jeu » est une simplification légèrement large : les sources parlent de près de la moitié de la production AOP prise en charge à Sierre.",
-     "correction_demandee": "Facultatif : garder la formule si elle reste cohérente avec la carte « Près de la moitié » de la scène 5."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Le titre « Le départ de Cremo » est répété presque à l'identique par le sous-titre « et aujourd'hui, le départ de Cremo. ». Le mot-clé apparaît deux fois dans le même écran.",
-     "correction_demandee": "Reformuler le sous-titre pour apporter une information nouvelle, par exemple « et aujourd'hui, la fromagerie ferme ses portes. » si c'est exact, ou supprimer la répétition."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "Deux noms différents pour le même site : le titre dit « Sierre, Turtmann-Unterems » et le cartouche et le bas d'écran disent « Sierre et Tourtemagne ». Le spectateur voit deux noms pour un seul lieu.",
-     "correction_demandee": "Utiliser un seul nom par site dans toute la scène. Choisir « Tourtemagne » partout, ou ajouter la graphie officielle entre parenthèses une seule fois."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Scène bigFigure « 17 millions de perte » : aucun sous-titre visible sur l'image prélevée. Ce n'est pas une scène exemptée (seuls statement et outro le sont), donc la voix doit être sous-titrée.",
-     "correction_demandee": "Ajouter les sous-titres sur toute la durée de la scène, en cohérence avec la voix (« Cremo a perdu 17 millions en 2025. »), ou vérifier que la voix ne parle pas pendant cette scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Cartouche « PRÈS DE LA MOITIÉ DE LA RACLETTE AOP » sur deux lignes, avec « AOP » seul en deuxième ligne (mot orphelin). Le sous-titre « de la raclette du Valais AOP. » répète le même libellé.",
-     "correction_demandee": "Raccourcir le cartouche (par exemple « MOITIÉ DE LA RACLETTE AOP ») pour tenir sur une ligne, ou ajuster la largeur. Éviter la répétition avec le sous-titre."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le titre « Sierre » est répété par le sous-titre « Sierre » juste en dessous. Redondance visible.",
-     "correction_demandee": "Remplacer le sous-titre par une information utile (par exemple « Près de la moitié de la production » ou la commune concernée) ou le supprimer."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Sur la carte, le libellé « Monthey » est coupé par le bord gauche de la carte, et la forme du canton est elle aussi rognée à gauche.",
-     "correction_demandee": "Recadrer la carte pour que tous les libellés soient entiers, ou décaler le libellé à l'intérieur de la zone."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Scène bigFigure « 130 emplois menacés » : aucun sous-titre visible sur l'image prélevée alors que la voix énonce le chiffre. Même problème de couverture que la scène 5.",
-     "correction_demandee": "Ajouter les sous-titres pendant toute la scène, en cohérence avec la voix, ou vérifier que la voix ne parle pas pendant cette scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "La frise utilise « Aussi » comme libellé de date (troisième item). Ce n'est pas une date et le spectateur ne comprend pas le repère temporel. Sur l'image prélevée, le troisième item « Walker se dit intéressée » (prévu à 5,48 s) n'apparaît pas encore.",
-     "correction_demandee": "Remplacer « Aussi » par un repère temporel réel (jour ou « Plus tard ») et vérifier que les trois items sont visibles au moment où la voix les énonce."
-    },
-    {
-     "gravite": "important",
-     "scene": 12,
-     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles. L'item 3 « Une task force cherche une solution » (prévu à 5,8 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier le timing de l'item 3 par rapport à la voix et fournir une image prélevée où les trois items sont visibles, ou corriger l'animation."
-    }
-   ],
-   "description_tiktok": "Cremo quitte Sierre et Tourtemagne d'ici 2030 : près de la moitié de la raclette AOP est concernée. Une task force cherche déjà une solution.\nSources : RTS, ArcInfo, 24 heures, Keystone-ATS\n#Valais #Raclette #Cremo #Sierre",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "En Valais, la filière du Raclette AOC s'inquiète pour son avenir après le départ de Cremo",
-     "url": "https://www.rts.ch/info/regions/valais/2026/article/depart-de-cremo-la-filiere-du-raclette-du-valais-s-inquiete-29415435.html"
-    },
-    {
-     "media": "ArcInfo",
-     "titre": "Cremo se retire de Sierre et Tourtemagne en Valais: une task force optimiste et un premier acteur intéressé",
-     "url": "https://www.arcinfo.ch/suisse/cremo-se-retire-de-sierre-et-tourtemagne-en-valais-une-task-force-optimiste-et-un-premier-acteur-interesse-1521685"
-    },
-    {
-     "media": "24 heures",
-     "titre": "La restructuration de Cremo menace la raclette du Valais AOP",
-     "url": "https://www.24heures.ch/cremo-sa-restructuration-menace-la-raclette-du-valais-aop-982205065219"
-    },
-    {
-     "media": "Keystone-ATS",
-     "titre": "Valais : Cremo se retire, un groupe de travail déjà en action",
-     "url": "https://www.bluewin.ch/fr/infos/suisse/keystone-ats-l-actualit-du-samedi-14-novembre-2026-li.3673318"
-    }
-   ],
-   "mp4": "out/cremo-le-retrait-s-etend-a-sierre-et-tourtemagne-l/2026-11-14-jour-cremo-quitte-sierre-et-tourtemagne-la-raclette-aop.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.729,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-14-jour-cremo-quitte-sierre-et-tourtemagne-la-raclette-aop/LePouls_2026-11-14-jour-cremo-quitte-sierre-et-tourtemagne-la-raclette-aop.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1eoH9C0l6Ss91qQxeWxAl5sqAp4fKv1m8",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/22"
-  },
   {
    "id": "2026-11-15-jour-pont-de-beaulieu-le-tablier-est-pose",
    "titre": "Pont de Beaulieu : le tablier est posé",
@@ -2092,6 +1983,133 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces/LePouls_2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1EjC8icFwueV5gAaO_NBecu6M5auxbLS2",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/38"
+  },
+  {
+   "id": "2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu",
+   "titre": "Salaires de l'État du Valais : 0,8 % en jeu",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "Les sources affichées incluent la FMEP, qui n'apparaît pas dans la liste `faits` (les faits viennent de La Télé, Rhône FM, Bulletin Valais et Le Nouvelliste). La correction demandée sur les médias est en grande partie faite, mais le lien avec la FMEP reste à vérifier.",
+     "correction_demandee": "Vérifier qu'un fait est bien attribué à la FMEP (page « Budget 2027 de l'État du Valais ») ou retirer FMEP de la liste affichée si aucun fait ne s'y appuie."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "La voix dit « Le PS et le Centre du Haut-Valais ont déposé des amendements ». Elle ne précise plus le contenu du texte du Centre, ce qui évite l'affirmation non vérifiée. La formulation est juste mais un peu vague sur ce qui est demandé.",
+     "correction_demandee": "Facultatif : ajouter « dont un pour un renchérissement » si la source complète permet de le confirmer."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "À 0 s, le fragment « 0,8 %: » (texte de la scène statement suivante) apparaît sous la photo pendant que le titre « DES SALAIRES EN JEU » est encore en animation et coupé par le bas.",
+     "correction_demandee": "Retirer le fragment de la scène suivante au début de la scène photo et vérifier que le titre est entièrement affiché une fois posé."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas / Wikimedia Commons… »), il est peu lisible et placé au milieu de l'écran.",
+     "correction_demandee": "Demander au pipeline un crédit court sur une ligne (auteur + licence), sans doublon, sous les sous-titres."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "La photo « Garder le pouvoir d'achat » est une carte du monde avec des textes de devises (« Dominican Peso », « Swiss franc ») coupés en haut. Elle est hors sujet pour un pouvoir d'achat.",
+     "correction_demandee": "Choisir une photo de pièces ou billets de francs suisses, ou un visuel de photo plus neutre sans texte parasite."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Le sous-titre « ce n'est pas une vraie augmentation. » répète le sous-titre vert « Pas une vraie hausse, dit la FMEP ».",
+     "correction_demandee": "Supprimer la redondance : garder une seule formulation de la nuance."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "La flèche pointe vers le bas alors que la valeur passe de 5000 à 5040 francs. Le libellé « +1 % » ne correspond pas au « 0,8 % » affiché ailleurs (40 francs sur 5000 = +0,8 %).",
+     "correction_demandee": "Mettre une flèche vers le haut et afficher « +0,8 % » pour rester cohérent avec la donnée."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Aucun sous-titre n'est visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Afficher les sous-titres pendant toute la scène avantApres (25,98 s à 29,22 s)."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Le grand chiffre affiche « 48 » en gris, alors que les données donnent 180 millions. Seul « 180 millions » apparaît en bas.",
+     "correction_demandee": "Vérifier que c'est un compteur en cours d'animation. Si non, afficher « 180 » en valeur finale, mise en valeur."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Le titre « Moins de recettes pour le canton » est répété presque à l'identique par le sous-titre « rapporte moins au canton. ». La pastille « Baisse d'impôts » est répétée par la légende « Effet de la baisse d'impôts ».",
+     "correction_demandee": "Supprimer une des deux répétitions et raccourcir la légende ou le sous-titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "La valeur « 10 » et le libellé « ans, comptes dans le vert » ne sont pas visibles sur l'image prélevée. Seuls « DEPUIS » et une jauge vide apparaissent.",
+     "correction_demandee": "Vérifier qu'il s'agit d'une animation d'entrée. Si non, afficher la valeur et le libellé dès le début de la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Le titre de la carte « Sion » est répété à l'identique par le sous-titre « Sion » juste en dessous.",
+     "correction_demandee": "Remplacer le sous-titre par une information utile ou le supprimer."
+    },
+    {
+     "gravite": "important",
+     "scene": 13,
+     "constat": "L'item 2 « Pas de renchérissement en 2027 » est presque invisible (estompé) sur l'image prélevée. Le sous-titre « pas de renchérissement en 2027. » répète exactement cet item.",
+     "correction_demandee": "Vérifier l'animation d'entrée de l'item 2 et supprimer la redondance entre item et sous-titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 14,
+     "constat": "Scène recap « À retenir » : seul l'item 1 est visible sur l'image prélevée. Le sous-titre « 0,8 %. » répète l'item 1.",
+     "correction_demandee": "Vérifier que les items 2 et 3 apparaissent dans les temps. Éviter de répéter l'item 1 dans le sous-titre."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "Le texte de la carte est coupé en haut de l'image (« e still in use »).",
+     "correction_demandee": "Recadrer la photo ou la remplacer (voir remarque précédente)."
+    }
+   ],
+   "description_tiktok": "Les employés de l'État du Valais réclament 0,8 % de renchérissement, le gouvernement propose d'y renoncer : le Grand Conseil tranche dès mardi.\nSources : Le Nouvelliste, Rhône FM, La Télé, FMEP\n#Valais #GrandConseil #Budget2027 #Salaires",
+   "sources": [
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Etat du Valais: les fonctionnaires réclament 0,8% de renchérissement",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNE9hemtlQXQyYndtbjhXa1psdG5md25NcHVqT2MxWXRIQ0M4REFON1ZRYm95Q2RicTlHQ1lnUVkyNTlETktxZnhyaUdiSU5aWExiSDdQbnFEb3FqY1VTSHlLWC1zZnVnZFBNU1R0R2t2Q0dmcFlfeXlhVThTZlV5RXZtamNDb2xVWUs1cUJRaXB2bzl3c3ZSS3V5d1hHa0dNSzFUR0ZDTmJ4MnltLXc?oc=5"
+    },
+    {
+     "media": "Rhône FM",
+     "titre": "Valais : mobilisation en faveur d'un renchérissement de 0.8%",
+     "url": "https://www.rhonefm.ch/valais/valais--mobilisation-en-faveur-d-un-rencherissement-de-08-1903587"
+    },
+    {
+     "media": "La Télé",
+     "titre": "Valais : le personnel public réclame 0,8 % de compensation en 2027",
+     "url": "https://latele.ch/articles/valais-mobilisation-en-faveur-d-un-rencherissement-de-0-8"
+    },
+    {
+     "media": "FMEP",
+     "titre": "Budget 2027 de l'État du Valais",
+     "url": "https://www.fmep.ch/budget-2027-de-letat-du-valais/"
+    }
+   ],
+   "mp4": "out/personnel-de-l-etat-0-8-de-rencherissement-demande/2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.9922,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu/LePouls_2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1_BjAsjtTS5nrt6VNvm51H4hmjOmtBpcb",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/39"
   }
  ]
 }

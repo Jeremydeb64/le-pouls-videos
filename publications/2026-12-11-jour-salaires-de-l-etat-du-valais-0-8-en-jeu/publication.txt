@@ -1,0 +1,37 @@
+LE POULS
+Salaires de l'État du Valais : 0,8 % en jeu
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Les employés de l'État du Valais réclament 0,8 % de renchérissement, le gouvernement propose d'y renoncer : le Grand Conseil tranche dès mardi.
+Sources : Le Nouvelliste, Rhône FM, La Télé, FMEP
+#Valais #GrandConseil #Budget2027 #Salaires
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Etat du Valais: les fonctionnaires réclament 0,8% de renchérissement (https://news.google.com/rss/articles/CBMirgFBVV95cUxPNE9hemtlQXQyYndtbjhXa1psdG5md25NcHVqT2MxWXRIQ0M4REFON1ZRYm95Q2RicTlHQ1lnUVkyNTlETktxZnhyaUdiSU5aWExiSDdQbnFEb3FqY1VTSHlLWC1zZnVnZFBNU1R0R2t2Q0dmcFlfeXlhVThTZlV5RXZtamNDb2xVWUs1cUJRaXB2bzl3c3ZSS3V5d1hHa0dNSzFUR0ZDTmJ4MnltLXc?oc=5)
+- Rhône FM : Valais : mobilisation en faveur d'un renchérissement de 0.8% (https://www.rhonefm.ch/valais/valais--mobilisation-en-faveur-d-un-rencherissement-de-08-1903587)
+- La Télé : Valais : le personnel public réclame 0,8 % de compensation en 2027 (https://latele.ch/articles/valais-mobilisation-en-faveur-d-un-rencherissement-de-0-8)
+- FMEP : Budget 2027 de l'État du Valais (https://www.fmep.ch/budget-2027-de-letat-du-valais/)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 12) : Les sources affichées incluent la FMEP, qui n'apparaît pas dans la liste `faits` (les faits viennent de La Télé, Rhône FM, Bulletin Valais et Le Nouvelliste). La correction demandée sur les médias est en grande partie faite, mais le lien avec la FMEP reste à vérifier.
+- mineur (scène 9) : La voix dit « Le PS et le Centre du Haut-Valais ont déposé des amendements ». Elle ne précise plus le contenu du texte du Centre, ce qui évite l'affirmation non vérifiée. La formulation est juste mais un peu vague sur ce qui est demandé.
+- important (scène 1) : À 0 s, le fragment « 0,8 %: » (texte de la scène statement suivante) apparaît sous la photo pendant que le titre « DES SALAIRES EN JEU » est encore en animation et coupé par le bas.
+- important (scène 1) : Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas / Wikimedia Commons… »), il est peu lisible et placé au milieu de l'écran.
+- important (scène 6) : La photo « Garder le pouvoir d'achat » est une carte du monde avec des textes de devises (« Dominican Peso », « Swiss franc ») coupés en haut. Elle est hors sujet pour un pouvoir d'achat.
+- important (scène 6) : Le sous-titre « ce n'est pas une vraie augmentation. » répète le sous-titre vert « Pas une vraie hausse, dit la FMEP ».
+- important (scène 7) : La flèche pointe vers le bas alors que la valeur passe de 5000 à 5040 francs. Le libellé « +1 % » ne correspond pas au « 0,8 % » affiché ailleurs (40 francs sur 5000 = +0,8 %).
+- important (scène 7) : Aucun sous-titre n'est visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 8) : Le grand chiffre affiche « 48 » en gris, alors que les données donnent 180 millions. Seul « 180 millions » apparaît en bas.
+- important (scène 9) : Le titre « Moins de recettes pour le canton » est répété presque à l'identique par le sous-titre « rapporte moins au canton. ». La pastille « Baisse d'impôts » est répétée par la légende « Effet de la baisse d'impôts ».
+- important (scène 10) : La valeur « 10 » et le libellé « ans, comptes dans le vert » ne sont pas visibles sur l'image prélevée. Seuls « DEPUIS » et une jauge vide apparaissent.
+- important (scène 11) : Le titre de la carte « Sion » est répété à l'identique par le sous-titre « Sion » juste en dessous.
+- important (scène 13) : L'item 2 « Pas de renchérissement en 2027 » est presque invisible (estompé) sur l'image prélevée. Le sous-titre « pas de renchérissement en 2027. » répète exactement cet item.
+- important (scène 14) : Scène recap « À retenir » : seul l'item 1 est visible sur l'image prélevée. Le sous-titre « 0,8 %. » répète l'item 1.
+- mineur (scène 6) : Le texte de la carte est coupé en haut de l'image (« e still in use »).

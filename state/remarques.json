@@ -1,77 +1,5 @@
 [
  {
-  "date": "lundi, 16 novembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image prélevée de la frise, seuls les items 1 et 2 sont visibles. L'item 3 « Le Conseil fédéral prépare la loi » (prévu à 4,52 s) n'apparaît pas sur cette image."
- },
- {
-  "date": "lundi, 16 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée du récapitulatif « À retenir », seul l'item 1 est visible. Les items 2 « Le Parlement doit voter » (prévu à 4,32 s) et 3 « Lettre chez l'assureur le 30 novembre » (prévu à 6,84 s) n'apparaissent pas."
- },
- {
-  "date": "mardi, 17 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Le titre « Sion » est répété par le sous-titre « Sion » juste en dessous. Redondance visible."
- },
- {
-  "date": "mardi, 17 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "La légende « Hockey et patinage public » ne correspond pas à la photo, qui montre une sculpture de glace en noir et blanc."
- },
- {
-  "date": "mardi, 17 novembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Sur l'image prélevée de la frise, aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mardi, 17 novembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Sam. 21 nov. / Dès 12 h 30 » est visible. Les items 2 (« Dim. 29 nov. », prévu à 3,56 s) et 3 (« Dim. 13 déc. », prévu à 6,2 s) n'apparaissent pas sur cette image."
- },
- {
-  "date": "mardi, 17 novembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. L'item 2 « Séance en plus le mardi soir » (prévu à 3,54 s) est absent de la liste. Un texte en fondu « Une séance s'ajoute » apparaît à la place des sous-titres et ne correspond à aucun libellé. L'item 3 « 3 fermetures les jours de ma"
- },
- {
-  "date": "mercredi, 18 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Le titre de l'item 1 « Vote sur l'impôt fédéral direct » est répété presque à l'identique par le sous-titre « l'impôt fédéral direct. ». Le même mot-clé apparaît deux fois dans le même écran."
- },
- {
-  "date": "samedi, 28 novembre 2026",
-  "gravite": "bloquant",
-  "type": "photoRonde",
-  "constat": "La scène barres affiche « 1 h » pour « Dès 2027 » alors que la donnée est 2 et que le sous-titre dit « à 2 heures ». La barre orange couvre environ 41 % de la largeur, alors que 2 h sur un max de 3 h devraient donner environ 67 %."
- },
- {
-  "date": "samedi, 28 novembre 2026",
-  "gravite": "bloquant",
-  "type": "statement",
-  "constat": "La scène avant/après affiche une flèche vers le bas (↓) avec « +33 % ». La donnée indique fleche « haut » et sens « hausse » : la visuel montre une baisse alors que le texte annonce une hausse."
- },
- {
-  "date": "samedi, 28 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Le titre « 50 CENTIMES / DE PLUS PAR / HEURE » laisse « HEURE » seul sur la dernière ligne (mot orphelin en fin de titre)."
- },
- {
-  "date": "samedi, 28 novembre 2026",
-  "gravite": "important",
-  "type": "barres",
-  "constat": "Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin)."
- },
- {
   "date": "dimanche, 29 novembre 2026",
   "gravite": "important",
   "type": "photoRonde",
@@ -358,5 +286,76 @@
   "gravite": "important",
   "type": "bigFigure",
   "constat": "Scène photoRonde « Un site important » : le mot « important » est répété dans le titre et dans le sous-titre « que Monthey reste très important pour elle. », ce qui alourdit la compréhension."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "À 0 s, le fragment « 0,8 %: » (texte de la scène statement suivante) apparaît sous la photo pendant que le titre « DES SALAIRES EN JEU » est encore en animation et coupé par le bas."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas / Wikimedia Commons… »), il est peu lisible et placé au milieu de l'écran."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "stats",
+  "constat": "La photo « Garder le pouvoir d'achat » est une carte du monde avec des textes de devises (« Dominican Peso », « Swiss franc ») coupés en haut. Elle est hors sujet pour un pouvoir d'achat."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "stats",
+  "constat": "Le sous-titre « ce n'est pas une vraie augmentation. » répète le sous-titre vert « Pas une vraie hausse, dit la FMEP »."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "La flèche pointe vers le bas alors que la valeur passe de 5000 à 5040 francs. Le libellé « +1 % » ne correspond pas au « 0,8 % » affiché ailleurs (40 francs sur 5000 = +0,8 %)."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Aucun sous-titre n'est visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Le grand chiffre affiche « 48 » en gris, alors que les données donnent 180 millions. Seul « 180 millions » apparaît en bas."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Le titre « Moins de recettes pour le canton » est répété presque à l'identique par le sous-titre « rapporte moins au canton. ». La pastille « Baisse d'impôts » est répétée par la légende « Effet de la baisse d'impôts »."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "La valeur « 10 » et le libellé « ans, comptes dans le vert » ne sont pas visibles sur l'image prélevée. Seuls « DEPUIS » et une jauge vide apparaissent."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Le titre de la carte « Sion » est répété à l'identique par le sous-titre « Sion » juste en dessous."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "L'item 2 « Pas de renchérissement en 2027 » est presque invisible (estompé) sur l'image prélevée. Le sous-titre « pas de renchérissement en 2027. » répète exactement cet item."
+ },
+ {
+  "date": "vendredi, 11 décembre 2026",
+  "gravite": "important",
+  "constat": "Scène recap « À retenir » : seul l'item 1 est visible sur l'image prélevée. Le sous-titre « 0,8 %. » répète l'item 1."
  }
 ]

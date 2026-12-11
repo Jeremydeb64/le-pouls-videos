@@ -3889,6 +3889,116 @@
    "unite": "tokens",
    "usd": 0.0039,
    "execution": "édition jour 2026-12-10"
+  },
+  {
+   "date": "2026-12-11T06:32:13.672Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 93381,
+   "unite": "tokens",
+   "usd": 0.0113,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:33:57.468Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 99264,
+   "unite": "tokens",
+   "usd": 0.3274,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:33:57.468Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:34:27.792Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 69759,
+   "unite": "tokens",
+   "usd": 0.1725,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:34:27.792Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:35:59.565Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 125965,
+   "unite": "tokens",
+   "usd": 0.3724,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:35:59.565Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:36:12.322Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15286,
+   "unite": "tokens",
+   "usd": 0.0026,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:36:40.683Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 331,
+   "unite": "crédits",
+   "usd": 0.0265,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:36:43.481Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 79,
+   "unite": "secondes",
+   "usd": 0.0048,
+   "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-11T06:38:43.719Z",
+   "contexte": "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 26391,
+   "unite": "tokens",
+   "usd": 0.006,
+   "execution": "édition jour 2026-12-11"
   }
  ],
  "executions": [
@@ -4281,6 +4391,11 @@
    "date": "2026-12-10T08:58:40.169Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-11T06:38:43.725Z",
+   "etiquette": "édition jour 2026-12-11",
+   "usd": 1.0035
   }
  ],
  "par_jour": {
@@ -4451,6 +4566,12 @@
    "elevenlabs": 0.0274,
    "higgsfield": 0,
    "total": 0.8348
+  },
+  "2026-12-11": {
+   "anthropic": 0.9722,
+   "elevenlabs": 0.0313,
+   "higgsfield": 0,
+   "total": 1.0035
   }
  },
  "par_mois": {
@@ -4461,10 +4582,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 7.9472,
-   "elevenlabs": 0.3602,
+   "anthropic": 8.9194,
+   "elevenlabs": 0.3915,
    "higgsfield": 0,
-   "total": 8.3074
+   "total": 9.3109
   }
  },
  "par_video": {
@@ -4506,22 +4627,23 @@
   "2026-12-08-jour-election-au-conseil-federal-j-1-le-ticket-udc-apre": 0.6878,
   "2026-12-08-jour-election-au-conseil-federal-qui-succede-a-guy-parm": 0.4283,
   "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher": 0.9303,
-  "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces": 0.8231
+  "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces": 0.8231,
+  "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande": 0.9922
  },
  "soldes": {
-  "date": "2026-12-10T08:58:40.237Z",
+  "date": "2026-12-11T06:38:43.742Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 3016,
+   "credits_utilises": 3359,
    "credits_mois": 10000,
-   "credits_restants": 6984,
+   "credits_restants": 6641,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -11.4861,
+   "credit_estime_restant_usd": -12.4583,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-10T08:58:41.012Z"
+ "maj": "2026-12-11T06:38:44.131Z"
 }
