@@ -9,106 +9,6 @@
  },
  "messages": [
   {
-   "agent": "controleur",
-   "texte": "Deux points à reprendre : la scène « Sièges romands » apparaît vide sur l'image prélevée (valeurs et flèche absentes, sans sous-titre), à vérifier ou à corriger ; et « Élection demain dès 8 h » répète le sous-titre de la scène récap, à reformuler. Petites retouches possibles sur le kicker « Sièges romands » et sur « DEMAIN » seul en fin de titre.",
-   "t": "2026-12-08T02:59:25.763Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.70 $ (Claude + ElevenLabs).",
-   "t": "2026-12-08T02:59:26.237Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-08T02:59:26.239Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 8485 crédits restants ce mois-ci.",
-   "t": "2026-12-08T23:59:30.234Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-08T23:59:30.237Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "238 articles lus, je regroupe par sujet.",
-   "t": "2026-12-08T23:59:38.962Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Élection au Conseil fédéral : qui succède à Guy Parmelin ? ». L'Assemblée fédérale élit aujourd'hui le successeur de Guy Parmelin après le retrait du Haut-Valaisan Michael Graber : un sujet du jour, avec un Valais impliqué, à expliquer sans annoncer le résultat avant qu'il soit officiel.",
-   "t": "2026-12-08T23:59:56.742Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-12-08T23:59:56.750Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-09T00:01:08.967Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Bloqué : la vidéo sort vers 17 h 30, après l'élection de 8 h, et le script parle encore d'un vote à venir. Il faut le résultat officiel pour réécrire l'accroche, la scène avantApres et le récap. Corriger aussi la règle d'élimination (3e tour), la formulation sur la vidéo de Graber et « Le parti UDC ».",
-   "t": "2026-12-09T00:01:39.451Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je bloque ce sujet, il ne part pas au montage.",
-   "t": "2026-12-09T00:01:39.452Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.44 $ (Claude + ElevenLabs).",
-   "t": "2026-12-09T00:01:39.948Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-12-09T00:01:39.954Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 8485 crédits restants ce mois-ci.",
-   "t": "2026-12-09T00:18:17.443Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-09T00:18:17.447Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "238 articles lus, je regroupe par sujet.",
-   "t": "2026-12-09T00:18:25.833Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Mondiaux de ski 2027 : qui paie si ça coûte cher ? ». Un chiffre précis (38 millions), une garantie dont les citoyens n'ont pas été informés, et un impact possible sur les finances communales valaisannes. Le sujet n'apparaît pas dans l'historique.",
-   "t": "2026-12-09T00:18:41.227Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Valais.",
-   "t": "2026-12-09T00:18:41.297Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-09T00:20:46.368Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les chiffres sont bons : 42 millions, 37,8 millions, 1er au 14 février, unanimité des trois Conseils, assureurs et Ganzer. Il reste cinq corrections. 1) Dis « jusqu'à 38 millions » (c'est un plafond) à l'écran, dans la voix et dans le récap. 2) Ajoute dans `faits` la source qui dit que la FIS ne perd rien et que la clause ne joue qu'en cas d'annulation. 3) Ajoute la nuance : le comité a une assurance, mais elle ne couvre pas tout. 4) Fais démarrer la scène « transparence » au seg 44. 5) Garde un ton sobre sans [warm] (contexte Constellation) et des photos neutres. Mineur : raccourcis le nom de l'ACCM dans les sources et retire le titre d'article de la description.",
-   "t": "2026-12-09T00:21:35.030Z"
-  },
-  {
    "agent": "scenariste",
    "texte": "Je reprends le script avec les corrections du contrôle.",
    "t": "2026-12-09T00:21:35.034Z"
@@ -407,119 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-11T06:38:44.140Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 24133 crédits restants ce mois-ci.",
+   "t": "2026-12-12T06:28:56.744Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-12T06:28:56.746Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "257 articles lus, je regroupe par sujet.",
+   "t": "2026-12-12T06:29:03.588Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Danger d'avalanche : la neige record de novembre ». Neige record pour novembre depuis 1987, danger qui monte, et un week-end de sorties en montagne : c'est un sujet de sécurité que chacun peut comprendre en une minute.",
+   "t": "2026-12-12T06:29:25.757Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du 24 heures.",
+   "t": "2026-12-12T06:29:25.763Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-12T06:30:38.224Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits chiffrés sont bons : degré 4 au nord du Valais, degré 3 au sud, jusqu'à 1 mètre de neige, conditions très critiques. Il reste trois corrections. 1) Le niveau de danger vaut pour le jour du bulletin, pas pour tout le week-end : change « ce week-end » dans la voix, le titre, le kicker des barres et la description. 2) La neige est attendue d'ici samedi, de la Jungfrau à Davos : remplace « viennent de recevoir » par « est attendue ». Supprime « Les stations sont ravies », qui n'est pas sourcé et jure avec le ton sobre. 3) Remplace « Elles sont sécurisées » par une formule plus prudente (« contrôlées par les stations, respecte les fermetures »). Côté scènes, décale la photo hors-piste sur les segments 32 à 34 et vérifie que le statement « Un seul skieur suffit » reste sous 6 secondes. Pas d'autre problème sur les droits ni la neutralité.",
+   "t": "2026-12-12T06:31:13.060Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-12T06:31:13.063Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-12T06:32:14.875Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les corrections demandées sont faites : le « ce week-end » a disparu du niveau de danger, la neige est bien présentée comme une prévision de la Jungfrau à Davos, les formulations rassurantes ont été retirées et la scène statement est raccourcie. Il reste deux petites retouches facultatives : « d'ici samedi » le jour même de la publication peut être remplacé par « d'ici ce soir », et « aujourd'hui » peut être ajouté au niveau de danger.",
+   "t": "2026-12-12T06:32:24.479Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-12T06:32:24.481Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-12T06:32:43.931Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Kecko / Wikimedia Commons, CC BY 2.0.",
+   "t": "2026-12-12T06:32:44.517Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : User:VasilievVV / Wikimedia Commons, Public domain.",
+   "t": "2026-12-12T06:32:45.039Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Tobi 87 / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-12T06:32:45.489Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-12T06:32:45.492Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-12T06:33:50.551Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Visuel presque prêt : vérifie les sous-titres de la scène « Le SLF alerte » (absents sur l'image prélevée) et fais apparaître les items 2 et 3 du récap « À retenir » avant la fin de l'animation. Corrige aussi le compteur qui part de 3 et le logo qui masque le panneau de la photo « Une avalanche possible ».",
+   "t": "2026-12-12T06:34:18.032Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.65 $ (Claude + ElevenLabs).",
+   "t": "2026-12-12T06:34:18.768Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-12T06:34:18.771Z"
   }
  ],
- "maj": "2026-12-11T06:39:07.219Z",
+ "maj": "2026-12-12T06:34:34.440Z",
  "episodes": [
-  {
-   "id": "2026-11-15-jour-pont-de-beaulieu-le-tablier-est-pose",
-   "titre": "Pont de Beaulieu : le tablier est posé",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "La voix affirme que « le nord et le sud de Sierre ne sont plus reliés ici ». Cette formulation n'apparaît pas telle quelle dans la liste `faits`, même si elle découle de la démolition du pont.",
-     "correction_demandee": "Facultatif : ajouter à `faits` la source qui décrit la coupure entre le nord et le sud, ou reformuler en « Depuis, la route est coupée ici »."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Sur l'image prélevée à t≈0, le grand chiffre affiche 185 alors que la donnée et le sous-titre disent 300. Le libellé « TONNES D'ACIER » est aussi coupé à sa base. Probablement un compteur et un masque d'animation en cours, mais la coupure est visible.",
-     "correction_demandee": "Vérifier que l'image finale affiche bien 300 sans coupure du libellé. Si la coupure persiste à l'état stable, ajuster le masque ou le délai d'apparition du libellé."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "Sur l'image prélevée, le grand chiffre affiche 42 alors que le sous-titre dit « 43 mètres de long ». Même cas que la scène 1 : compteur probablement en cours d'animation.",
-     "correction_demandee": "Vérifier sur l'état final que le chiffre affiché est 43, identique au sous-titre et à la donnée."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Scène carte (18,68 s à 23,2 s, environ 4,5 s) : aucun sous-titre visible sur l'image prélevée. Ce n'est pas une scène exemptée, donc la voix doit être sous-titrée.",
-     "correction_demandee": "Ajouter les sous-titres de la voix pendant la scène carte, ou vérifier qu'aucune voix n'y est prononcée et le confirmer."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Le titre « Sierre » est répété par le sous-titre « Sierre » juste en dessous. Redondance visible.",
-     "correction_demandee": "Remplacer le sous-titre par une information utile (par ex. le nom de la commune de la rive opposée ou « Valais central »), ou le supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le titre « Trains à deux étages » est suivi de la légende « Le vieux pont était trop bas » puis du sous-titre « Il était trop bas » : la même idée apparaît trois fois dans l'écran.",
-     "correction_demandee": "Garder une seule formulation. Par exemple, légende supprimée ou remplacée par un détail distinct, et sous-titre reformulé sans répéter la légende."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le titre « TRAINS À DEUX / ÉTAGES » laisse « ÉTAGES » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Reformuler le titre pour qu'il tienne mieux sur deux lignes, par exemple « Trains à deux / étages », ou raccourcir."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Dans la scène outro, la ligne « Sources : Le Nouvelliste, Le Temps, 24 heures, Ville de Sierre » laisse « Sierre » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Raccourcir la ligne ou la découper pour éviter le mot orphelin, par exemple en mettant « Ville de Sierre » sur un seul bloc."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Le titre « Un nouveau tablier » est répété par le sous-titre « retrouve enfin son tablier ». Le mot-clé apparaît deux fois.",
-     "correction_demandee": "Reformuler le sous-titre sans répéter « tablier », par exemple « retrouve enfin son pont »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Le libellé « MILLIONS DE FRANCS » est répété par le sous-titre « 18 millions de francs. ».",
-     "correction_demandee": "Remplacer le sous-titre par une précision (par ex. « Coût du projet ») ou le supprimer."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "Le titre « Pont fermé » est répété par le sous-titre « le pont reste fermé. ». La même formulation revient dans la scène récapitulatif.",
-     "correction_demandee": "Varier les formulations entre frise, sous-titre et récapitulatif."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "Sur la carte, le libellé « Monthey » est coupé par le bord gauche du cadre.",
-     "correction_demandee": "Décaler la carte ou le libellé pour que le nom soit entièrement visible."
-    }
-   ],
-   "description_tiktok": "Une grue géante a posé les quelque 300 tonnes du nouveau tablier du pont de Beaulieu, à Sierre. Le pont reste fermé jusqu'à l'été 2027.\nSources : Le Nouvelliste, Le Temps, 24 heures, Ville de Sierre\n#Valais #Sierre #PontDeBeaulieu #CFF",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Sierre: le pont Beaulieu retrouve son tablier après une nuit de haute voltige",
-     "url": "https://www.lenouvelliste.ch/valais/valais-central/sierre-district/sierre-commune/sierre-le-pont-beaulieu-retrouve-son-tablier-apres-une-nuit-de-haute-voltige-1521735"
-    },
-    {
-     "media": "Le Temps",
-     "titre": "Opération spectaculaire à Sierre: le pont Beaulieu a retrouvé son tablier",
-     "url": "https://www.letemps.ch/suisse/valais/operation-spectaculaire-a-sierre-le-pont-beaulieu-a-retrouve-son-tablier"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Sierre: le tablier du pont Beaulieu posé par une grue géante",
-     "url": "https://www.24heures.ch/sierre-le-tablier-du-pont-beaulieu-pose-par-une-grue-geante-809103226488"
-    },
-    {
-     "media": "Ville de Sierre",
-     "titre": "Nouveau pont à Beaulieu",
-     "url": "https://www.sierre.ch/fr/nouveau-pont-beaulieu-2024.html"
-    }
-   ],
-   "mp4": "out/pont-de-beaulieu-a-sierre-le-tablier-est-pose/2026-11-15-jour-pont-de-beaulieu-le-tablier-est-pose.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.5791,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-15-jour-pont-de-beaulieu-le-tablier-est-pose/LePouls_2026-11-15-jour-pont-de-beaulieu-le-tablier-est-pose.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1t_-wHUlgY6ZqbCSquDcgib1YR6mIHYrj",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/23"
-  },
   {
    "id": "2026-11-16-jour-changer-de-caisse-maladie-en-un-clic",
    "titre": "Changer de caisse-maladie en un clic ?",
@@ -2110,6 +2001,69 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu/LePouls_2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1_BjAsjtTS5nrt6VNvm51H4hmjOmtBpcb",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/39"
+  },
+  {
+   "id": "2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais",
+   "titre": "Avalanches : danger fort au nord du Valais",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "La voix dit « d'ici samedi » alors que la publication est prévue le samedi 12 décembre. La formule est exacte mais ambiguë pour le spectateur.",
+     "correction_demandee": "Remplacer par « d'ici ce soir » ou « d'ici la fin de la journée », ou garder « samedi » si l'article source l'emploie tel quel."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "La voix ne précise pas que le niveau 4 vaut pour le bulletin du jour. La correction demandée (« aujourd'hui » ou « selon le bulletin du jour ») n'a été faite qu'en partie : le titre et la description TikTok sont corrigés, pas l'énoncé oral.",
+     "correction_demandee": "Ajouter « aujourd'hui » dans le segment « annoncé sur les versants nord du Valais », par exemple « Quatre sur cinq. C'est le niveau du danger d'avalanche annoncé aujourd'hui sur les versants nord du Valais. »"
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Scène photoRonde « Le SLF alerte » (18,9 s à 24,8 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier que le sous-titre s'affiche sur toute la scène ; s'il manque, le rétablir. Si c'est un décalage d'animation, confirmer l'image à l'instant exact."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la fin de leur animation.",
+     "correction_demandee": "Vérifier sur une image prélevée après 8 s que les trois items sont visibles et lisibles. Si l'animation est correcte, le signaler ; sinon, corriger le délai d'apparition."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Scène bigFigure (0 s à 9,06 s) : à 0 s, le grand chiffre affiche « 3 » tandis que le sous-titre dit déjà « 4 sur 5. ». Le sous-titre répète la valeur affichée ensuite.",
+     "correction_demandee": "Faire démarrer le compteur à 4 ou retarder le sous-titre ; supprimer le sous-titre « 4 sur 5. » s'il répète le grand chiffre et le libellé."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Scène photo « Une avalanche possible » : le logo « MONTAGNE » recouvre le texte du panneau de la photo (partie gauche), ce qui le rend partiellement illisible.",
+     "correction_demandee": "Recadrer la photo ou décaler l'habillage pour que le logo ne masque pas le contenu du panneau."
+    }
+   ],
+   "description_tiktok": "Danger d'avalanche fort (4 sur 5) sur les versants nord du Valais selon le SLF : ce qu'il faut savoir avant de partir en montagne. Le bulletin est mis à jour chaque jour.\nSources : 24 heures, Watson\n#Valais #Avalanche #Montagne #Neige #SLF",
+   "sources": [
+    {
+     "media": "24 heures",
+     "titre": "La neige comble les Alpes, le danger d'avalanche grimpe",
+     "url": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+    },
+    {
+     "media": "Watson",
+     "titre": "La neige recouvre la Suisse: attention au risque d'avalanche",
+     "url": "https://www.watson.ch/fr/suisse/climat/944499775-la-neige-recouvre-la-suisse-attention-au-risque-d-avalanche"
+    }
+   ],
+   "mp4": "out/danger-d-avalanche-la-neige-record-de-novembre/2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.6373,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais/LePouls_2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/11lYbxGQr9fbHAbfFv4g_m21_-w0f8VQK",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/40"
   }
  ]
 }

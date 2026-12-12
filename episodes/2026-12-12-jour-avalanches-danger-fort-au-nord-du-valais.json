@@ -1,0 +1,474 @@
+{
+ "id": "2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais",
+ "rubrique": "MONTAGNE",
+ "ambiance": "sobre",
+ "voice": "voix-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp3",
+ "duration": 70.4,
+ "captions": [
+  [
+   0.08,
+   0.94,
+   "4 sur 5."
+  ],
+  [
+   1.38,
+   2.28,
+   "C'est le niveau du danger"
+  ],
+  [
+   2.3,
+   3.9,
+   "d'avalanche annoncé sur les versants"
+  ],
+  [
+   3.94,
+   4.52,
+   "nord du Valais."
+  ],
+  [
+   5.48,
+   6.42,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   6.48,
+   7.38,
+   "et aujourd'hui, on parle"
+  ],
+  [
+   7.42,
+   8.82,
+   "de neige et de prudence."
+  ],
+  [
+   9.16,
+   10.14,
+   "Les Alpes font le plein"
+  ],
+  [
+   10.18,
+   10.92,
+   "de neige fraîche."
+  ],
+  [
+   11.1,
+   11.86,
+   "Jusqu'à 1 mètre"
+  ],
+  [
+   11.88,
+   13.08,
+   "est attendu d'ici samedi,"
+  ],
+  [
+   13.26,
+   14.8,
+   "de la Jungfrau à Davos."
+  ],
+  [
+   15.14,
+   16.32,
+   "De nombreuses stations ouvrent"
+  ],
+  [
+   16.36,
+   16.94,
+   "ce week-end."
+  ],
+  [
+   17.42,
+   18.78,
+   "Mais cette neige a un revers."
+  ],
+  [
+   19,
+   20.52,
+   "L'institut de recherche sur la neige"
+  ],
+  [
+   20.56,
+   22.26,
+   "et les avalanches, le SLF,"
+  ],
+  [
+   22.7,
+   23.5,
+   "annonce le degré"
+  ],
+  [
+   23.62,
+   24.54,
+   "4 sur 5."
+  ],
+  [
+   24.9,
+   26.14,
+   "C'est le niveau « fort »."
+  ],
+  [
+   26.44,
+   27.3,
+   "Il va des versants nord"
+  ],
+  [
+   27.34,
+   28.16,
+   "du Valais jusqu'à"
+  ],
+  [
+   28.2,
+   29.08,
+   "la Basse-Engadine."
+  ],
+  [
+   29.42,
+   30.26,
+   "Dans le sud du Valais,"
+  ],
+  [
+   30.46,
+   31.46,
+   "le danger est « marqué »,"
+  ],
+  [
+   31.76,
+   32.64,
+   "soit le degré 3."
+  ],
+  [
+   33,
+   34.3,
+   "Le SLF met son bulletin"
+  ],
+  [
+   34.36,
+   35.54,
+   "à jour chaque jour."
+  ],
+  [
+   35.94,
+   36.72,
+   "Et concrètement,"
+  ],
+  [
+   36.96,
+   37.56,
+   "ça veut dire quoi ?"
+  ],
+  [
+   37.94,
+   39.46,
+   "À ce niveau, une seule personne"
+  ],
+  [
+   39.5,
+   40.8,
+   "peut déclencher une avalanche."
+  ],
+  [
+   41.12,
+   42.9,
+   "Le SLF juge les conditions"
+  ],
+  [
+   42.96,
+   44.02,
+   "très critiques pour le ski"
+  ],
+  [
+   44.06,
+   45.62,
+   "de randonnée et le hors-piste."
+  ],
+  [
+   46.14,
+   47.12,
+   "Alors, que faire ?"
+  ],
+  [
+   47.58,
+   49.02,
+   "Reste sur les pistes ouvertes"
+  ],
+  [
+   49.06,
+   49.9,
+   "et suis les consignes"
+  ],
+  [
+   49.94,
+   50.56,
+   "de la station."
+  ],
+  [
+   50.9,
+   51.7,
+   "Si tu pars quand même,"
+  ],
+  [
+   51.94,
+   52.9,
+   "lis le bulletin du jour"
+  ],
+  [
+   52.94,
+   53.72,
+   "avant de partir."
+  ],
+  [
+   53.98,
+   55.5,
+   "Et renonce au moindre doute."
+  ],
+  [
+   55.98,
+   56.68,
+   "À retenir :"
+  ],
+  [
+   57,
+   58.1,
+   "1, danger fort,"
+  ],
+  [
+   58.28,
+   59.04,
+   "4 sur 5,"
+  ],
+  [
+   59.18,
+   59.96,
+   "au nord du Valais."
+  ],
+  [
+   60.42,
+   61.64,
+   "2, une seule personne"
+  ],
+  [
+   61.68,
+   62.96,
+   "peut déclencher une avalanche."
+  ],
+  [
+   63.36,
+   64.96,
+   "3, bulletin du SLF"
+  ],
+  [
+   65.12,
+   65.96,
+   "avant de partir."
+  ],
+  [
+   66.34,
+   67.32,
+   "C'était Lucie, pour Le Pouls."
+  ],
+  [
+   67.9,
+   68.6,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Danger d'avalanche",
+    "value": 4,
+    "label": "sur 5 : danger fort",
+    "at": 0.08
+   },
+   "to": 9.06
+  },
+  {
+   "type": "stats",
+   "from": 9.06,
+   "theme": "green",
+   "props": {
+    "kicker": "Neige fraîche attendue, jusqu'à",
+    "items": [
+     {
+      "value": 1,
+      "label": "mètre de neige",
+      "at": 2.04
+     }
+    ]
+   },
+   "to": 15.04
+  },
+  {
+   "type": "statement",
+   "from": 15.04,
+   "theme": "green",
+   "props": {
+    "text": "Les stations *ouvrent*"
+   },
+   "to": 18.9
+  },
+  {
+   "type": "photoRonde",
+   "from": 18.9,
+   "theme": "green",
+   "props": {
+    "recherche": "Avalanche warning sign Switzerland",
+    "kicker": "L'institut de Davos",
+    "title": "Le *SLF* alerte",
+    "legende": "Bulletin quotidien",
+    "src": "photo-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais-3.jpg",
+    "credit": "Photo : Kecko / Wikimedia Commons, CC BY 2.0"
+   },
+   "to": 24.8
+  },
+  {
+   "type": "barres",
+   "from": 24.8,
+   "theme": "green",
+   "props": {
+    "kicker": "Danger d'avalanche selon le SLF",
+    "items": [
+     {
+      "label": "Nord du Valais",
+      "value": 4,
+      "at": 0.1,
+      "accent": true
+     },
+     {
+      "label": "Sud du Valais",
+      "value": 3,
+      "at": 5.66
+     }
+    ],
+    "unite": "sur 5",
+    "note": "Échelle de 1 à 5"
+   },
+   "to": 35.84
+  },
+  {
+   "type": "statement",
+   "from": 35.84,
+   "theme": "green",
+   "props": {
+    "kicker": "Concrètement",
+    "text": "Que veut dire *fort* ?"
+   },
+   "to": 37.84
+  },
+  {
+   "type": "photo",
+   "from": 37.84,
+   "theme": "green",
+   "props": {
+    "recherche": "Ski touring Switzerland snow",
+    "kicker": "Hors des pistes",
+    "title": "Une *avalanche* possible",
+    "src": "photo-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais-6.jpg",
+    "credit": "Photo : User:VasilievVV / Wikimedia Commons, Public domain"
+   },
+   "to": 46.04
+  },
+  {
+   "type": "statement",
+   "from": 46.04,
+   "theme": "green",
+   "props": {
+    "text": "Reste sur les *pistes ouvertes*"
+   },
+   "to": 50.8
+  },
+  {
+   "type": "photoRonde",
+   "from": 50.8,
+   "theme": "green",
+   "props": {
+    "recherche": "Valais Alps snow winter",
+    "kicker": "Avant de partir",
+    "title": "Le *bulletin* du jour",
+    "legende": "Mis à jour chaque jour",
+    "src": "photo-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais-8.jpg",
+    "credit": "Photo : Tobi 87 / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "to": 55.88
+  },
+  {
+   "type": "recap",
+   "from": 55.88,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Danger fort : 4 sur 5",
+      "at": 1.12
+     },
+     {
+      "n": 2,
+      "label": "Une personne suffit",
+      "at": 4.54
+     },
+     {
+      "n": 3,
+      "label": "Bulletin SLF avant de partir",
+      "at": 7.48
+     }
+    ]
+   },
+   "to": 66.24
+  },
+  {
+   "type": "outro",
+   "from": 66.24,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : 24 heures, Watson"
+   },
+   "to": 70.4
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "24 heures",
+    "titre": "La neige comble les Alpes, le danger d'avalanche grimpe",
+    "url": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "media": "Watson",
+    "titre": "La neige recouvre la Suisse: attention au risque d'avalanche",
+    "url": "https://www.watson.ch/fr/suisse/climat/944499775-la-neige-recouvre-la-suisse-attention-au-risque-d-avalanche"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Le SLF annonce dans son bulletin quotidien un danger de degré 4 (fort) pour la zone des versants nord du Valais à la Basse-Engadine, en passant par la région de la Jungfrau",
+    "source": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "fait": "Danger marqué (degré 3) dans le sud du Valais",
+    "source": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "fait": "Jusqu'à 1 mètre de neige fraîche attendu d'ici samedi, de la région de la Jungfrau à Davos (pas spécifique au Valais)",
+    "source": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "fait": "De nombreuses stations suisses lancent leur saison ce week-end",
+    "source": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "fait": "Conditions très critiques pour les randonnées à ski et le hors-piste, selon le SLF",
+    "source": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
+   },
+   {
+    "fait": "Le SLF appelle à la prudence en dehors des pistes ; à ce degré de danger, la présence d'une seule personne peut suffire à déclencher une avalanche",
+    "source": "https://www.watson.ch/fr/suisse/climat/944499775-la-neige-recouvre-la-suisse-attention-au-risque-d-avalanche"
+   }
+  ],
+  "sensible": false
+ }
+}

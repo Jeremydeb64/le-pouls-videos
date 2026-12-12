@@ -1,0 +1,26 @@
+LE POULS
+Avalanches : danger fort au nord du Valais
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Danger d'avalanche fort (4 sur 5) sur les versants nord du Valais selon le SLF : ce qu'il faut savoir avant de partir en montagne. Le bulletin est mis à jour chaque jour.
+Sources : 24 heures, Watson
+#Valais #Avalanche #Montagne #Neige #SLF
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- 24 heures : La neige comble les Alpes, le danger d'avalanche grimpe (https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869)
+- Watson : La neige recouvre la Suisse: attention au risque d'avalanche (https://www.watson.ch/fr/suisse/climat/944499775-la-neige-recouvre-la-suisse-attention-au-risque-d-avalanche)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 2) : La voix dit « d'ici samedi » alors que la publication est prévue le samedi 12 décembre. La formule est exacte mais ambiguë pour le spectateur.
+- mineur (scène 0) : La voix ne précise pas que le niveau 4 vaut pour le bulletin du jour. La correction demandée (« aujourd'hui » ou « selon le bulletin du jour ») n'a été faite qu'en partie : le titre et la description TikTok sont corrigés, pas l'énoncé oral.
+- important (scène 4) : Scène photoRonde « Le SLF alerte » (18,9 s à 24,8 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 11) : Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la fin de leur animation.
+- mineur (scène 1) : Scène bigFigure (0 s à 9,06 s) : à 0 s, le grand chiffre affiche « 3 » tandis que le sous-titre dit déjà « 4 sur 5. ». Le sous-titre répète la valeur affichée ensuite.
+- mineur (scène 7) : Scène photo « Une avalanche possible » : le logo « MONTAGNE » recouvre le texte du panneau de la photo (partie gauche), ce qui le rend partiellement illisible.

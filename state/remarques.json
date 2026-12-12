@@ -2,18 +2,6 @@
  {
   "date": "dimanche, 29 novembre 2026",
   "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène photoRonde « Matériel de guerre » (28,38 s à 37,62 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène statement « En 2014 : plus de 80 % de non » : le « % » est détaché du « 80 » et passe seul en début de troisième ligne."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
   "type": "statement",
   "constat": "Titre « HAUSSE DE TVA: / NON » : « NON » reste seul sur la deuxième ligne (mot orphelin en fin de titre)."
  },
@@ -357,5 +345,16 @@
   "date": "vendredi, 11 décembre 2026",
   "gravite": "important",
   "constat": "Scène recap « À retenir » : seul l'item 1 est visible sur l'image prélevée. Le sous-titre « 0,8 %. » répète l'item 1."
+ },
+ {
+  "date": "samedi, 12 décembre 2026",
+  "gravite": "important",
+  "type": "barres",
+  "constat": "Scène photoRonde « Le SLF alerte » (18,9 s à 24,8 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "samedi, 12 décembre 2026",
+  "gravite": "important",
+  "constat": "Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la"
  }
 ]

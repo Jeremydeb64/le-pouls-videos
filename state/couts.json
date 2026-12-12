@@ -3999,6 +3999,116 @@
    "unite": "tokens",
    "usd": 0.006,
    "execution": "édition jour 2026-12-11"
+  },
+  {
+   "date": "2026-12-12T06:29:25.756Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95845,
+   "unite": "tokens",
+   "usd": 0.0118,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:30:38.221Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 59155,
+   "unite": "tokens",
+   "usd": 0.2127,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:30:38.221Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:31:13.059Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39495,
+   "unite": "tokens",
+   "usd": 0.1191,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:31:13.059Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:32:14.873Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 69418,
+   "unite": "tokens",
+   "usd": 0.2222,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:32:14.873Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:32:24.478Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 13604,
+   "unite": "tokens",
+   "usd": 0.0023,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:32:41.178Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 282,
+   "unite": "crédits",
+   "usd": 0.0226,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:32:43.577Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 69,
+   "unite": "secondes",
+   "usd": 0.0042,
+   "execution": "édition jour 2026-12-12"
+  },
+  {
+   "date": "2026-12-12T06:34:18.031Z",
+   "contexte": "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20485,
+   "unite": "tokens",
+   "usd": 0.0042,
+   "execution": "édition jour 2026-12-12"
   }
  ],
  "executions": [
@@ -4401,6 +4511,11 @@
    "date": "2026-12-11T10:34:03.218Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-12T06:34:18.037Z",
+   "etiquette": "édition jour 2026-12-12",
+   "usd": 0.6491
   }
  ],
  "par_jour": {
@@ -4577,6 +4692,12 @@
    "elevenlabs": 0.0313,
    "higgsfield": 0,
    "total": 1.0035
+  },
+  "2026-12-12": {
+   "anthropic": 0.6223,
+   "elevenlabs": 0.0268,
+   "higgsfield": 0,
+   "total": 0.6491
   }
  },
  "par_mois": {
@@ -4587,10 +4708,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 8.9194,
-   "elevenlabs": 0.3915,
+   "anthropic": 9.5417,
+   "elevenlabs": 0.4183,
    "higgsfield": 0,
-   "total": 9.3109
+   "total": 9.96
   }
  },
  "par_video": {
@@ -4633,22 +4754,23 @@
   "2026-12-08-jour-election-au-conseil-federal-qui-succede-a-guy-parm": 0.4283,
   "2026-12-09-jour-mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher": 0.9303,
   "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces": 0.8231,
-  "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande": 0.9922
+  "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande": 0.9922,
+  "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre": 0.6373
  },
  "soldes": {
-  "date": "2026-12-11T10:34:03.339Z",
+  "date": "2026-12-12T06:34:18.055Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 6553,
-   "credits_mois": 10000,
-   "credits_restants": 3447,
+   "credits_utilises": 13631,
+   "credits_mois": 37472,
+   "credits_restants": 23841,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -12.4583,
+   "credit_estime_restant_usd": -13.0806,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-11T10:34:03.878Z"
+ "maj": "2026-12-12T06:34:18.762Z"
 }
