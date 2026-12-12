@@ -4516,6 +4516,11 @@
    "date": "2026-12-12T06:34:18.037Z",
    "etiquette": "édition jour 2026-12-12",
    "usd": 0.6491
+  },
+  {
+   "date": "2026-12-12T10:42:21.633Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -4758,7 +4763,7 @@
   "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre": 0.6373
  },
  "soldes": {
-  "date": "2026-12-12T06:34:18.055Z",
+  "date": "2026-12-12T10:42:21.670Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 13631,
@@ -4772,5 +4777,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-12T06:34:18.762Z"
+ "maj": "2026-12-12T10:42:22.363Z"
 }
