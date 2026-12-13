@@ -4636,6 +4636,11 @@
    "date": "2026-12-13T05:17:01.422Z",
    "etiquette": "édition jour 2026-12-13",
    "usd": 0.7622
+  },
+  {
+   "date": "2026-12-13T08:51:11.150Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -4885,7 +4890,7 @@
   "2026-12-13-jour-securite-incendie-le-canton-doit-mieux-surveiller-": 0.7507
  },
  "soldes": {
-  "date": "2026-12-13T05:17:01.441Z",
+  "date": "2026-12-13T08:51:11.460Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 13961,
@@ -4899,5 +4904,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-13T05:17:02.012Z"
+ "maj": "2026-12-13T08:51:12.234Z"
 }
