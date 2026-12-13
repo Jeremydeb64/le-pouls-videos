@@ -1,0 +1,36 @@
+LE POULS
+Sécurité incendie : le canton doit surveiller davantage
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Des experts demandent au canton de mieux suivre les inspections incendie faites par les communes. Le rapport a été commandé par le canton et son avis est contesté par certains.
+Sources : État du Valais, 24 heures, Blick, RTS, Rhône FM
+#Valais #SécuritéIncendie #LePouls
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- État du Valais : Loi sur la protection contre l'incendie et les éléments naturels : deux experts préconisent un renforcement de la surveillance du canton (https://www.vs.ch/)
+- 24 heures : Valais: le Canton doit améliorer sa surveillance des incendies (https://www.24heures.ch/valais-le-canton-doit-ameliorer-sa-surveillance-des-incendies-425126131978)
+- 24 heures : La défense du Valais fait déjà polémique dans le drame de Crans-Montana (https://www.24heures.ch/constellation-le-valais-tente-de-se-dedouaner-648294372765)
+- Blick : Le Valais doit renforcer sa surveillance contre les incendies (https://www.blick.ch/fr/suisse/romande/suisse-le-valais-doit-renforcer-sa-surveillance-contre-les-incendies/f72mddl)
+- RTS : Deux ex-employés du canton du Valais doivent être entendus par la police sur les contrôles du Constellation (https://www.rts.ch/info/regions/valais/2026/article/deux-ex-employes-du-canton-du-valais-doivent-etre-entendus-par-la-police-sur-les-controles-du-constellation-29445700.html)
+- Rhône FM : Loi sur les incendies : le Valais appelé à renforcer sa surveillance (https://www.rhonefm.ch/valais/loi-sur-les-incendies--le-valais-appele-a-renforcer-sa-surveillance-1905291)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 0) : Les corrections demandées sont faites : attribution « selon ce rapport commandé par le canton », nuance « cet avis est contesté », frise recalée sur les segments 18 et 20, photo « Fire engine » remplacée, Blick ajouté aux sources de l'écran de fin, scène de présentation sobre. Il reste à compléter la liste `faits` : « Crans-Montana, en début d'année », « Stéphane Ganzer dirige le Département de la sécurité » ne figurent pas comme faits distincts, et swissinfo n'est pas dans `sources`. Les informations restent exactes et appuyées par les sources listées (RTS, Rhône FM).
+- mineur (scène 0) : Le titre « Sécurité incendie : le canton doit surveiller davantage » présente comme une obligation ce qui est une recommandation d'experts, sur un sujet contesté. La voix et la scène 5 sont correctement attribuées, mais le titre ne l'est pas.
+- important (scène 2) : La photo « Les communes inspectent » montre un tableau d'alarme incendie avec du texte anglais (« 1440 Church Street, Washington D.C. ») et des plans de bâtiment américains. Pour un sujet valaisan, elle est trompeuse.
+- important (scène 3) : Le titre « LA SÉCURITÉ INCENDIE » est répété à l'identique par le sous-titre « la sécurité incendie. ». Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas… »).
+- important (scène 6) : « NEUCHÂTELOIS » dans le titre est répété par le sous-titre « de Neuchâtel. ».
+- important (scène 7) : Le nom « Crans-Montana » apparaît deux fois : en grand titre et en ligne sous le titre. De plus, le kicker, le titre et la carte commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900).
+- important (scène 9) : La photo ne montre pas de détecteur mais un récipient jaune avec pictogramme de danger posé sur du gravier : elle est ambiguë pour « Plus de surveillance ». Le sous-titre « la surveillance. » répète le titre « PLUS DE SURVEILLANCE ».
+- important (scène 10) : L'image est une gravure en noir et blanc (balance de justice dessinée), avec un haut d'écran blanc qui rompt le fond vert de la charte. La pastille « POLITIQUE » se superpose au fléau de la balance et perd en lisibilité.
+- important (scène 13) : Sur l'image prélevée, seul l'item 1 « Plus de contrôle cantonal » est visible ; les items 2 (4,44 s) et 3 (7,26 s) n'apparaissent pas à cet instant. Le sous-titre « du canton. » répète l'item 1.
+- important (scène 5) : Sur l'image prélevée de la frise, seul l'item « Novembre 2025 » est visible ; « Mars 2026 – Deux experts mandatés » n'apparaît pas encore (4,24 s). Les textes de la frise commencent à x ≈ 50, hors zone de sécurité.
+- mineur (scène 11) : La prise électrique en haut à gauche se superpose à la pastille « POLITIQUE ».
+- mineur (scène 12) : La légende « Surveillance dans la nouvelle loi » reprend presque le titre « UNE LOI À VENIR ».

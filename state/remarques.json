@@ -1,53 +1,5 @@
 [
  {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Titre « HAUSSE DE TVA: / NON » : « NON » reste seul sur la deuxième ligne (mot orphelin en fin de titre)."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Titre « MATÉRIEL DE GUERRE: / OUI » : « OUI » reste seul sur la deuxième ligne (mot orphelin)."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Titre « FEUX D'ARTIFICE: / OUI » : « OUI » seul sur la deuxième ligne (mot orphelin)."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Pastille « INITIATIVE DU CENTRE, PROJECTION SSR » : « SSR » seul sur la deuxième ligne (mot orphelin)."
- },
- {
-  "date": "dimanche, 29 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Pastille « SALAIRE MINIMUM: NON, DE JUSTESSE » : « JUSTESSE » seul sur la deuxième ligne (mot orphelin)."
- },
- {
-  "date": "lundi, 30 novembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène versus : sur l'image prélevée, la carte « À gauche » est vide (ni titre ni points) alors que la carte « À droite » est déjà remplie. Si ce n'est qu'un décalage d'animation, l'image prélevée reste incohérente avec la donnée."
- },
- {
-  "date": "lundi, 30 novembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Scène récapitulatif : sur l'image prélevée, seuls les items 1 et 2 sont visibles. L'item 3 « Un compromis à trouver » (prévu à 7,44 s) n'apparaît pas."
- },
- {
-  "date": "lundi, 30 novembre 2026",
-  "gravite": "important",
-  "type": "versus",
-  "constat": "Scène photoRonde « L'OFAS prévient » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
   "date": "lundi, 30 novembre 2026",
   "gravite": "important",
   "type": "statement",
@@ -356,5 +308,53 @@
   "date": "samedi, 12 décembre 2026",
   "gravite": "important",
   "constat": "Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la"
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "La photo « Les communes inspectent » montre un tableau d'alarme incendie avec du texte anglais (« 1440 Church Street, Washington D.C. ») et des plans de bâtiment américains. Pour un sujet valaisan, elle est trompeuse."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Le titre « LA SÉCURITÉ INCENDIE » est répété à l'identique par le sous-titre « la sécurité incendie. ». Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas… »)."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "« NEUCHÂTELOIS » dans le titre est répété par le sous-titre « de Neuchâtel. »."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Le nom « Crans-Montana » apparaît deux fois : en grand titre et en ligne sous le titre. De plus, le kicker, le titre et la carte commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900)."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "La photo ne montre pas de détecteur mais un récipient jaune avec pictogramme de danger posé sur du gravier : elle est ambiguë pour « Plus de surveillance ». Le sous-titre « la surveillance. » répète le titre « PLUS DE SURVEILLANCE »."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "L'image est une gravure en noir et blanc (balance de justice dessinée), avec un haut d'écran blanc qui rompt le fond vert de la charte. La pastille « POLITIQUE » se superpose au fléau de la balance et perd en lisibilité."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Sur l'image prélevée, seul l'item 1 « Plus de contrôle cantonal » est visible ; les items 2 (4,44 s) et 3 (7,26 s) n'apparaissent pas à cet instant. Le sous-titre « du canton. » répète l'item 1."
+ },
+ {
+  "date": "dimanche, 13 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Sur l'image prélevée de la frise, seul l'item « Novembre 2025 » est visible ; « Mars 2026 – Deux experts mandatés » n'apparaît pas encore (4,24 s). Les textes de la frise commencent à x ≈ 50, hors zone de sécurité."
  }
 ]

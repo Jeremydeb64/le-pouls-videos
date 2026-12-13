@@ -10,131 +10,6 @@
  "messages": [
   {
    "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-09T00:21:35.034Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-09T00:23:18.187Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : « jusqu'à » partout, faits FIS et clause ajoutés aux sources, statement « Aucun coût » qui couvre la nuance, ton sobre sans [warm], scène statement raccourcie et sources courtes. Il reste une remarque mineure sur la nuance de l'assurance, à traiter si le texte le permet.",
-   "t": "2026-12-09T00:23:32.003Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le dialogue à Lucie et Arthur.",
-   "t": "2026-12-09T00:23:32.005Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 10 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-09T00:23:54.300Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-09T00:23:54.830Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Tcutler581 / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-09T00:23:54.876Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Raph75014 / Wikimedia Commons, CC BY 4.0.",
-   "t": "2026-12-09T00:23:55.432Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-09T00:23:56.320Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-09T00:23:56.324Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-09T00:25:04.304Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Quelques corrections visuelles à faire avant validation : supprime le doublon entre le titre et le sous-titre de la scène 3 et entre la légende et le caption de la scène 7, ajoute les sous-titres sur la scène barres 4, et vérifie que les barres de la scène 6 et les trois items du récap sont bien affichés à l'état final. Vérifie aussi que le point « Pas à mettre au budget » de la scène versus n'est pas coupé. Le reste de la charte et le son sont corrects.",
-   "t": "2026-12-09T00:25:41.913Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.94 $ (Claude + ElevenLabs).",
-   "t": "2026-12-09T00:25:42.488Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-09T00:25:42.494Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 7288 crédits restants ce mois-ci.",
-   "t": "2026-12-10T04:02:20.500Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-10T04:02:20.503Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "222 articles lus, je regroupe par sujet.",
-   "t": "2026-12-10T04:02:29.002Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Syngenta à Monthey : une quinzaine de postes menacés ». Des emplois valaisans sont menacés, le Conseil d'Etat s'en inquiète et plusieurs médias concordent, mais rien n'est encore confirmé par l'entreprise.",
-   "t": "2026-12-10T04:02:58.601Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-10T04:02:58.609Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-10T04:04:18.001Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les faits sont bien sourcés et le ton est sobre, avec des estimations bien signalées. Il reste deux corrections de précision. 1) Le chiffre de 15 vient d'Unia. Le Tages-Anzeiger donne 80 postes en Suisse, dont 55 à Bâle, et il ne cite pas Monthey. Corrige la voix, le kicker de la scène barres et l'origine du chiffre. 2) Les 900 personnes sont les employés de Syngenta à Monthey, pas tout le site chimique (environ 2 000 emplois). Reformule, et dis « environ 1 emploi sur 60 » ou retire le ratio. Précise aussi « selon Le Nouvelliste » pour le Conseil d'État dans le récap.",
-   "t": "2026-12-10T04:04:52.868Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-10T04:04:52.873Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-10T04:05:58.620Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les corrections importantes sont faites : attribution du chiffre de 80 postes au Tages-Anzeiger, kicker de la scène barres, et 900 personnes attribuées à Syngenta dans la voix. Il reste quelques points mineurs : le libellé « y travaillent » de la scène 5, l'attribution « Le Nouvelliste » dans le récap, et l'ajout de la déclaration de Syngenta « Monthey reste très important » à la liste des faits.",
-   "t": "2026-12-10T04:06:10.777Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Arthur.",
-   "t": "2026-12-10T04:06:10.780Z"
-  },
-  {
-   "agent": "scenariste",
    "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
    "t": "2026-12-10T04:06:32.065Z"
   },
@@ -407,79 +282,135 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-12T06:34:18.771Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 23841 crédits restants ce mois-ci.",
+   "t": "2026-12-13T05:09:58.137Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-13T05:09:58.141Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "252 articles lus, je regroupe par sujet.",
+   "t": "2026-12-13T05:10:06.816Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Sécurité incendie : le canton doit mieux surveiller les communes ». Source officielle cantonale, recoupée par Canal9, Rhône FM et 24 heures ; lien direct avec la sécurité des bâtiments, sans donner de détails sur le drame de Crans-Montana.",
+   "t": "2026-12-13T05:10:26.701Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Canton du Valais (VS.CH).",
+   "t": "2026-12-13T05:10:26.708Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-13T05:12:00.324Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Sujet sensible : attribue clairement au rapport commandé par le canton l'idée que la pratique respectait la loi. Ajoute une phrase de nuance (avis contesté, enquête en cours) et reformule le titre « Pas de reproche ». Cale la frise : « Novembre 2025 » est dit aux segments 20-21, pas 26. Raccours la scène statement (segments 11-15). Ajoute à `faits` le drame de Crans-Montana, les communes responsables et le Département de la sécurité. Ajoute Blick aux sources. Prends une photo plus neutre que le camion de pompiers et adoucis le ton de l'intro de Lucie.",
+   "t": "2026-12-13T05:12:47.570Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-13T05:12:47.573Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-13T05:14:09.675Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites, la vidéo peut passer. Deux retouches mineures facultatives : compléter la liste des faits (Crans-Montana, Ganzer et son département, swissinfo dans les sources) et attribuer la recommandation dans le titre.",
+   "t": "2026-12-13T05:14:29.559Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-13T05:14:29.561Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 5 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-13T05:14:51.736Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : MarylandGeoffrey / Wikimedia Commons, CC0.",
+   "t": "2026-12-13T05:14:52.475Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-13T05:14:53.067Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-13T05:14:53.617Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Yves André The original uploader was Unine at French Wikiped / Wikimedia Commons, Public domain.",
+   "t": "2026-12-13T05:14:54.542Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Nikolai Bulykin / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-13T05:14:54.937Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Pearson Scott Foresman / Wikimedia Commons, Public domain.",
+   "t": "2026-12-13T05:14:55.368Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Roman Eisele / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-13T05:14:55.817Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-13T05:14:56.320Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-13T05:14:56.324Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-13T05:16:26.925Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Quelques retouches visuelles : une photo de tableau d'alarme américain (scène 2) et une gravure de balance (scène 10) sont à remplacer, et plusieurs titres et sous-titres se répètent (scènes 3, 6, 7, 9). Peux-tu aussi vérifier que les items 2 et 3 du récapitulatif apparaissent bien à leur moment (scènes 5 et 13) ?",
+   "t": "2026-12-13T05:17:01.417Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.76 $ (Claude + ElevenLabs).",
+   "t": "2026-12-13T05:17:02.017Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-13T05:17:02.020Z"
   }
  ],
- "maj": "2026-12-12T06:34:34.440Z",
+ "maj": "2026-12-13T05:17:19.291Z",
  "episodes": [
-  {
-   "id": "2026-11-16-jour-changer-de-caisse-maladie-en-un-clic",
-   "titre": "Changer de caisse-maladie en un clic ?",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La voix dit « Une élue verte doute des bénéfices de la concurrence ». Ta fiche de faits l'attribue à Léonore Porchet, mais je n'ai pas pu le confirmer sur le texte complet de l'article. La correction demandée (vérifier l'attribution) n'est pas documentée.",
-     "correction_demandee": "Vérifie dans l'article que le doute est bien attribué à Léonore Porchet. Sinon, reformule de façon fidèle (« rappelle que changer de caisse est vu comme un moyen de baisser ses primes »). Optionnel : coupe la scène « Un soutien large » en deux pour que la nuance soit visible à l'écran."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La liste de sources (outro « Sources : RTS, Confédération » et TikTok « RTS, OFSP ») ne mentionne pas l'OFS, source du chiffre de 8 %. Le spectateur peut donc confondre l'Office fédéral de la statistique avec l'OFSP, qui n'est cité que pour la date limite.",
-     "correction_demandee": "Ajoute « OFS » à la liste de sources de l'outro et de la description TikTok, par exemple « Sources : RTS, OFS, OFSP »."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le grand chiffre affiche 7 alors que le sous-titre dit « de 8 % » et que la donnée est 8. Probablement un compteur en cours d'animation, mais l'image prélevée est incohérente avec la donnée.",
-     "correction_demandee": "Vérifier que le compteur atteint 8 avant la fin de la voix sur ce chiffre, ou ajuster le masque d'animation pour que la valeur finale soit visible."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le libellé « % DES ASSURÉS CHANGENT DE CAISSE » laisse « CAISSE » seul sur la deuxième ligne (mot orphelin). Le libellé commence aussi par « % », détaché du chiffre.",
-     "correction_demandee": "Reformuler le libellé pour éviter le mot orphelin (par exemple « des assurés changent de caisse ») et placer le signe % avec le chiffre."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le premier item de la frise « Le Conseil fédéral dit oui » laisse « oui » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Raccourcir le libellé (« Le Conseil fédéral approuve ») ou élargir la zone de texte pour tenir sur une ligne."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Sur l'image prélevée de la frise, seuls les items 1 et 2 sont visibles. L'item 3 « Le Conseil fédéral prépare la loi » (prévu à 4,52 s) n'apparaît pas sur cette image.",
-     "correction_demandee": "Vérifier que les trois items s'affichent bien à leur temps prévu, et que le troisième est visible une fois sa cadence passée."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Sur l'image prélevée du récapitulatif « À retenir », seul l'item 1 est visible. Les items 2 « Le Parlement doit voter » (prévu à 4,32 s) et 3 « Lettre chez l'assureur le 30 novembre » (prévu à 6,84 s) n'apparaissent pas.",
-     "correction_demandee": "Vérifier l'apparition échelonnée des items et s'assurer que chacun est affiché à son temps prévu, sans rester hors cadre."
-    }
-   ],
-   "description_tiktok": "Résilier sa caisse-maladie en ligne, bientôt possible ? Le Conseil fédéral dit oui à la motion, mais le Parlement doit encore voter. Cette année, ta lettre doit arriver au plus tard le 30 novembre.\nSources : RTS, OFSP\n#Suisse #AssuranceMaladie #CaisseMaladie #Primes",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "Changer de caisse-maladie en un clic pourrait bientôt devenir possible en Suisse",
-     "url": "https://www.rts.ch/info/suisse/2026/article/assurance-maladie-changer-de-caisse-en-un-clic-bientot-possible-29416844.html"
-    },
-    {
-     "media": "OFSP",
-     "titre": "Fiche d'information Changement de caisse-maladie",
-     "url": "https://www.bag.admin.ch/dam/fr/sd-web/92VbSMPCd--v/PG27-FB-Versichererwechsel_FR.pdf"
-    }
-   ],
-   "mp4": "out/changer-de-caisse-maladie-en-un-clic-bientot-possi/2026-11-16-jour-changer-de-caisse-maladie-en-un-clic.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.7768,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-16-jour-changer-de-caisse-maladie-en-un-clic/LePouls_2026-11-16-jour-changer-de-caisse-maladie-en-un-clic.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1y0UNVpjlWtAuO1u48iUQNUdqW_LIg-nj",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/24"
-  },
   {
    "id": "2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi",
    "titre": "Patinoire de Tourbillon : ouverture mercredi",
@@ -2064,6 +1995,125 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais/LePouls_2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/11lYbxGQr9fbHAbfFv4g_m21_-w0f8VQK",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/40"
+  },
+  {
+   "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
+   "titre": "Sécurité incendie : le canton doit surveiller davantage",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "Les corrections demandées sont faites : attribution « selon ce rapport commandé par le canton », nuance « cet avis est contesté », frise recalée sur les segments 18 et 20, photo « Fire engine » remplacée, Blick ajouté aux sources de l'écran de fin, scène de présentation sobre. Il reste à compléter la liste `faits` : « Crans-Montana, en début d'année », « Stéphane Ganzer dirige le Département de la sécurité » ne figurent pas comme faits distincts, et swissinfo n'est pas dans `sources`. Les informations restent exactes et appuyées par les sources listées (RTS, Rhône FM).",
+     "correction_demandee": "Ajouter ces deux faits avec leurs sources dans `faits` et, si swissinfo est utilisé, l'ajouter aussi dans `sources`."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "Le titre « Sécurité incendie : le canton doit surveiller davantage » présente comme une obligation ce qui est une recommandation d'experts, sur un sujet contesté. La voix et la scène 5 sont correctement attribuées, mais le titre ne l'est pas.",
+     "correction_demandee": "Si possible, attribuer dans le titre, par exemple « Sécurité incendie : des experts demandent plus de surveillance cantonale »."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "La photo « Les communes inspectent » montre un tableau d'alarme incendie avec du texte anglais (« 1440 Church Street, Washington D.C. ») et des plans de bâtiment américains. Pour un sujet valaisan, elle est trompeuse.",
+     "correction_demandee": "Remplacer par une photo de bâtiment ou d'équipement incendie local, sans texte étranger lisible."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Le titre « LA SÉCURITÉ INCENDIE » est répété à l'identique par le sous-titre « la sécurité incendie. ». Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas… »).",
+     "correction_demandee": "Supprimer la redondance (sous-titre ou légende à reformuler, par exemple « dans tout le Valais »). Demander au pipeline un crédit raccourci."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "« NEUCHÂTELOIS » dans le titre est répété par le sous-titre « de Neuchâtel. ».",
+     "correction_demandee": "Reformuler le sous-titre ou le titre pour éviter la répétition du nom de ville."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Le nom « Crans-Montana » apparaît deux fois : en grand titre et en ligne sous le titre. De plus, le kicker, le titre et la carte commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900).",
+     "correction_demandee": "Supprimer la ligne « Crans-Montana » en doublon et recaler les éléments de texte à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "La photo ne montre pas de détecteur mais un récipient jaune avec pictogramme de danger posé sur du gravier : elle est ambiguë pour « Plus de surveillance ». Le sous-titre « la surveillance. » répète le titre « PLUS DE SURVEILLANCE ».",
+     "correction_demandee": "Choisir une photo de détecteur ou de contrôle explicite. Supprimer la répétition du sous-titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "L'image est une gravure en noir et blanc (balance de justice dessinée), avec un haut d'écran blanc qui rompt le fond vert de la charte. La pastille « POLITIQUE » se superpose au fléau de la balance et perd en lisibilité.",
+     "correction_demandee": "Remplacer par une photo (ou une image IA légendée) sur fond vert, ou assumer la gravure en la traitant comme une image de charte. Dégager la pastille de logo."
+    },
+    {
+     "gravite": "important",
+     "scene": 13,
+     "constat": "Sur l'image prélevée, seul l'item 1 « Plus de contrôle cantonal » est visible ; les items 2 (4,44 s) et 3 (7,26 s) n'apparaissent pas à cet instant. Le sous-titre « du canton. » répète l'item 1.",
+     "correction_demandee": "Vérifier que les trois items sont affichés à leurs horodatages. Supprimer ou reformuler le sous-titre « du canton. »."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Sur l'image prélevée de la frise, seul l'item « Novembre 2025 » est visible ; « Mars 2026 – Deux experts mandatés » n'apparaît pas encore (4,24 s). Les textes de la frise commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Vérifier l'apparition de l'item 2 à 4,24 s sur une image prélevée ultérieure. Recaler les textes à x ≥ 100."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "La prise électrique en haut à gauche se superpose à la pastille « POLITIQUE ».",
+     "correction_demandee": "Décaler la photo ou le logo pour dégager la pastille."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "La légende « Surveillance dans la nouvelle loi » reprend presque le titre « UNE LOI À VENIR ».",
+     "correction_demandee": "Raccourcir la légende ou la rendre plus informative."
+    }
+   ],
+   "description_tiktok": "Des experts demandent au canton de mieux suivre les inspections incendie faites par les communes. Le rapport a été commandé par le canton et son avis est contesté par certains.\nSources : État du Valais, 24 heures, Blick, RTS, Rhône FM\n#Valais #SécuritéIncendie #LePouls",
+   "sources": [
+    {
+     "media": "État du Valais",
+     "titre": "Loi sur la protection contre l'incendie et les éléments naturels : deux experts préconisent un renforcement de la surveillance du canton",
+     "url": "https://www.vs.ch/"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Valais: le Canton doit améliorer sa surveillance des incendies",
+     "url": "https://www.24heures.ch/valais-le-canton-doit-ameliorer-sa-surveillance-des-incendies-425126131978"
+    },
+    {
+     "media": "24 heures",
+     "titre": "La défense du Valais fait déjà polémique dans le drame de Crans-Montana",
+     "url": "https://www.24heures.ch/constellation-le-valais-tente-de-se-dedouaner-648294372765"
+    },
+    {
+     "media": "Blick",
+     "titre": "Le Valais doit renforcer sa surveillance contre les incendies",
+     "url": "https://www.blick.ch/fr/suisse/romande/suisse-le-valais-doit-renforcer-sa-surveillance-contre-les-incendies/f72mddl"
+    },
+    {
+     "media": "RTS",
+     "titre": "Deux ex-employés du canton du Valais doivent être entendus par la police sur les contrôles du Constellation",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/deux-ex-employes-du-canton-du-valais-doivent-etre-entendus-par-la-police-sur-les-controles-du-constellation-29445700.html"
+    },
+    {
+     "media": "Rhône FM",
+     "titre": "Loi sur les incendies : le Valais appelé à renforcer sa surveillance",
+     "url": "https://www.rhonefm.ch/valais/loi-sur-les-incendies--le-valais-appele-a-renforcer-sa-surveillance-1905291"
+    }
+   ],
+   "mp4": "out/securite-incendie-le-canton-doit-mieux-surveiller-/2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.7507,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant/LePouls_2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1njrKDvdFsjibtFg_24u5CM1gZZTy5SRz",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/41"
   }
  ]
 }
