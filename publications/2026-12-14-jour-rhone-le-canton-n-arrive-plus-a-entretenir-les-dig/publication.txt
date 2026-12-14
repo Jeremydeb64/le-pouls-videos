@@ -1,0 +1,26 @@
+LE POULS
+Rhône : le canton n'arrive plus à entretenir les digues
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le Service cantonal des dangers naturels dit ne plus pouvoir entretenir les digues du Rhône. Il réclame cinq postes de plus.
+Sources : RTS
+#Valais #Rhône #Digues #Inondations
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : L'Etat du Valais n'a plus les moyens d'assurer les travaux d'entretien du Rhône (https://www.rts.ch/info/regions/valais/2026/article/rhone-le-valais-manque-de-moyens-pour-entretenir-les-berges-29446993.html)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 3) : La scène statement « UN SERVICE QUI MANQUE DE MOYENS » couvre les segments 9 à 12 (environ 6 à 7 secondes), au-delà de la limite de 6 secondes. La correction demandée de scinder la scène n'a pas été faite.
+- mineur (scène 5) : Le libellé « tâches non assurées » et le libellé « poste Rhône actuel » n'ont pas été reformulés comme demandé. La nuance de la source (« n'a plus la capacité de réaliser ») et « aucun poste pour s'occuper du Rhône actuel » reste partiellement perdue.
+- important (scène 8) : La scène statement « UNE DIGUE POURRAIT CÉDER » dure 6,1 s (51,98 s à 58,08 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 9) : La carte « Fully » affiche le nom en titre puis le même mot « Fully » en dessous : redondance visuelle.
+- important (scène 11) : Scène recap « À retenir » : à l'instant de l'image, l'item 1 est lisible mais l'item 2 est coupé net par le bas (texte tronqué à mi-hauteur). Les items 2 et 3 ne sont pas tous visibles.
+- mineur (scène 7) : Le titre de la frise « On compte sur Rhône 3 » laisse le chiffre « 3 » seul en fin de deuxième ligne (mot orphelin).
+- mineur (scène 2) : Le sous-titre « de la plaine du Rhône. » répète à l'identique le titre « LA PLAINE DU RHÔNE ».

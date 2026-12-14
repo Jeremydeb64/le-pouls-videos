@@ -9,106 +9,6 @@
  },
  "messages": [
   {
-   "agent": "scenariste",
-   "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-10T04:06:32.065Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-10T04:06:32.794Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-10T04:06:33.576Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-10T04:06:34.453Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-10T04:06:35.483Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-10T04:06:35.487Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-10T04:07:59.449Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Remplace la photo « Un site important » (l'orgue d'église n'a rien à voir avec le site chimique) par une vue de Monthey/Syngenta avec le bon crédit. Raccourcis aussi le crédit du canton (illisible), vérifie l'affichage des barres Bâle/Monthey et de l'item 3 du récap, et évite la répétition « Syngenta ne confirme pas » entre l'item 2 et le sous-titre.",
-   "t": "2026-12-10T04:08:22.812Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-12-10T04:08:22.817Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "4 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-12-10T04:08:31.618Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-10T04:09:43.990Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Trois points à corriger avant rendu : la scène barres n'a pas de sous-titres et la barre Monthey n'apparaît pas dans l'image prélevée ; l'item 3 du récapitulatif n'est pas visible à son temps prévu et la scène n'a pas de sous-titre ; la carte « Conseil d'État » déborde à gauche de la zone TikTok. Pense aussi à éviter la répétition de « important » dans la scène photoRonde et à corriger le « NE » isolé dans le statement.",
-   "t": "2026-12-10T04:10:11.268Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.83 $ (Claude + ElevenLabs).",
-   "t": "2026-12-10T04:10:12.064Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-10T04:10:12.067Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 6984 crédits restants ce mois-ci.",
-   "t": "2026-12-11T06:31:37.140Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-11T06:31:37.143Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "255 articles lus, je regroupe par sujet.",
-   "t": "2026-12-11T06:31:47.218Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Personnel de l'État : 0,8% de renchérissement demandé ». Concerne les salaires de tous les employés de l'État du Valais, et le Grand Conseil doit trancher bientôt : une décision qui touche directement le budget cantonal.",
-   "t": "2026-12-11T06:32:13.673Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-11T06:32:13.679Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-11T06:33:57.471Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Faits globalement exacts : 0,8 %, mardi 15 décembre, dix exercices avec excédent, 180 millions d'ici 2030, FMEP. Deux simplifications trop absolues à corriger : (1) « Si non, salaires au même niveau / inchangés » devient « pas de renchérissement en 2027 », car la loi oblige à en accorder un tôt ou tard ; (2) l'amendement du Centre du Haut-Valais vise « un » renchérissement, dont le montant n'est pas confirmé. Ajoute aussi « au moins » devant les 180 millions. Le reste est bon : ton sobre, pas de souci de droits, exemple des 40 francs correct (5000 × 0,8 %).",
    "t": "2026-12-11T06:34:27.793Z"
@@ -407,109 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-13T05:17:02.020Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 23511 crédits restants ce mois-ci.",
+   "t": "2026-12-14T04:19:42.307Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-14T04:19:42.312Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "242 articles lus, je regroupe par sujet.",
+   "t": "2026-12-14T04:19:50.290Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Rhône : l'Etat manque de moyens pour entretenir les digues ». Un sujet de sécurité concret pour tout le Valais, publié hier, avec une question simple : qui entretient les digues et qui paie le risque d'inondation ?",
+   "t": "2026-12-14T04:20:10.285Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Valais.",
+   "t": "2026-12-14T04:20:10.291Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-14T04:21:36.846Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Deux passages ne sont pas sourcés : le retard de Rhône 3 présenté comme cause, et la phrase sur la digue qui céderait « très vite », attribuée au chef du service. Source-les avec un passage précis de l'article, ou retire-les. Passe aussi le statement « Une digue qui cède » au conditionnel. Corrige l'item « Entretien plus assuré », qui dit l'inverse du texte. Raccourcis le statement d'ouverture (plus de 6 s) et mets « Fully » comme titre de la carte.",
+   "t": "2026-12-14T04:22:20.681Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-14T04:22:20.684Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-14T04:23:33.598Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Corrections bloquantes et importantes vérifiées : elles sont faites (chaîne Rhône 3 sourcée dans faits, digue au conditionnel attribuée au chef du service, exemples de tâches sourcés, kicker neutre, carte « Fully », thème green partout). Il reste deux points mineurs non bloquants (durée de la scène statement, formulation des labels de stats).",
+   "t": "2026-12-14T04:23:46.450Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-14T04:23:46.452Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-14T04:24:11.579Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-14T04:24:11.895Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-14T04:24:12.652Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Tournasol7 / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-14T04:24:13.007Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-14T04:24:13.012Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-14T04:25:47.076Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à corriger : la phrase « Une digue pourrait céder » dépasse 6 secondes (à raccourcir ou découper), la carte Fully répète son nom deux fois, et sur la scène « À retenir » il faut vérifier que l'item 2 ne reste pas coupé à l'écran. Deux petits points : le « 3 » orphelin du titre Rhône 3 et le sous-titre qui répète le titre de la photo de la plaine.",
+   "t": "2026-12-14T04:26:14.559Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.71 $ (Claude + ElevenLabs).",
+   "t": "2026-12-14T04:26:15.028Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-14T04:26:15.031Z"
   }
  ],
- "maj": "2026-12-13T05:17:19.291Z",
+ "maj": "2026-12-14T04:27:15.729Z",
  "episodes": [
-  {
-   "id": "2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi",
-   "titre": "Patinoire de Tourbillon : ouverture mercredi",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Le statement « Pas de glace l'après-midi » est un peu approximatif pour le samedi 21 novembre. La patinoire y ferme à 12 h 30, donc elle reste ouverte une demi-heure après midi. Les faits sont corrects partout ailleurs : dates, heures, jours de la semaine et source 24 heures concordent.",
-     "correction_demandee": "Facultatif : écrire « Fermée dès *midi* » ou « Fermée dès *12 h* ». Garder la frise pour l'heure exacte de chaque jour (12 h 30 le 21 novembre, 12 h les deux autres)."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "La recherche photo « Sion Valais » peut renvoyer une vue d'été, alors que le titre parle du retour de la glace. Ce n'est pas trompeur, mais l'ambiance hivernale serait plus cohérente.",
-     "correction_demandee": "Préciser la recherche : « Sion winter » ou « Tourbillon Sion snow »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Le fait « patinoire en plein air, tout près du stade » est rattaché à la page sion.ch. Cette page, telle que je l'ai trouvée, porte sur la saison 2025-2026 et n'indique pas explicitement la proximité du stade. L'information est exacte (site de Tourbillon, rue des Echutes) et sans risque.",
-     "correction_demandee": "Aucune correction nécessaire. Si possible, rattacher ce fait à une source qui mentionne la proximité du stade."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La vidéo contient beaucoup de dates et d'heures : 18 novembre, 8 h, 21 novembre, 29 novembre, 13 décembre, 12 h 30 et 12 h. La frise et le récap les rendent lisibles, mais la voix est dense dans cette partie.",
-     "correction_demandee": "Rien d'obligatoire. Vérifier au rendu que la frise affiche bien chaque item au bon moment (items à 22, 25 et 27) et que les sous-titres couvrent toute la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le titre « Sion » est répété par le sous-titre « Sion » juste en dessous. Redondance visible.",
-     "correction_demandee": "Remplacer le sous-titre par une précision utile (par exemple « Capitale du Valais ») ou le supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "La légende « Hockey et patinage public » ne correspond pas à la photo, qui montre une sculpture de glace en noir et blanc.",
-     "correction_demandee": "Remplacer la légende par une description de l'image (par exemple « Sculpture sur glace ») ou la supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Sur l'image prélevée de la frise, aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Ajouter les sous-titres de la voix pendant toute la frise (30,28 s à 39,66 s)."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Sam. 21 nov. / Dès 12 h 30 » est visible. Les items 2 (« Dim. 29 nov. », prévu à 3,56 s) et 3 (« Dim. 13 déc. », prévu à 6,2 s) n'apparaissent pas sur cette image.",
-     "correction_demandee": "Vérifier que les items 2 et 3 s'affichent bien à leur moment prévu et fournir une image prélevée à ce moment pour contrôle."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. L'item 2 « Séance en plus le mardi soir » (prévu à 3,54 s) est absent de la liste. Un texte en fondu « Une séance s'ajoute » apparaît à la place des sous-titres et ne correspond à aucun libellé. L'item 3 « 3 fermetures les jours de match » (prévu à 5,6 s) n'apparaît pas.",
-     "correction_demandee": "Vérifier l'affichage séquentiel des trois items et aligner la formulation du sous-titre sur le libellé de l'item 2 ; fournir une image prélevée après 5,6 s."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Sur l'image à t≈0, le titre « LA GLACE REVIENT » est coupé à sa base. Sur l'image suivante, il est complet, ce qui suggère une animation d'entrée en cours.",
-     "correction_demandee": "Confirmer que le masque d'animation se termine avant 1 s. Si la coupure persiste, corriger."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Le sous-titre « à 8 h 00. » répète l'information déjà donnée par la headline « Mercredi 18 novembre à 8 h ».",
-     "correction_demandee": "Reformuler la voix ou le sous-titre pour éviter la répétition."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Le titre « Sion » est suivi du sous-titre « Ville de Sion ». Le nom de la commune apparaît deux fois.",
-     "correction_demandee": "Remplacer le titre ou le sous-titre par une information complémentaire."
-    }
-   ],
-   "description_tiktok": "La patinoire de plein air de Tourbillon, à Sion, ouvre demain à 8 h. Une séance en plus le mardi soir, et trois fermetures les jours de match du FC Sion.\nSources : Ville de Sion, 24 heures\n#Valais #Sion #Patinoire #Tourbillon",
-   "sources": [
-    {
-     "media": "Ville de Sion",
-     "titre": "Ouverture de la patinoire de plein air de Tourbillon le 18 novembre 2026",
-     "url": "https://www.sion.ch/infrastructuressportives/17942"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Sion: la patinoire de Tourbillon ouvre le 18 novembre",
-     "url": "https://www.24heures.ch/sion-la-patinoire-de-tourbillon-ouvre-le-18-novembre-230705035511"
-    }
-   ],
-   "mp4": "out/patinoire-de-tourbillon-ouverture-mercredi-18-nove/2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.477,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi/LePouls_2026-11-16-jour-patinoire-de-tourbillon-ouverture-mercredi.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1y0UNVpjlWtAuO1u48iUQNUdqW_LIg-nj",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/25"
-  },
   {
    "id": "2026-11-18-jour-couples-maries-le-non-prend-la-tete",
    "titre": "Couples mariés : le non prend la tête",
@@ -2114,6 +2015,70 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant/LePouls_2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1njrKDvdFsjibtFg_24u5CM1gZZTy5SRz",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/41"
+  },
+  {
+   "id": "2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig",
+   "titre": "Rhône : le canton n'arrive plus à entretenir les digues",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "La scène statement « UN SERVICE QUI MANQUE DE MOYENS » couvre les segments 9 à 12 (environ 6 à 7 secondes), au-delà de la limite de 6 secondes. La correction demandée de scinder la scène n'a pas été faite.",
+     "correction_demandee": "Si possible, scinder la scène ou raccourcir la voix ; sinon, rien de bloquant."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le libellé « tâches non assurées » et le libellé « poste Rhône actuel » n'ont pas été reformulés comme demandé. La nuance de la source (« n'a plus la capacité de réaliser ») et « aucun poste pour s'occuper du Rhône actuel » reste partiellement perdue.",
+     "correction_demandee": "Label 1 : « tâches non réalisables ». Label 2 : « poste pour le Rhône actuel »."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "La scène statement « UNE DIGUE POURRAIT CÉDER » dure 6,1 s (51,98 s à 58,08 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum ou la découper, sans changer la phrase affichée."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "La carte « Fully » affiche le nom en titre puis le même mot « Fully » en dessous : redondance visuelle.",
+     "correction_demandee": "Supprimer la ligne « Fully » sous le titre, ou remplacer le titre par une précision utile (ex. « Commune de Fully » sans répétition)."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Scène recap « À retenir » : à l'instant de l'image, l'item 1 est lisible mais l'item 2 est coupé net par le bas (texte tronqué à mi-hauteur). Les items 2 et 3 ne sont pas tous visibles.",
+     "correction_demandee": "Vérifier que le masque d'apparition n'est qu'un effet transitoire ; sinon corriger l'animation pour que chaque item apparaisse entier. Vérifier aussi que les trois items sont lisibles à la fin de la scène."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "Le titre de la frise « On compte sur Rhône 3 » laisse le chiffre « 3 » seul en fin de deuxième ligne (mot orphelin).",
+     "correction_demandee": "Insérer un espace insécable entre « Rhône » et « 3 » ou reformuler pour que le titre tienne mieux sur les lignes."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "Le sous-titre « de la plaine du Rhône. » répète à l'identique le titre « LA PLAINE DU RHÔNE ».",
+     "correction_demandee": "Reformuler le sous-titre ou la phrase de voix pour éviter la répétition."
+    }
+   ],
+   "description_tiktok": "Le Service cantonal des dangers naturels dit ne plus pouvoir entretenir les digues du Rhône. Il réclame cinq postes de plus.\nSources : RTS\n#Valais #Rhône #Digues #Inondations",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "L'Etat du Valais n'a plus les moyens d'assurer les travaux d'entretien du Rhône",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/rhone-le-valais-manque-de-moyens-pour-entretenir-les-berges-29446993.html"
+    }
+   ],
+   "mp4": "out/rhone-l-etat-manque-de-moyens-pour-entretenir-les-/2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.6942,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig/LePouls_2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig.mp4",
+   "lien_drive": null,
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/42"
   }
  ]
 }

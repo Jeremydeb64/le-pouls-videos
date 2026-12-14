@@ -1,23 +1,5 @@
 [
  {
-  "date": "lundi, 30 novembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Scène photo d'ouverture : sur la première image, le titre « VIDE APRÈS 2040 » est coupé en bas et le bandeau « PALAIS FÉDÉRAL » est translucide. Si c'est une animation d'entrée, l'image reste à vérifier."
- },
- {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Redondance visible : le bandeau affiche « PALAIS FÉDÉRAL » et le titre répète « LE PALAIS FÉDÉRAL » quelques centimètres plus bas."
- },
- {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Le titre « Brig-Glis » est répété à l'identique par le sous-titre « Brig-Glis » juste en dessous."
- },
- {
   "date": "mardi, 1 décembre 2026",
   "gravite": "important",
   "type": "frise",
@@ -356,5 +338,23 @@
   "gravite": "important",
   "type": "photoRonde",
   "constat": "Sur l'image prélevée de la frise, seul l'item « Novembre 2025 » est visible ; « Mars 2026 – Deux experts mandatés » n'apparaît pas encore (4,24 s). Les textes de la frise commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "lundi, 14 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "La scène statement « UNE DIGUE POURRAIT CÉDER » dure 6,1 s (51,98 s à 58,08 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "lundi, 14 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "La carte « Fully » affiche le nom en titre puis le même mot « Fully » en dessous : redondance visuelle."
+ },
+ {
+  "date": "lundi, 14 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Scène recap « À retenir » : à l'instant de l'image, l'item 1 est lisible mais l'item 2 est coupé net par le bas (texte tronqué à mi-hauteur). Les items 2 et 3 ne sont pas tous visibles."
  }
 ]
