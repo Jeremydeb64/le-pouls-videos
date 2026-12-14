@@ -4756,6 +4756,11 @@
    "date": "2026-12-14T04:26:14.565Z",
    "etiquette": "édition jour 2026-12-14",
    "usd": 0.7052
+  },
+  {
+   "date": "2026-12-14T09:06:15.723Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5012,7 +5017,7 @@
   "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942
  },
  "soldes": {
-  "date": "2026-12-14T04:26:14.595Z",
+  "date": "2026-12-14T09:06:15.777Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 14293,
@@ -5026,5 +5031,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-14T04:26:15.022Z"
+ "maj": "2026-12-14T09:06:16.574Z"
 }
