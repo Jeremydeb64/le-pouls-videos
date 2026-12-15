@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon",
+ "rubrique": "ENVIRONNEMENT",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon.mp3",
+ "duration": 63.5,
+ "captions": [
+  [
+   0.54,
+   1.08,
+   "31 loups abattus"
+  ],
+  [
+   1.12,
+   1.72,
+   "depuis le début"
+  ],
+  [
+   1.76,
+   2.84,
+   "des tirs de régulation."
+  ],
+  [
+   5.88,
+   6.96,
+   "Et le Valais en redemande."
+  ],
+  [
+   8.48,
+   9.44,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   9.52,
+   11.16,
+   "et aujourd'hui, on parle du loup."
+  ],
+  [
+   11.92,
+   12.7,
+   "Le 11 décembre,"
+  ],
+  [
+   12.94,
+   14.16,
+   "le Valais a demandé à Berne"
+  ],
+  [
+   14.3,
+   15.56,
+   "de pouvoir tirer une partie"
+  ],
+  [
+   15.6,
+   16.52,
+   "de la meute du Simplon."
+  ],
+  [
+   16.84,
+   17.76,
+   "C'est sa 7e demande"
+  ],
+  [
+   17.8,
+   18.34,
+   "de la saison."
+  ],
+  [
+   19.04,
+   20.72,
+   "Son but : limiter les conflits"
+  ],
+  [
+   20.8,
+   21.66,
+   "là où les loups s'attaquent"
+  ],
+  [
+   21.66,
+   22.62,
+   "aux animaux d'élevage."
+  ],
+  [
+   23.94,
+   24.64,
+   "Mais Berne vient"
+  ],
+  [
+   24.68,
+   25.66,
+   "de le rappeler à l'ordre."
+  ],
+  [
+   26,
+   27.6,
+   "Début décembre, l'Office fédéral"
+  ],
+  [
+   27.64,
+   28.68,
+   "de l'environnement a rappelé :"
+  ],
+  [
+   29.18,
+   30.3,
+   "une autorisation ne vaut"
+  ],
+  [
+   30.34,
+   31.28,
+   "que pour la meute visée."
+  ],
+  [
+   31.7,
+   33.08,
+   "Or le canton avait agrandi"
+  ],
+  [
+   33.12,
+   33.86,
+   "des zones de tir,"
+  ],
+  [
+   34.16,
+   35.2,
+   "sans nouvelle autorisation."
+  ],
+  [
+   35.72,
+   36.48,
+   "Berne attend maintenant"
+  ],
+  [
+   36.52,
+   37.6,
+   "des analyses génétiques."
+  ],
+  [
+   37.78,
+   38.62,
+   "Elles diront si des loups"
+  ],
+  [
+   38.66,
+   39.36,
+   "d'autres meutes"
+  ],
+  [
+   39.4,
+   40.38,
+   "ont aussi été tués."
+  ],
+  [
+   41.1,
+   42.08,
+   "Le Groupe Loup Suisse"
+  ],
+  [
+   42.26,
+   42.96,
+   "dénonce des tirs"
+  ],
+  [
+   43,
+   43.96,
+   "qu'il juge illégaux."
+  ],
+  [
+   44.28,
+   45.42,
+   "Concrètement, la demande"
+  ],
+  [
+   45.46,
+   46.54,
+   "date du 11 décembre."
+  ],
+  [
+   46.88,
+   47.52,
+   "Pour le Simplon,"
+  ],
+  [
+   47.78,
+   48.94,
+   "Berne doit encore répondre."
+  ],
+  [
+   49.48,
+   51.12,
+   "Les autres tirs restent possibles"
+  ],
+  [
+   51.18,
+   52.22,
+   "jusqu'au 31 janvier"
+  ],
+  [
+   52.22,
+   53.86,
+   "2027."
+  ],
+  [
+   53.86,
+   54.4,
+   "À retenir :"
+  ],
+  [
+   55.22,
+   55.8,
+   "31 loups abattus ;"
+  ],
+  [
+   56.34,
+   56.96,
+   "Berne a rappelé"
+  ],
+  [
+   57,
+   57.8,
+   "le canton à l'ordre ;"
+  ],
+  [
+   58.32,
+   59.06,
+   "réponse attendue"
+  ],
+  [
+   59.1,
+   59.68,
+   "pour le Simplon."
+  ],
+  [
+   60.34,
+   60.98,
+   "C'était Lucie,"
+  ],
+  [
+   61.28,
+   61.5,
+   "pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Saison 2026-2027",
+    "value": 31,
+    "label": "loups abattus",
+    "at": 0.54
+   },
+   "to": 11.82
+  },
+  {
+   "type": "carte",
+   "from": 11.82,
+   "theme": "green",
+   "props": {
+    "kicker": "Demande du 11 décembre",
+    "communes": [
+     "Simplon"
+    ],
+    "titre": "Simplon"
+   },
+   "to": 18.94
+  },
+  {
+   "type": "statement",
+   "from": 18.94,
+   "theme": "green",
+   "props": {
+    "text": "Limiter les *conflits*"
+   },
+   "to": 23.84
+  },
+  {
+   "type": "statement",
+   "from": 23.84,
+   "theme": "green",
+   "props": {
+    "text": "Un *rappel* à l'ordre"
+   },
+   "to": 29.08
+  },
+  {
+   "type": "statement",
+   "from": 29.08,
+   "theme": "green",
+   "props": {
+    "kicker": "La règle de Berne",
+    "text": "UNE AUTORISATION, UNE *MEUTE*"
+   },
+   "to": 31.6
+  },
+  {
+   "type": "statement",
+   "from": 31.6,
+   "theme": "green",
+   "props": {
+    "kicker": "Sans nouvelle autorisation",
+    "text": "Des zones de tir *agrandies*"
+   },
+   "to": 35.62
+  },
+  {
+   "type": "statement",
+   "from": 35.62,
+   "theme": "green",
+   "props": {
+    "text": "Des analyses *génétiques*"
+   },
+   "to": 41
+  },
+  {
+   "type": "photoRonde",
+   "from": 41,
+   "theme": "green",
+   "props": {
+    "recherche": "Wolf Canis lupus",
+    "kicker": "Groupe Loup Suisse",
+    "title": "Des tirs jugés *illégaux*",
+    "legende": "selon l'association",
+    "src": "photo-2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon-7.jpg",
+    "credit": "Photo : Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+   },
+   "to": 44.18
+  },
+  {
+   "type": "frise",
+   "from": 44.18,
+   "theme": "green",
+   "props": {
+    "kicker": "Et maintenant ?",
+    "items": [
+     {
+      "date": "11 décembre",
+      "label": "Demande pour le Simplon",
+      "at": 1.28
+     },
+     {
+      "date": "En attente",
+      "label": "Réponse de Berne",
+      "at": 2.7
+     },
+     {
+      "date": "31 janvier 2027",
+      "label": "Fin des tirs de régulation",
+      "at": 5.3
+     }
+    ]
+   },
+   "to": 53.76
+  },
+  {
+   "type": "recap",
+   "from": 53.76,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "31 loups abattus",
+      "at": 1.46
+     },
+     {
+      "n": 2,
+      "label": "Berne rappelle le canton",
+      "at": 2.58
+     },
+     {
+      "n": 3,
+      "label": "Simplon : réponse attendue",
+      "at": 4.56
+     }
+    ]
+   },
+   "to": 60.24
+  },
+  {
+   "type": "outro",
+   "from": 60.24,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : 24 heures, Le Nouvelliste, État du Valais"
+   },
+   "to": 63.5
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "24 heures",
+    "titre": "Épinglé pour avoir abattu trop de loups, l'État du Valais en redemande",
+    "url": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Régulation du loup: le Valais demande de pouvoir tirer une partie de la meute du Simplon",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1dqQVJSM0xHVW5FS0RhM3AtY1NIblBqWWhyWldKY21CaDlycWh5WUhQM3h0cUlMWkZnMldSQzF0cG1KckVLOGJ2cFI2dS02cHpLbEl5QV91LVNBY0R2Y2EyWFVKT0lHTzJPbzJwLWRHZy1qYW5yQ0JBQzVjMzNiRnRRbl9OdE0wNGlwQkRaWXJ4bnZlNW90TmNKblRQRF9CZVBpWGJORTlmYmdFaWxmWVg5dTZjTFoxMDltMUNfZnJUbVgydlFfZE1MV2JodjBHaElVeVpEZXpmajg?oc=5"
+   },
+   {
+    "media": "État du Valais",
+    "titre": "Régulation proactive du loup",
+    "url": "https://www.vs.ch/web/scpf/regulation-proactive-du-loup"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Le 11 décembre, le Canton a demandé à l'OFEV l'autorisation de tirer une partie de la meute du Simplon : septième demande de la régulation proactive 2026-2027",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "31 loups abattus depuis le début de la régulation, dont neuf dans le cadre des régulations de base",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "Début décembre, l'OFEV a rappelé que les autorisations de régulation collective ne concernent que les meutes visées (rapporté par Le Nouvelliste)",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "Le Canton avait étendu des périmètres de tir sans nouvelle autorisation ; le Groupe Loup Suisse critique cette extension",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "La Confédération attend des analyses génétiques pour savoir si des loups isolés ou d'autres meutes ont aussi été tués",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "Le Groupe Loup Suisse dénonce des tirs qu'il estime illégaux",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "La régulation proactive se poursuit jusqu'au 31 janvier 2027",
+    "source": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+   },
+   {
+    "fait": "Objectif de la régulation : minimiser les conflits là où les loups causent ou ont causé de la prédation sur des animaux de rente",
+    "source": "https://www.vs.ch/web/scpf/regulation-proactive-du-loup"
+   }
+  ],
+  "sensible": true
+ }
+}

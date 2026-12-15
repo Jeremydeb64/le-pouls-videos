@@ -4329,6 +4329,106 @@
    "unite": "tokens",
    "usd": 0.004,
    "execution": "édition jour 2026-12-14"
+  },
+  {
+   "date": "2026-12-15T10:44:57.521Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 93441,
+   "unite": "tokens",
+   "usd": 0.0111,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:46:47.920Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 115249,
+   "unite": "tokens",
+   "usd": 0.3674,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:46:47.920Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 4,
+   "unite": "recherches",
+   "usd": 0.04,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:47:29.446Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 18870,
+   "unite": "tokens",
+   "usd": 0.0867,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:48:24.710Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 70402,
+   "unite": "tokens",
+   "usd": 0.2173,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:48:24.710Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:48:39.707Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14766,
+   "unite": "tokens",
+   "usd": 0.0029,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:49:01.814Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 250,
+   "unite": "crédits",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:49:05.702Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 62,
+   "unite": "secondes",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-15T10:50:49.702Z",
+   "contexte": "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19381,
+   "unite": "tokens",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-15"
   }
  ],
  "executions": [
@@ -4761,6 +4861,11 @@
    "date": "2026-12-14T09:06:15.723Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-15T10:50:49.710Z",
+   "etiquette": "édition jour 2026-12-15",
+   "usd": 0.773
   }
  ],
  "par_jour": {
@@ -4955,6 +5060,12 @@
    "elevenlabs": 0.0306,
    "higgsfield": 0,
    "total": 0.7052
+  },
+  "2026-12-15": {
+   "anthropic": 0.7492,
+   "elevenlabs": 0.0238,
+   "higgsfield": 0,
+   "total": 0.773
   }
  },
  "par_mois": {
@@ -4965,10 +5076,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 10.9484,
-   "elevenlabs": 0.479,
+   "anthropic": 11.6976,
+   "elevenlabs": 0.5028,
    "higgsfield": 0,
-   "total": 11.4274
+   "total": 12.2004
   }
  },
  "par_video": {
@@ -5014,22 +5125,23 @@
   "2026-12-11-jour-personnel-de-l-etat-0-8-de-rencherissement-demande": 0.9922,
   "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre": 0.6373,
   "2026-12-13-jour-securite-incendie-le-canton-doit-mieux-surveiller-": 0.7507,
-  "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942
+  "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942,
+  "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619
  },
  "soldes": {
-  "date": "2026-12-14T09:06:15.777Z",
+  "date": "2026-12-15T10:50:49.742Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 14293,
+   "credits_utilises": 20420,
    "credits_mois": 37472,
-   "credits_restants": 23179,
+   "credits_restants": 17052,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -14.4873,
+   "credit_estime_restant_usd": -15.2365,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-14T09:06:16.574Z"
+ "maj": "2026-12-15T10:50:50.238Z"
 }

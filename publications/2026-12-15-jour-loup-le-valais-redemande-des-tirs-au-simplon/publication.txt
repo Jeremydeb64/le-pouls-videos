@@ -1,0 +1,30 @@
+LE POULS
+Loup : le Valais redemande des tirs au Simplon
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le Valais demande à Berne de pouvoir tirer une partie de la meute du Simplon, quelques jours après un rappel à l'ordre de la Confédération.
+Sources : 24 heures, Le Nouvelliste, État du Valais
+#Valais #Loup #Simplon #Environnement
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- 24 heures : Épinglé pour avoir abattu trop de loups, l'État du Valais en redemande (https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761)
+- Le Nouvelliste : Régulation du loup: le Valais demande de pouvoir tirer une partie de la meute du Simplon (https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1dqQVJSM0xHVW5FS0RhM3AtY1NIblBqWWhyWldKY21CaDlycWh5WUhQM3h0cUlMWkZnMldSQzF0cG1KckVLOGJ2cFI2dS02cHpLbEl5QV91LVNBY0R2Y2EyWFVKT0lHTzJPbzJwLWRHZy1qYW5yQ0JBQzVjMzNiRnRRbl9OdE0wNGlwQkRaWXJ4bnZlNW90TmNKblRQRF9CZVBpWGJORTlmYmdFaWxmWVg5dTZjTFoxMDltMUNfZnJUbVgydlFfZE1MV2JodjBHaElVeVpEZXpmajg?oc=5)
+- État du Valais : Régulation proactive du loup (https://www.vs.ch/web/scpf/regulation-proactive-du-loup)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 8) : La frise est bien en ordre chronologique (11 décembre, En attente, 31 janvier 2027) et les `at` tombent sur les segments qui parlent de la demande, de la réponse attendue et de la fin des tirs. La voix n'a pas été réordonnée comme demandé, mais elle reste cohérente avec la frise.
+- mineur (scène 10) : Le fait sur l'objectif de la régulation pointe désormais vers la page de l'État du Valais, ce qui corrige la source. Je ne peux pas vérifier le contenu de cette page, qui n'a pas été ouverte pour ce contrôle.
+- important (scène 1) : Sur l'image prélevée à 31 loups (bigFigure, scène 1), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 2) : Le nom « Simplon » est répété à l'identique : en grand titre puis en petit sous le titre.
+- important (scène 2) : La carte et son titre commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900).
+- important (scène 8) : Le sous-titre « qu'il juge illégaux. » répète le titre « DES TIRS JUGÉS ILLÉGAUX ».
+- important (scène 9) : La frise commence à x ≈ 50 (repères de la timeline) et à x ≈ 85 (dates et libellés), hors de la zone de sécurité.
+- important (scène 10) : Le sous-titre « le canton à l'ordre ; » répète l'item 2 « Berne rappelle le canton ». Sur l'image prélevée, les numéros et l'item 3 « Simplon : réponse attendue » ne sont pas visibles, et les items commencent à x ≈ 50.
+- important (scène 11) : Le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors de la zone de sécurité.

@@ -10,111 +10,6 @@
  "messages": [
   {
    "agent": "controleur",
-   "texte": "Faits globalement exacts : 0,8 %, mardi 15 décembre, dix exercices avec excédent, 180 millions d'ici 2030, FMEP. Deux simplifications trop absolues à corriger : (1) « Si non, salaires au même niveau / inchangés » devient « pas de renchérissement en 2027 », car la loi oblige à en accorder un tôt ou tard ; (2) l'amendement du Centre du Haut-Valais vise « un » renchérissement, dont le montant n'est pas confirmé. Ajoute aussi « au moins » devant les 180 millions. Le reste est bon : ton sobre, pas de souci de droits, exemple des 40 francs correct (5000 × 0,8 %).",
-   "t": "2026-12-11T06:34:27.793Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-11T06:34:27.796Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-11T06:35:59.567Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les quatre corrections de la deuxième lecture sont faites (frise « Pas de renchérissement en 2027 », « au moins » à l'écran, formulation du Centre du Haut-Valais, sources alignées). Deux remarques mineures restent : vérifier le lien de la FMEP avec un fait cité, et préciser le contenu des amendements si la source le permet.",
-   "t": "2026-12-11T06:36:12.322Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-11T06:36:12.325Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 32 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-11T06:36:43.488Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-11T06:36:44.353Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-11T06:36:45.375Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Maps.interlude / Wikimedia Commons, CC BY 4.0.",
-   "t": "2026-12-11T06:36:46.046Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-11T06:36:47.242Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-11T06:36:47.245Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-11T06:38:01.508Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Plusieurs points à corriger : la flèche et le « +1 % » de la scène avantApres (la donnée est +0,8 %), la photo FMEP hors sujet, des redondances titre/sous-titre (scènes 6, 9, 11, 13, 14), des sous-titres absents sur avantApres et des animations à vérifier (48/180, 10 ans).",
-   "t": "2026-12-11T06:38:43.720Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 1.00 $ (Claude + ElevenLabs).",
-   "t": "2026-12-11T06:38:44.138Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-11T06:38:44.140Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 24133 crédits restants ce mois-ci.",
-   "t": "2026-12-12T06:28:56.744Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-12T06:28:56.746Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "257 articles lus, je regroupe par sujet.",
-   "t": "2026-12-12T06:29:03.588Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Danger d'avalanche : la neige record de novembre ». Neige record pour novembre depuis 1987, danger qui monte, et un week-end de sorties en montagne : c'est un sujet de sécurité que chacun peut comprendre en une minute.",
-   "t": "2026-12-12T06:29:25.757Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du 24 heures.",
-   "t": "2026-12-12T06:29:25.763Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-12T06:30:38.224Z"
-  },
-  {
-   "agent": "controleur",
    "texte": "Les faits chiffrés sont bons : degré 4 au nord du Valais, degré 3 au sud, jusqu'à 1 mètre de neige, conditions très critiques. Il reste trois corrections. 1) Le niveau de danger vaut pour le jour du bulletin, pas pour tout le week-end : change « ce week-end » dans la voix, le titre, le kicker des barres et la description. 2) La neige est attendue d'ici samedi, de la Jungfrau à Davos : remplace « viennent de recevoir » par « est attendue ». Supprime « Les stations sont ravies », qui n'est pas sourcé et jure avec le ton sobre. 3) Remplace « Elles sont sécurisées » par une formule plus prudente (« contrôlées par les stations, respecte les fermetures »). Côté scènes, décale la photo hors-piste sur les segments 32 à 34 et vérifie que le statement « Un seul skieur suffit » reste sous 6 secondes. Pas d'autre problème sur les droits ni la neutralité.",
    "t": "2026-12-12T06:31:13.060Z"
   },
@@ -407,88 +302,115 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-14T04:26:15.031Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 17741 crédits restants ce mois-ci.",
+   "t": "2026-12-15T10:44:32.808Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-15T10:44:32.813Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "232 articles lus, je regroupe par sujet.",
+   "t": "2026-12-15T10:44:40.140Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Loup : le Valais veut tirer une partie de la meute du Simplon ». Le canton demande à tirer une partie de la meute alors qu'il a déjà dépassé ses quotas : une décision concrète pour les éleveurs, les alpages et les randonneurs, avec des chiffres (quotas, nombre d'animaux) qui se prêtent bien à une infographie.",
+   "t": "2026-12-15T10:44:57.523Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-15T10:44:57.528Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-15T10:46:47.923Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits et neutralité OK : les chiffres, dates et attributions (Groupe Loup Suisse « selon l'association ») sont dans les sources. Deux corrections : 1) remets la frise dans l'ordre chronologique, avec la réponse de Berne « en attente » avant le 31 janvier 2027, et inverse les deux phrases de la voix pour que l'ordre colle ; cale l'item « 11 décembre » sur un segment qui parle de la demande. 2) Clarifie le « moins de 5 % » : « ces extensions représentent moins de 5 % de chaque territoire », et fais apparaître le chiffre dès le début de la scène. Mineur : la source de l'objectif de la régulation est Rhône FM, absente des sources affichées.",
+   "t": "2026-12-15T10:47:29.447Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-15T10:47:29.451Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-15T10:48:24.713Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les corrections demandées sont faites : frise remise en ordre, phrase chiffrée sur les 5 % retirée, source de l'objectif corrigée, « depuis le début des tirs de régulation » dans la voix. Il reste deux points mineurs (répétition « onze décembre » et vérification de la page de l'État), sans blocage. Bonne publication.",
+   "t": "2026-12-15T10:48:39.707Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-15T10:48:39.710Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 15 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-15T10:49:05.707Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-15T10:49:06.001Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-15T10:49:06.070Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-15T10:49:06.163Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0.",
+   "t": "2026-12-15T10:49:07.048Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-15T10:49:07.052Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-15T10:50:24.629Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Vidéo bien charpentée, mais quatre points à reprendre : les sous-titres manquent sur le grand chiffre, plusieurs éléments commencent trop à gauche (carte, frise, recap, écran de fin), et trois sous-titres répètent un titre ou un item (« Simplon », « illégaux », « le canton »). Tu peux corriger ça ?",
+   "t": "2026-12-15T10:50:49.703Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.77 $ (Claude + ElevenLabs).",
+   "t": "2026-12-15T10:50:50.244Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-15T10:50:50.247Z"
   }
  ],
- "maj": "2026-12-14T04:27:15.729Z",
+ "maj": "2026-12-15T10:51:23.612Z",
  "episodes": [
-  {
-   "id": "2026-11-18-jour-couples-maries-le-non-prend-la-tete",
-   "titre": "Couples mariés : le non prend la tête",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Le script reste dense (environ 90 secondes, plusieurs chiffres : 11 jours, 29 novembre, 8 mars, 40 %, 54 %, 2,8 points). « Impôt fédéral direct » est expliqué dans la voix mais pas à l'écran.",
-     "correction_demandee": "Facultatif : resserrer le milieu du script (scène 8) si une coupe est simple. Sinon, ne rien changer."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Équilibre pour/contre désormais symétrique (deux points de chaque côté, deux phrases de voix). Le reliquat « deux systèmes à la fois » a bien disparu.",
-     "correction_demandee": "Aucune. Point de vérification pour le montage : garder un temps de parole comparable lors du rendu audio."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Le titre de l'item 1 « Vote sur l'impôt fédéral direct » est répété presque à l'identique par le sous-titre « l'impôt fédéral direct. ». Le même mot-clé apparaît deux fois dans le même écran.",
-     "correction_demandee": "Remplacer le sous-titre par une phrase qui apporte autre chose, par exemple « le Parlement doit encore voter. » (à vérifier avec le texte validé), ou supprimer le sous-titre."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "La photo est un bulletin de vote réel de 2006 (loi sur la coopération avec les États d'Europe de l'Est). Le texte lisible concerne un autre objet de vote et peut prêter à confusion sur le scrutin de novembre 2026.",
-     "correction_demandee": "Choisir une photo sans texte lisible de votation antérieure, par exemple une urne ou un bureau de vote, ou recadrer pour que le texte ne soit pas identifiable."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Le mot « Votation » apparaît deux fois : dans le libellé de rubrique en haut à gauche et dans le kicker « VOTATION FÉDÉRALE ». Redondance visuelle légère.",
-     "correction_demandee": "Remplacer le kicker par « Scrutin fédéral » ou « Sondage » selon le contexte, ou garder un seul libellé."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "À t≈0, le titre « LE NON PREND L'AVANTAGE » est en cours d'animation et le dernier mot est partiellement masqué par le bandeau. L'image est prise pendant le mouvement, mais la coupure est visible.",
-     "correction_demandee": "Vérifier qu'une image prélevée après la fin de l'animation affiche le titre entier ; sinon ajuster le délai d'apparition ou le masque."
-    }
-   ],
-   "description_tiktok": "Imposition des couples mariés : que propose l'initiative du Centre, et pourquoi le non passe en tête dans le sondage SSR ? Les deux camps, expliqués. Votation le 29 novembre.\nSources : RTS, Le Temps, 24 heures, Confédération\n#Votation #Suisse #Impôts #29novembre #LePouls",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "L'initiative fiscale sur les couples mariés bascule vers le non, selon le 2e sondage SSR",
-     "url": "https://www.rts.ch/info/suisse/2026/article/sondage-ssr-l-impot-des-couples-maries-bascule-vers-le-non-29418422.html"
-    },
-    {
-     "media": "Le Temps",
-     "titre": "Votations du 29 novembre : derniers sondages",
-     "url": "https://www.letemps.ch/suisse/votations-du-29-novembre-les-suisses-rejetteraient-la-hausse-de-la-tva-pour-l-avs-le-sort-de-la-loi-sur-le-materiel-de-guerre-tres-incertain-selon-un-sondage-de-la-ssr"
-    },
-    {
-     "media": "Le Temps",
-     "titre": "Pour Philipp Matthias Bregy, revoter sur l'imposition des couples mariés n'est pas inutile, mais nécessaire",
-     "url": "https://www.letemps.ch/suisse/pour-philipp-matthias-bregy-revoter-sur-l-imposition-des-couples-maries-n-est-pas-inutile-mais-necessaire"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Imposition individuelle : les Suisses prêts à rejeter l'initiative du Centre",
-     "url": "https://www.24heures.ch/imposition-individuelle-les-suisses-prets-a-rejeter-linitiative-du-centre-349910789356"
-    },
-    {
-     "media": "Confédération",
-     "titre": "Imposition des couples mariés",
-     "url": "https://www.admin.ch/fr/imposition-couples"
-    }
-   ],
-   "mp4": "out/imposition-des-couples-maries-ce-qui-se-vote-le-29/2026-11-18-jour-couples-maries-le-non-prend-la-tete.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.9968,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-18-jour-couples-maries-le-non-prend-la-tete/LePouls_2026-11-18-jour-couples-maries-le-non-prend-la-tete.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1hVYlh-zwZ1tAC7sBsYmhaEAgxC5ChRdb",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/26"
-  },
   {
    "id": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
    "titre": "Neige record en novembre : pourquoi les pistes ouvrent si tôt",
@@ -2079,6 +2001,92 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig/LePouls_2026-12-14-jour-rhone-le-canton-n-arrive-plus-a-entretenir-les-dig.mp4",
    "lien_drive": null,
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/42"
+  },
+  {
+   "id": "2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon",
+   "titre": "Loup : le Valais redemande des tirs au Simplon",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "La frise est bien en ordre chronologique (11 décembre, En attente, 31 janvier 2027) et les `at` tombent sur les segments qui parlent de la demande, de la réponse attendue et de la fin des tirs. La voix n'a pas été réordonnée comme demandé, mais elle reste cohérente avec la frise.",
+     "correction_demandee": "Facultatif : reformuler « Concrètement, la demande date du onze décembre. » pour éviter la répétition avec « Le onze décembre » du début."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 10,
+     "constat": "Le fait sur l'objectif de la régulation pointe désormais vers la page de l'État du Valais, ce qui corrige la source. Je ne peux pas vérifier le contenu de cette page, qui n'a pas été ouverte pour ce contrôle.",
+     "correction_demandee": "Confirmer en ouvrant la page vs.ch que « limiter les conflits » et « animaux de rente » y figurent."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Sur l'image prélevée à 31 loups (bigFigure, scène 1), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.",
+     "correction_demandee": "Vérifier l'affichage des sous-titres sur toute la durée de la scène bigFigure (0 à 11,82 s) et corriger la synchronisation si besoin."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Le nom « Simplon » est répété à l'identique : en grand titre puis en petit sous le titre.",
+     "correction_demandee": "Supprimer la ligne « Simplon » redondante sous le titre de la carte."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "La carte et son titre commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900).",
+     "correction_demandee": "Décaler la carte et le titre à x ≥ 100, ou réduire la largeur de la carte pour qu'elle reste dans la zone."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Le sous-titre « qu'il juge illégaux. » répète le titre « DES TIRS JUGÉS ILLÉGAUX ».",
+     "correction_demandee": "Remplacer le sous-titre par une formulation qui apporte une information nouvelle, ou le supprimer."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "La frise commence à x ≈ 50 (repères de la timeline) et à x ≈ 85 (dates et libellés), hors de la zone de sécurité.",
+     "correction_demandee": "Décaler toute la frise à x ≥ 100 en gardant les textes entiers à l'écran."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Le sous-titre « le canton à l'ordre ; » répète l'item 2 « Berne rappelle le canton ». Sur l'image prélevée, les numéros et l'item 3 « Simplon : réponse attendue » ne sont pas visibles, et les items commencent à x ≈ 50.",
+     "correction_demandee": "Changer le sous-titre pour qu'il n'en reprenne pas un item. Vérifier que les items 2 (2,58 s) et 3 (4,56 s) sont bien affichés à leur instant, et décaler la liste à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors de la zone de sécurité.",
+     "correction_demandee": "Décaler le bloc de l'écran de fin à x ≥ 100 en gardant la ligne « Sources » entière dans la zone."
+    }
+   ],
+   "description_tiktok": "Le Valais demande à Berne de pouvoir tirer une partie de la meute du Simplon, quelques jours après un rappel à l'ordre de la Confédération.\nSources : 24 heures, Le Nouvelliste, État du Valais\n#Valais #Loup #Simplon #Environnement",
+   "sources": [
+    {
+     "media": "24 heures",
+     "titre": "Épinglé pour avoir abattu trop de loups, l'État du Valais en redemande",
+     "url": "https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761"
+    },
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Régulation du loup: le Valais demande de pouvoir tirer une partie de la meute du Simplon",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1dqQVJSM0xHVW5FS0RhM3AtY1NIblBqWWhyWldKY21CaDlycWh5WUhQM3h0cUlMWkZnMldSQzF0cG1KckVLOGJ2cFI2dS02cHpLbEl5QV91LVNBY0R2Y2EyWFVKT0lHTzJPbzJwLWRHZy1qYW5yQ0JBQzVjMzNiRnRRbl9OdE0wNGlwQkRaWXJ4bnZlNW90TmNKblRQRF9CZVBpWGJORTlmYmdFaWxmWVg5dTZjTFoxMDltMUNfZnJUbVgydlFfZE1MV2JodjBHaElVeVpEZXpmajg?oc=5"
+    },
+    {
+     "media": "État du Valais",
+     "titre": "Régulation proactive du loup",
+     "url": "https://www.vs.ch/web/scpf/regulation-proactive-du-loup"
+    }
+   ],
+   "mp4": "out/loup-le-valais-veut-tirer-une-partie-de-la-meute-d/2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.7619,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon/LePouls_2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1JlNbMxHZrcHAN3kDN_cz2qJ3tmnKXv3E",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/43"
   }
  ]
 }

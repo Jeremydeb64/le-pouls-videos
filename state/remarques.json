@@ -1,47 +1,5 @@
 [
  {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Sur la carte, l'étiquette de lieu au bord gauche est coupée (« ien »), ce qui constitue un texte coupé."
- },
- {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Sur l'image prélevée de la scène versus, le second point de la carte « Soutiens » (« Candidats jugés… ») est coupé par le bas, et la carte « Critiques » est vide. Cela peut venir d'une animation non terminée, mais l'image reste incohérente avec les données."
- },
- {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Scène photoRonde « L'ALTERCATION DE 2024 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mardi, 1 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mercredi, 2 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Sur l'image prélevée au début de la scène bigFigure, le « 11 » est en cours de comptage et « COMMUNES SUR 122 » est coupé par le bas, alors que le sous-titre affiche « Seules 18 communes ». Si c'est une animation d'entrée, l'image reste à vérifier."
- },
- {
-  "date": "mercredi, 2 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Étape 1 / Recenser les bâtiments » est visible. L'item 2 « Les mettre sous protection » (prévu à 3,76 s) n'apparaît pas."
- },
- {
-  "date": "mercredi, 2 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 « Bâtiments locaux : le Canton ne peut forcer » (5,1 s) et 3 « 4 sites jugés menacés » (9,32 s) n'apparaissent pas à cet instant."
- },
- {
   "date": "mercredi, 2 décembre 2026",
   "gravite": "important",
   "type": "carte",
@@ -356,5 +314,46 @@
   "gravite": "important",
   "type": "outro",
   "constat": "Scène recap « À retenir » : à l'instant de l'image, l'item 1 est lisible mais l'item 2 est coupé net par le bas (texte tronqué à mi-hauteur). Les items 2 et 3 ne sont pas tous visibles."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Sur l'image prélevée à 31 loups (bigFigure, scène 1), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Le nom « Simplon » est répété à l'identique : en grand titre puis en petit sous le titre."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "La carte et son titre commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900)."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Le sous-titre « qu'il juge illégaux. » répète le titre « DES TIRS JUGÉS ILLÉGAUX »."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "La frise commence à x ≈ 50 (repères de la timeline) et à x ≈ 85 (dates et libellés), hors de la zone de sécurité."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Le sous-titre « le canton à l'ordre ; » répète l'item 2 « Berne rappelle le canton ». Sur l'image prélevée, les numéros et l'item 3 « Simplon : réponse attendue » ne sont pas visibles, et les items commencent à x ≈ 50."
+ },
+ {
+  "date": "mardi, 15 décembre 2026",
+  "gravite": "important",
+  "constat": "Le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors de la zone de sécurité."
  }
 ]
