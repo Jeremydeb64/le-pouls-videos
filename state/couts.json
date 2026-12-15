@@ -4866,6 +4866,11 @@
    "date": "2026-12-15T10:50:49.710Z",
    "etiquette": "édition jour 2026-12-15",
    "usd": 0.773
+  },
+  {
+   "date": "2026-12-15T15:04:10.867Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5129,7 +5134,7 @@
   "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619
  },
  "soldes": {
-  "date": "2026-12-15T10:50:49.742Z",
+  "date": "2026-12-15T15:04:11.187Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 20420,
@@ -5143,5 +5148,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-15T10:50:50.238Z"
+ "maj": "2026-12-15T15:04:12.227Z"
 }
