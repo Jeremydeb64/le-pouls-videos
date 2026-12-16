@@ -1,35 +1,5 @@
 [
  {
-  "date": "mercredi, 2 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous."
- },
- {
-  "date": "jeudi, 3 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "La scène statement « Fin du loyer fictif et de la déduction » dure 6,44 s (50,26 s à 56,70 s), au-delà de la limite de 6 secondes pour un statement."
- },
- {
-  "date": "jeudi, 3 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée de la scène récapitulatif, le titre de l'item 1 « 2029 : fin de la valeur locative » laisse « locative » seul sur la deuxième ligne (mot orphelin en fin de titre). Les items 2 et 3 ne sont pas visibles sur cette image, et aucun sous-titre n'apparaît alors que la scène n'est pas "
- },
- {
-  "date": "jeudi, 3 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Sur l'image prélevée de la scène photo « Logement et impôt » (3,94 s à 10,62 s), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "jeudi, 3 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image prélevée de la scène bigFigure, la valeur « 73 » et le préfixe « Environ » ne sont pas encore affichés alors que le sous-titre dit « perdraient environ ». Si c'est une animation d'entrée, l'image reste à vérifier."
- },
- {
   "date": "vendredi, 4 décembre 2026",
   "gravite": "important",
   "type": "photoRonde",
@@ -355,5 +325,35 @@
   "date": "mardi, 15 décembre 2026",
   "gravite": "important",
   "constat": "Le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors de la zone de sécurité."
+ },
+ {
+  "date": "mercredi, 16 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "La photo « Le Parlement dit non » montre une femme identifiable dans un couloir ou une salle indéterminée. Rien ne permet de reconnaître une séance du Grand Conseil, et l'image peut laisser croire qu'elle est liée au vote."
+ },
+ {
+  "date": "mercredi, 16 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Le sous-titre « Le Grand Conseil a refusé » répète le titre « Le Parlement dit non » et la pastille « Le Grand Conseil »."
+ },
+ {
+  "date": "mercredi, 16 décembre 2026",
+  "gravite": "important",
+  "type": "stats",
+  "constat": "Le sous-titre affiche « 91 voix » alors que les libellés des chiffres sont « députés contre » et « députés pour ». Sur l'image prélevée, le grand chiffre est encore en cours d'animation (« 8 » grisé) et le libellé est estompé."
+ },
+ {
+  "date": "mercredi, 16 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "La scène bigFigure « Ce que 0,8 % aurait coûté » ne montre ni « près de » ni « 18 » sur l'image prélevée ; seul le sous-titre « à l'équilibre. » apparaît."
+ },
+ {
+  "date": "mercredi, 16 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Le sous-titre « Près de 18 millions » répète l'item 2 « Environ 18 millions économisés ». Les deux formulations diffèrent (« près de » / « environ »). Sur l'image prélevée, l'item 3 « Rattrapage promis plus tard » n'est pas encore visible."
  }
 ]

@@ -1,0 +1,489 @@
+{
+ "id": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+ "rubrique": "POLITIQUE",
+ "ambiance": "sobre",
+ "voice": "voix-2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn.mp3",
+ "duration": 63.22,
+ "captions": [
+  [
+   0.04,
+   1.2,
+   "Pas de compensation des prix"
+  ],
+  [
+   1.24,
+   2.3,
+   "pour le personnel de l'État"
+  ],
+  [
+   2.34,
+   2.82,
+   "du Valais en 2027."
+  ],
+  [
+   4.5,
+   5.4,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.56,
+   6.58,
+   "et aujourd'hui, on parle de salaires."
+  ],
+  [
+   7.44,
+   8.74,
+   "Le Grand Conseil a refusé"
+  ],
+  [
+   8.94,
+   9.68,
+   "le renchérissement."
+  ],
+  [
+   10.64,
+   11.72,
+   "Le renchérissement, c'est"
+  ],
+  [
+   11.76,
+   13.02,
+   "un petit coup de pouce au salaire."
+  ],
+  [
+   13.2,
+   14.22,
+   "Il suit la hausse des prix."
+  ],
+  [
+   14.46,
+   14.84,
+   "Ce n'est pas"
+  ],
+  [
+   14.88,
+   15.86,
+   "une vraie augmentation."
+  ],
+  [
+   16.08,
+   16.76,
+   "Ça sert à garder"
+  ],
+  [
+   16.8,
+   17.8,
+   "le même pouvoir d'achat."
+  ],
+  [
+   18.38,
+   19.76,
+   "Le Conseil d'État ne le prévoyait"
+  ],
+  [
+   19.8,
+   20.66,
+   "pas dans son budget."
+  ],
+  [
+   21.28,
+   22.28,
+   "Le personnel demandait"
+  ],
+  [
+   22.28,
+   24.14,
+   "0,8 %."
+  ],
+  [
+   24.14,
+   25.44,
+   "Sur l'octroi du renchérissement,"
+  ],
+  [
+   25.6,
+   26.6,
+   "les députés ont dit non :"
+  ],
+  [
+   27.46,
+   27.64,
+   "91 voix"
+  ],
+  [
+   27.76,
+   28,
+   "contre 33."
+  ],
+  [
+   29.1,
+   29.92,
+   "Une version réduite"
+  ],
+  [
+   29.96,
+   30.02,
+   "à 0,2 %"
+  ],
+  [
+   31.38,
+   32.44,
+   "a aussi été écartée."
+  ],
+  [
+   33.04,
+   33.36,
+   "Pourquoi ?"
+  ],
+  [
+   33.98,
+   35.08,
+   "La loi oblige le canton"
+  ],
+  [
+   35.14,
+   36.02,
+   "à boucler son budget"
+  ],
+  [
+   36.06,
+   36.66,
+   "à l'équilibre."
+  ],
+  [
+   36.66,
+   38.28,
+   "0,8 %,"
+  ],
+  [
+   38.28,
+   39.24,
+   "ça aurait coûté près de"
+  ],
+  [
+   39.6,
+   40.26,
+   "18 millions de francs."
+  ],
+  [
+   40.88,
+   41.38,
+   "Mais le dossier"
+  ],
+  [
+   41.42,
+   42.02,
+   "n'est pas fermé."
+  ],
+  [
+   43.22,
+   43.46,
+   "Franziska Biner promet"
+  ],
+  [
+   43.5,
+   44.66,
+   "un rattrapage plus tard."
+  ],
+  [
+   45.28,
+   46.34,
+   "Le vote final du budget"
+  ],
+  [
+   46.36,
+   47.12,
+   "a lieu vendredi."
+  ],
+  [
+   47.38,
+   48.18,
+   "Au 1er janvier,"
+  ],
+  [
+   48.36,
+   49.2,
+   "les salaires de l'État"
+  ],
+  [
+   49.22,
+   50.42,
+   "et des institutions liées"
+  ],
+  [
+   50.48,
+   51.48,
+   "ne suivront pas les prix."
+  ],
+  [
+   52.12,
+   52.76,
+   "À retenir :"
+  ],
+  [
+   52.96,
+   53.86,
+   "pas de renchérissement"
+  ],
+  [
+   53.88,
+   54.6,
+   "au 1er janvier."
+  ],
+  [
+   55.18,
+   56.14,
+   "Près de 18 millions"
+  ],
+  [
+   56.18,
+   57.2,
+   "de francs non dépensés."
+  ],
+  [
+   57.46,
+   58.44,
+   "Un rattrapage est promis."
+  ],
+  [
+   59.14,
+   60.16,
+   "C'était Lucie, pour Le Pouls."
+  ],
+  [
+   60.66,
+   61.42,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Personnel de l'État du Valais",
+    "value": 0,
+    "label": "% de compensation des prix",
+    "at": 1.24
+   },
+   "to": 4.4
+  },
+  {
+   "type": "photoRonde",
+   "from": 4.4,
+   "theme": "green",
+   "props": {
+    "recherche": "Grand Conseil du Valais",
+    "kicker": "Le Grand Conseil",
+    "title": "Le Parlement dit *non*",
+    "legende": "Budget 2027 du canton",
+    "src": "photo-2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn-1.jpg",
+    "credit": "Photo : Lezecoto / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 10.54
+  },
+  {
+   "type": "statement",
+   "from": 10.54,
+   "theme": "green",
+   "props": {
+    "kicker": "Le renchérissement",
+    "text": "Un coup de pouce pour suivre les *prix*"
+   },
+   "to": 14.36
+  },
+  {
+   "type": "statement",
+   "from": 14.36,
+   "theme": "green",
+   "props": {
+    "text": "Pas une vraie *hausse*"
+   },
+   "to": 18.28
+  },
+  {
+   "type": "barres",
+   "from": 18.28,
+   "theme": "green",
+   "props": {
+    "kicker": "Compensation des prix en 2027",
+    "items": [
+     {
+      "label": "Prévu au budget",
+      "value": 0,
+      "at": 1.52
+     },
+     {
+      "label": "Demande du personnel",
+      "value": 0.8,
+      "at": 4,
+      "accent": true
+     }
+    ],
+    "unite": "%"
+   },
+   "to": 24.04
+  },
+  {
+   "type": "stats",
+   "from": 24.04,
+   "theme": "green",
+   "props": {
+    "kicker": "Vote sur le renchérissement",
+    "items": [
+     {
+      "value": 91,
+      "label": "députés contre",
+      "at": 3.42
+     },
+     {
+      "value": 33,
+      "label": "députés pour",
+      "at": 3.72
+     }
+    ]
+   },
+   "to": 29
+  },
+  {
+   "type": "statement",
+   "from": 29,
+   "theme": "green",
+   "props": {
+    "kicker": "Version réduite",
+    "text": "Même *0,2 %* a été refusé"
+   },
+   "to": 32.94
+  },
+  {
+   "type": "bigFigure",
+   "from": 32.94,
+   "theme": "green",
+   "props": {
+    "kicker": "Ce que 0,8 % aurait coûté",
+    "prefix": "près de",
+    "value": 18,
+    "label": "millions de francs",
+    "at": 3.72
+   },
+   "to": 40.78
+  },
+  {
+   "type": "statement",
+   "from": 40.78,
+   "theme": "green",
+   "props": {
+    "text": "Un *rattrapage* promis"
+   },
+   "to": 45.18
+  },
+  {
+   "type": "frise",
+   "from": 45.18,
+   "theme": "green",
+   "props": {
+    "kicker": "Les prochaines dates",
+    "items": [
+     {
+      "date": "18 décembre",
+      "label": "Vote final du budget",
+      "at": 0.1
+     },
+     {
+      "date": "1er janvier",
+      "label": "Salaires non adaptés aux prix",
+      "at": 2.2
+     }
+    ]
+   },
+   "to": 52.02
+  },
+  {
+   "type": "recap",
+   "from": 52.02,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Salaires non adaptés aux prix",
+      "at": 0.94
+     },
+     {
+      "n": 2,
+      "label": "Environ 18 millions économisés",
+      "at": 3.16
+     },
+     {
+      "n": 3,
+      "label": "Rattrapage promis plus tard",
+      "at": 5.44
+     }
+    ]
+   },
+   "to": 59.04
+  },
+  {
+   "type": "outro",
+   "from": 59.04,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Nouvelliste, La Liberté, La Télé"
+   },
+   "to": 63.22
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Grand Conseil valaisan en direct",
+    "url": "https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-un-conseiller-d-etat-peut-il-sieger-a-berne-1525549"
+   },
+   {
+    "media": "La Liberté",
+    "titre": "Budget 2027 du Valais: pas de renchérissement au 1er janvier 2027",
+    "url": "https://www.laliberte.ch/articles/suisse/politique/budget-2027-du-valais-pas-de-rencherissement-au-1-er-janvier-2027-1507418"
+   },
+   {
+    "media": "La Télé",
+    "titre": "Budget 2027 du Valais : le renchérissement refusé au 1er janvier",
+    "url": "https://latele.ch/articles/budget-2027-du-valais-pas-de-rencherissement-au-1er-janvier-2027"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "L'octroi du renchérissement au personnel de l'État a été refusé par 91 voix contre 33 (le chiffre ne vaut pas pour la proposition à 0,2 %)",
+    "source": "https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-un-conseiller-d-etat-peut-il-sieger-a-berne-1525549"
+   },
+   {
+    "fait": "Le Parlement a refusé tout renchérissement au 1er janvier, même partiel, pour le personnel étatique et paraétatique ; le vote final du budget est prévu vendredi (18 décembre 2026)",
+    "source": "https://www.laliberte.ch/articles/suisse/politique/budget-2027-du-valais-pas-de-rencherissement-au-1-er-janvier-2027-1507418"
+   },
+   {
+    "fait": "Le Canton est légalement tenu de boucler à l'équilibre ; il puise 128,5 millions dans ses fonds et réserves et n'accorde pas le renchérissement prévu de 0,8 %",
+    "source": "https://www.laliberte.ch/articles/suisse/politique/budget-2027-du-valais-pas-de-rencherissement-au-1-er-janvier-2027-1507418"
+   },
+   {
+    "fait": "La proposition de 0,2 % (Aron Pfammatter, Centre) et deux amendements du PS pour 0,8 % ont été refusés",
+    "source": "https://latele.ch/articles/budget-2027-du-valais-pas-de-rencherissement-au-1er-janvier-2027"
+   },
+   {
+    "fait": "0,8 % aurait coûté 8,5 millions (administration, justice, police) plus 9,2 millions (paraétatique), soit 17,7 millions de francs, arrondis à près de 18 millions",
+    "source": "https://latele.ch/articles/budget-2027-du-valais-pas-de-rencherissement-au-1er-janvier-2027"
+   },
+   {
+    "fait": "La conseillère d'État Franziska Biner a promis d'accorder le renchérissement sous forme d'un futur rattrapage",
+    "source": "https://www.lqj.ch/articles/budget-2027-du-valais--pas-de-rencherissement-au-1er-janvier-2027-152329"
+   },
+   {
+    "fait": "Le budget 2027 du Conseil d'État ne prévoit pas d'octroyer de renchérissement au personnel étatique",
+    "source": "https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-un-conseiller-d-etat-peut-il-sieger-a-berne-1525549"
+   }
+  ],
+  "sensible": false
+ }
+}

@@ -10,106 +10,6 @@
  "messages": [
   {
    "agent": "controleur",
-   "texte": "Les faits chiffrés sont bons : degré 4 au nord du Valais, degré 3 au sud, jusqu'à 1 mètre de neige, conditions très critiques. Il reste trois corrections. 1) Le niveau de danger vaut pour le jour du bulletin, pas pour tout le week-end : change « ce week-end » dans la voix, le titre, le kicker des barres et la description. 2) La neige est attendue d'ici samedi, de la Jungfrau à Davos : remplace « viennent de recevoir » par « est attendue ». Supprime « Les stations sont ravies », qui n'est pas sourcé et jure avec le ton sobre. 3) Remplace « Elles sont sécurisées » par une formule plus prudente (« contrôlées par les stations, respecte les fermetures »). Côté scènes, décale la photo hors-piste sur les segments 32 à 34 et vérifie que le statement « Un seul skieur suffit » reste sous 6 secondes. Pas d'autre problème sur les droits ni la neutralité.",
-   "t": "2026-12-12T06:31:13.060Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-12T06:31:13.063Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-12T06:32:14.875Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les corrections demandées sont faites : le « ce week-end » a disparu du niveau de danger, la neige est bien présentée comme une prévision de la Jungfrau à Davos, les formulations rassurantes ont été retirées et la scène statement est raccourcie. Il reste deux petites retouches facultatives : « d'ici samedi » le jour même de la publication peut être remplacé par « d'ici ce soir », et « aujourd'hui » peut être ajouté au niveau de danger.",
-   "t": "2026-12-12T06:32:24.479Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-12T06:32:24.481Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-12T06:32:43.931Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Kecko / Wikimedia Commons, CC BY 2.0.",
-   "t": "2026-12-12T06:32:44.517Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : User:VasilievVV / Wikimedia Commons, Public domain.",
-   "t": "2026-12-12T06:32:45.039Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Tobi 87 / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-12T06:32:45.489Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-12T06:32:45.492Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-12T06:33:50.551Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Visuel presque prêt : vérifie les sous-titres de la scène « Le SLF alerte » (absents sur l'image prélevée) et fais apparaître les items 2 et 3 du récap « À retenir » avant la fin de l'animation. Corrige aussi le compteur qui part de 3 et le logo qui masque le panneau de la photo « Une avalanche possible ».",
-   "t": "2026-12-12T06:34:18.032Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.65 $ (Claude + ElevenLabs).",
-   "t": "2026-12-12T06:34:18.768Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-12T06:34:18.771Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 23841 crédits restants ce mois-ci.",
-   "t": "2026-12-13T05:09:58.137Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-13T05:09:58.141Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "252 articles lus, je regroupe par sujet.",
-   "t": "2026-12-13T05:10:06.816Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Sécurité incendie : le canton doit mieux surveiller les communes ». Source officielle cantonale, recoupée par Canal9, Rhône FM et 24 heures ; lien direct avec la sécurité des bâtiments, sans donner de détails sur le drame de Crans-Montana.",
-   "t": "2026-12-13T05:10:26.701Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Canton du Valais (VS.CH).",
-   "t": "2026-12-13T05:10:26.708Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-13T05:12:00.324Z"
-  },
-  {
-   "agent": "controleur",
    "texte": "Sujet sensible : attribue clairement au rapport commandé par le canton l'idée que la pratique respectait la loi. Ajoute une phrase de nuance (avis contesté, enquête en cours) et reformule le titre « Pas de reproche ». Cale la frise : « Novembre 2025 » est dit aux segments 20-21, pas 26. Raccours la scène statement (segments 11-15). Ajoute à `faits` le drame de Crans-Montana, les communes responsables et le Département de la sécurité. Ajoute Blick aux sources. Prends une photo plus neutre que le camion de pompiers et adoucis le ton de l'intro de Lucie.",
    "t": "2026-12-13T05:12:47.570Z"
   },
@@ -407,47 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-15T10:50:50.247Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 13676 crédits restants ce mois-ci.",
+   "t": "2026-12-16T06:26:48.691Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-16T06:26:48.694Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "247 articles lus, je regroupe par sujet.",
+   "t": "2026-12-16T06:26:56.083Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Budget 2027 : pas de renchérissement pour le personnel de l'État ». Plusieurs médias concordants sur une décision du Grand Conseil d'hier : elle touche directement les salaires des employés de l'État et le budget 2027. C'est le suivi d'un sujet déjà traité (la demande de 0,8 %), avec une décision désormais connue.",
+   "t": "2026-12-16T06:27:21.240Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-16T06:27:21.245Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-16T06:29:06.299Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Sujet bien documenté, faits OK : 91 contre 33, 0,8 %, 0,2 %, 17,7 millions, Biner, vote final vendredi. Trois corrections à faire. 1) L'accroche « pas de hausse de salaire » contredit l'explication qui suit. Parle de « coup de pouce » ou de « compensation des prix », enlève le « + » devant le 0 et change le kicker de la scène 5. 2) Choisis un seul chiffre, 17,7 ou 18 millions, partout. 3) Raccourcis le statement sur Biner, qui dépasse 6 s. Pense aussi à une photo du vrai Grand Conseil plutôt que du Palais du Gouvernement. Rien de sensible, pas d'enjeu de neutralité.",
+   "t": "2026-12-16T06:29:57.729Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-16T06:29:57.733Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-16T06:31:40.984Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les corrections demandées sont faites : accroche reformulée, « + » retiré, kicker de la scène 5 corrigé, 18 millions harmonisé, rattrapage passé en photoRonde, recherche photo corrigée. Il reste trois remarques mineures (libellés « contre » du vote, réserves dans la voix, durée de la scène 3 à vérifier en phase image).",
+   "t": "2026-12-16T06:31:54.287Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-16T06:31:54.289Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 30 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-16T06:32:24.150Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Lezecoto / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-16T06:32:26.096Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-16T06:32:26.188Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-16T06:32:26.509Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-16T06:32:26.513Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-16T06:33:28.139Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Photo 1 : remplace la femme par une image du Grand Conseil ou de Sion. Scène 5 : « 91 voix » devient « 91 députés ». Scène 10 : le sous-titre répète l'item 2, reformule-le. Vérifie que le chiffre 18 de la scène 7 et l'item 3 du recap s'affichent bien.",
+   "t": "2026-12-16T06:34:03.578Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.74 $ (Claude + ElevenLabs).",
+   "t": "2026-12-16T06:34:04.124Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-16T06:34:04.127Z"
   }
  ],
- "maj": "2026-12-15T10:51:23.612Z",
+ "maj": "2026-12-16T06:34:20.199Z",
  "episodes": [
-  {
-   "id": "2026-11-28-jour-neige-record-en-novembre-pourquoi-les-pistes-ouvre",
-   "titre": "Neige record en novembre : pourquoi les pistes ouvrent si tôt",
-   "etat": "bloque",
-   "problemes": [
-    {
-     "gravite": "bloquant",
-     "scene": 11,
-     "constat": "La correction sur le danger d'avalanche n'est pas faite. La voix dit toujours « niveau 3 sur 5 » pour « une grande partie de la Suisse ». Le fait cite Peakvisor et porte la mention « à vérifier dans le bulletin officiel du SLF ». Aucune source SLF ou MétéoSuisse n'a été ajoutée. Une source trouvée mentionnait un degré 4 en Valais, donc le niveau affirmé pourrait sous-estimer le danger valaisan. Sujet de sécurité : le chiffre n'est pas vérifié.",
-     "correction_demandee": "Vérifier le bulletin SLF du 28 novembre pour le Valais. Ajouter la source SLF ou MétéoSuisse dans `faits` et `sources`, retirer la mention « à vérifier ». Si le Valais est au niveau 4 par endroits, la voix et le statement doivent le dire. Ce point n'a pas pu être levé dans le cycle de corrections prévu, donc une validation humaine est nécessaire avant publication."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "La frise est presque synchronisée. L'item 1987 est placé au segment 10 (« il faut remonter à »), alors que 1987 est prononcé au segment 11. Le libellé « Dernier cumul pareil » remplace « Dernière fois », mais reste peu clair.",
-     "correction_demandee": "Passer l'item 1987 au segment 11. Remplacer « Dernier cumul pareil » par « Même quantité » ou équivalent."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "Le titre est bien « Valais » et le kicker ne dit plus que Zermatt ouvre ce samedi. Les communes affichées (Anniviers, Ayent, Orsières) ne sont pas les noms prononcés (Grimentz-Zinal, Anzère, La Fouly), même si Anzère et La Fouly relèvent de ces communes.",
-     "correction_demandee": "Citer à voix haute les communes affichées, ou afficher les noms prononcés."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "Le chiffre « près de 3 mètres en 7 jours » vient d'un seul relevé à 2252 m. La voix et le label ne précisent pas qu'il s'agit d'une mesure en altitude.",
-     "correction_demandee": "Ajouter « en altitude » ou « à 2252 mètres » dans le label ou la voix."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "Le label « selon les remontées mécaniques » ne reprend pas la nuance demandée (« ouvre en novembre, en moyenne »). La nuance « pour les stations » est absente.",
-     "correction_demandee": "Mettre le label « ouvre en novembre, en moyenne »."
-    }
-   ]
-  },
   {
    "id": "2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027",
    "titre": "Monthey : se garer coûtera plus cher dès 2027",
@@ -2087,6 +2050,86 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon/LePouls_2026-12-15-jour-loup-le-valais-redemande-des-tirs-au-simplon.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1JlNbMxHZrcHAN3kDN_cz2qJ3tmnKXv3E",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/43"
+  },
+  {
+   "id": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "titre": "Budget 2027 : pas de renchérissement pour le personnel de l'État",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "Les étiquettes restent « députés contre » et « députés pour ». Le « contre » ne précise toujours pas contre quoi. Le chiffre 91 apparaît aussi après « non : » et non juste après « refusé ».",
+     "correction_demandee": "Remplace « députés contre » par « députés contre le renchérissement » si la place le permet. Sinon, garde l'étiquette actuelle : le fond est juste."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "Le fait des 128,5 millions puisés dans les fonds et réserves n'est pas mentionné. La phrase sur l'équilibre légal reste exacte, mais simplifiée.",
+     "correction_demandee": "Facultatif : ajouter « et puise dans ses réserves » si la voix le permet. Ce n'est pas bloquant."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "La scène statement couvre les segments 7 à 10 (« Le renchérissement, c'est un petit coup de pouce… Ce n'est pas »). Sa durée est probablement proche de 5 s, sans dépassement certain.",
+     "correction_demandee": "Vérifier la durée réelle à la phase image. Si elle dépasse 6 s, raccourcir la scène à 7-9 ou ajouter une image."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "La photo « Le Parlement dit non » montre une femme identifiable dans un couloir ou une salle indéterminée. Rien ne permet de reconnaître une séance du Grand Conseil, et l'image peut laisser croire qu'elle est liée au vote.",
+     "correction_demandee": "Remplacer la photo par un visuel du Grand Conseil (bâtiment, hémicycle) ou par une image neutre de Sion, sans personne identifiable. Garder le crédit visible."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Le sous-titre « Le Grand Conseil a refusé » répète le titre « Le Parlement dit non » et la pastille « Le Grand Conseil ».",
+     "correction_demandee": "Reformuler le sous-titre avec une information nouvelle, par exemple « Le budget 2027 ne compensera pas les prix. » ou le supprimer."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Le sous-titre affiche « 91 voix » alors que les libellés des chiffres sont « députés contre » et « députés pour ». Sur l'image prélevée, le grand chiffre est encore en cours d'animation (« 8 » grisé) et le libellé est estompé.",
+     "correction_demandee": "Aligner le sous-titre sur le libellé (« 91 députés contre »). Vérifier que l'image finale affiche 91 et 33 lisiblement, sans fondu en cours."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "La scène bigFigure « Ce que 0,8 % aurait coûté » ne montre ni « près de » ni « 18 » sur l'image prélevée ; seul le sous-titre « à l'équilibre. » apparaît.",
+     "correction_demandee": "Vérifier que le chiffre 18 et le libellé « millions de francs » sont visibles sur au moins une image prélevée de la scène (à 3 s environ). Sinon, ajuster le délai d'apparition."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Le sous-titre « Près de 18 millions » répète l'item 2 « Environ 18 millions économisés ». Les deux formulations diffèrent (« près de » / « environ »). Sur l'image prélevée, l'item 3 « Rattrapage promis plus tard » n'est pas encore visible.",
+     "correction_demandee": "Changer le sous-titre pour un complément (par exemple « Salaires gelés jusqu'au rattrapage. ») ou le supprimer. Harmoniser « environ » ou « près de ». Vérifier que les trois items sont visibles à la fin de la scène."
+    }
+   ],
+   "description_tiktok": "Le Grand Conseil a refusé la compensation des prix pour le personnel de l'État en 2027. On t'explique ce que ça change.\nSources : Le Nouvelliste, La Liberté, La Télé\n#Valais #GrandConseil #Budget2027",
+   "sources": [
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Grand Conseil valaisan en direct",
+     "url": "https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-un-conseiller-d-etat-peut-il-sieger-a-berne-1525549"
+    },
+    {
+     "media": "La Liberté",
+     "titre": "Budget 2027 du Valais: pas de renchérissement au 1er janvier 2027",
+     "url": "https://www.laliberte.ch/articles/suisse/politique/budget-2027-du-valais-pas-de-rencherissement-au-1-er-janvier-2027-1507418"
+    },
+    {
+     "media": "La Télé",
+     "titre": "Budget 2027 du Valais : le renchérissement refusé au 1er janvier",
+     "url": "https://latele.ch/articles/budget-2027-du-valais-pas-de-rencherissement-au-1er-janvier-2027"
+    }
+   ],
+   "mp4": "out/budget-2027-pas-de-rencherissement-pour-le-personn/2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.732,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn/LePouls_2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/19YyVjT1WOmocrAtdVtetbs5fUsm57_RO",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/44"
   }
  ]
 }

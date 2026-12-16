@@ -4429,6 +4429,116 @@
    "unite": "tokens",
    "usd": 0.0038,
    "execution": "édition jour 2026-12-15"
+  },
+  {
+   "date": "2026-12-16T06:27:21.239Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 92660,
+   "unite": "tokens",
+   "usd": 0.0113,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:29:06.295Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 62151,
+   "unite": "tokens",
+   "usd": 0.2522,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:29:06.295Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:29:57.728Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 41550,
+   "unite": "tokens",
+   "usd": 0.1394,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:29:57.728Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:31:40.982Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 67357,
+   "unite": "tokens",
+   "usd": 0.2668,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:31:40.982Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:31:54.286Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14795,
+   "unite": "tokens",
+   "usd": 0.0028,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:32:21.112Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 276,
+   "unite": "crédits",
+   "usd": 0.0221,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:32:24.141Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 61,
+   "unite": "secondes",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-16T06:34:03.577Z",
+   "contexte": "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 22225,
+   "unite": "tokens",
+   "usd": 0.0049,
+   "execution": "édition jour 2026-12-16"
   }
  ],
  "executions": [
@@ -4871,6 +4981,11 @@
    "date": "2026-12-15T15:04:10.867Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-16T06:34:03.584Z",
+   "etiquette": "édition jour 2026-12-16",
+   "usd": 0.7433
   }
  ],
  "par_jour": {
@@ -5071,6 +5186,12 @@
    "elevenlabs": 0.0238,
    "higgsfield": 0,
    "total": 0.773
+  },
+  "2026-12-16": {
+   "anthropic": 0.7174,
+   "elevenlabs": 0.0259,
+   "higgsfield": 0,
+   "total": 0.7433
   }
  },
  "par_mois": {
@@ -5081,10 +5202,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 11.6976,
-   "elevenlabs": 0.5028,
+   "anthropic": 12.415,
+   "elevenlabs": 0.5287,
    "higgsfield": 0,
-   "total": 12.2004
+   "total": 12.9437
   }
  },
  "par_video": {
@@ -5131,22 +5252,23 @@
   "2026-12-12-jour-danger-d-avalanche-la-neige-record-de-novembre": 0.6373,
   "2026-12-13-jour-securite-incendie-le-canton-doit-mieux-surveiller-": 0.7507,
   "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942,
-  "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619
+  "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619,
+  "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732
  },
  "soldes": {
-  "date": "2026-12-15T15:04:11.187Z",
+  "date": "2026-12-16T06:34:03.604Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 20420,
+   "credits_utilises": 24081,
    "credits_mois": 37472,
-   "credits_restants": 17052,
+   "credits_restants": 13391,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -15.2365,
+   "credit_estime_restant_usd": -15.9539,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-15T15:04:12.227Z"
+ "maj": "2026-12-16T06:34:04.119Z"
 }

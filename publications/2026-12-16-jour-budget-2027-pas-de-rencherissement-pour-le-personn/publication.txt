@@ -1,0 +1,29 @@
+LE POULS
+Budget 2027 : pas de renchérissement pour le personnel de l'État
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le Grand Conseil a refusé la compensation des prix pour le personnel de l'État en 2027. On t'explique ce que ça change.
+Sources : Le Nouvelliste, La Liberté, La Télé
+#Valais #GrandConseil #Budget2027
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Grand Conseil valaisan en direct (https://www.lenouvelliste.ch/valais/grand-conseil-valaisan-en-direct-un-conseiller-d-etat-peut-il-sieger-a-berne-1525549)
+- La Liberté : Budget 2027 du Valais: pas de renchérissement au 1er janvier 2027 (https://www.laliberte.ch/articles/suisse/politique/budget-2027-du-valais-pas-de-rencherissement-au-1-er-janvier-2027-1507418)
+- La Télé : Budget 2027 du Valais : le renchérissement refusé au 1er janvier (https://latele.ch/articles/budget-2027-du-valais-pas-de-rencherissement-au-1er-janvier-2027)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 6) : Les étiquettes restent « députés contre » et « députés pour ». Le « contre » ne précise toujours pas contre quoi. Le chiffre 91 apparaît aussi après « non : » et non juste après « refusé ».
+- mineur (scène 4) : Le fait des 128,5 millions puisés dans les fonds et réserves n'est pas mentionné. La phrase sur l'équilibre légal reste exacte, mais simplifiée.
+- mineur (scène 3) : La scène statement couvre les segments 7 à 10 (« Le renchérissement, c'est un petit coup de pouce… Ce n'est pas »). Sa durée est probablement proche de 5 s, sans dépassement certain.
+- important (scène 1) : La photo « Le Parlement dit non » montre une femme identifiable dans un couloir ou une salle indéterminée. Rien ne permet de reconnaître une séance du Grand Conseil, et l'image peut laisser croire qu'elle est liée au vote.
+- important (scène 1) : Le sous-titre « Le Grand Conseil a refusé » répète le titre « Le Parlement dit non » et la pastille « Le Grand Conseil ».
+- important (scène 5) : Le sous-titre affiche « 91 voix » alors que les libellés des chiffres sont « députés contre » et « députés pour ». Sur l'image prélevée, le grand chiffre est encore en cours d'animation (« 8 » grisé) et le libellé est estompé.
+- important (scène 7) : La scène bigFigure « Ce que 0,8 % aurait coûté » ne montre ni « près de » ni « 18 » sur l'image prélevée ; seul le sous-titre « à l'équilibre. » apparaît.
+- important (scène 10) : Le sous-titre « Près de 18 millions » répète l'item 2 « Environ 18 millions économisés ». Les deux formulations diffèrent (« près de » / « environ »). Sur l'image prélevée, l'item 3 « Rattrapage promis plus tard » n'est pas encore visible.
