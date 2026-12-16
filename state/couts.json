@@ -4986,6 +4986,11 @@
    "date": "2026-12-16T06:34:03.584Z",
    "etiquette": "édition jour 2026-12-16",
    "usd": 0.7433
+  },
+  {
+   "date": "2026-12-16T09:18:03.679Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5256,7 +5261,7 @@
   "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732
  },
  "soldes": {
-  "date": "2026-12-16T06:34:03.604Z",
+  "date": "2026-12-16T09:18:03.733Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 24081,
@@ -5270,5 +5275,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-16T06:34:04.119Z"
+ "maj": "2026-12-16T09:18:05.085Z"
 }
