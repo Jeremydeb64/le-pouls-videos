@@ -4991,6 +4991,11 @@
    "date": "2026-12-16T09:18:03.679Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-17T01:33:46.066Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5261,12 +5266,12 @@
   "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732
  },
  "soldes": {
-  "date": "2026-12-16T09:18:03.733Z",
+  "date": "2026-12-17T01:33:46.609Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 24081,
+   "credits_utilises": 26230,
    "credits_mois": 37472,
-   "credits_restants": 13391,
+   "credits_restants": 11242,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
@@ -5275,5 +5280,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-16T09:18:05.085Z"
+ "maj": "2026-12-17T01:33:47.446Z"
 }
