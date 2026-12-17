@@ -5196,6 +5196,11 @@
    "date": "2026-12-17T18:25:45.607Z",
    "etiquette": "édition jour 2026-12-17",
    "usd": 1.0217
+  },
+  {
+   "date": "2026-12-17T23:47:35.383Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5474,7 +5479,7 @@
   "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete": 1.0108
  },
  "soldes": {
-  "date": "2026-12-17T18:25:45.622Z",
+  "date": "2026-12-17T23:47:35.839Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 26579,
@@ -5488,5 +5493,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-17T18:25:46.107Z"
+ "maj": "2026-12-17T23:47:36.536Z"
 }
