@@ -1,47 +1,5 @@
 [
  {
-  "date": "vendredi, 4 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène bigFigure « 23 ans de travaux » (0,2 s à 4,26 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "samedi, 5 décembre 2026",
-  "gravite": "important",
-  "type": "versus",
-  "constat": "Scène versus (« Deux regards sur le projet ») : sur l'image prélevée, la carte « Les critiques » est entièrement vide (ni titre ni points) alors que la carte « Les partisans » est remplie. Si c'est un décalage d'animation (point contre à 6,78 s), l'image reste incohérente avec la donnée."
- },
- {
-  "date": "samedi, 5 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous."
- },
- {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "avantApres",
-  "constat": "Scène avantApres : la flèche pointe vers le bas alors que le texte annonce « +33 % » et que la valeur passe de 300 à 400 francs. Le visuel contredit la donnée."
- },
- {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Photo de la scène photoRonde « Un projet pour le Parlement » : la légende affiche « Palais fédéral, Berne », mais l'image montre la vieille ville de Berne avec sa tour (cathédrale), pas le Palais fédéral. La légende est trompeuse."
- },
- {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Scène bigFigure « Qui est concerné ? » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seul l'item 1 apparaît ; les items 2 (3,64 s) et 3 (6,20 s) ne sont pas visibles à cet instant."
- },
- {
   "date": "dimanche, 6 décembre 2026",
   "gravite": "important",
   "type": "versus",
@@ -355,5 +313,46 @@
   "gravite": "important",
   "type": "recap",
   "constat": "Le sous-titre « Près de 18 millions » répète l'item 2 « Environ 18 millions économisés ». Les deux formulations diffèrent (« près de » / « environ »). Sur l'image prélevée, l'item 3 « Rattrapage promis plus tard » n'est pas encore visible."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Carte « Bourg-Saint-Pierre » : le kicker « ENVIRONNEMENT », le titre « Bourg-Saint-Pierre » et « Lac des Toules » commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900). Le sous-titre « près de Bourg-Saint-Pierre. » répète le titre."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Statement « Une météo extrême » dure 8,08 s (16,5 s à 24,58 s), au-delà de la limite de 6 s."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Frise « Un pilote, pas un parc » : les repères de la timeline commencent à x ≈ 50 et les dates/libellés à x ≈ 85, hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Statement « Un vrai potentiel » dure 7,06 s (37,68 s à 44,74 s), au-delà de la limite de 6 s."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "photoRonde",
+  "constat": "Carte « Gondo-Zwischbergen » : le kicker, le titre et le nom « Gondo » commencent à x ≈ 50, hors zone de sécurité. Le nom « Gondo » est répété en sous-titre de la carte et le libellé « Gondo » apparaît sous le titre."
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les repères, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, seul l'item 1 « Entretien trop cher » est visible ; les items "
+ },
+ {
+  "date": "jeudi, 17 décembre 2026",
+  "gravite": "important",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
  }
 ]

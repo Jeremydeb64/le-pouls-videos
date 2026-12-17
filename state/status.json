@@ -3,121 +3,11 @@
  "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
-  "controleur": "travaille",
+  "scenariste": "termine",
+  "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-13T05:14:56.320Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-13T05:14:56.324Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-13T05:16:26.925Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Quelques retouches visuelles : une photo de tableau d'alarme américain (scène 2) et une gravure de balance (scène 10) sont à remplacer, et plusieurs titres et sous-titres se répètent (scènes 3, 6, 7, 9). Peux-tu aussi vérifier que les items 2 et 3 du récapitulatif apparaissent bien à leur moment (scènes 5 et 13) ?",
-   "t": "2026-12-13T05:17:01.417Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.76 $ (Claude + ElevenLabs).",
-   "t": "2026-12-13T05:17:02.017Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-13T05:17:02.020Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 23511 crédits restants ce mois-ci.",
-   "t": "2026-12-14T04:19:42.307Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-14T04:19:42.312Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "242 articles lus, je regroupe par sujet.",
-   "t": "2026-12-14T04:19:50.290Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Rhône : l'Etat manque de moyens pour entretenir les digues ». Un sujet de sécurité concret pour tout le Valais, publié hier, avec une question simple : qui entretient les digues et qui paie le risque d'inondation ?",
-   "t": "2026-12-14T04:20:10.285Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Valais.",
-   "t": "2026-12-14T04:20:10.291Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-14T04:21:36.846Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux passages ne sont pas sourcés : le retard de Rhône 3 présenté comme cause, et la phrase sur la digue qui céderait « très vite », attribuée au chef du service. Source-les avec un passage précis de l'article, ou retire-les. Passe aussi le statement « Une digue qui cède » au conditionnel. Corrige l'item « Entretien plus assuré », qui dit l'inverse du texte. Raccourcis le statement d'ouverture (plus de 6 s) et mets « Fully » comme titre de la carte.",
-   "t": "2026-12-14T04:22:20.681Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-14T04:22:20.684Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-14T04:23:33.598Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Corrections bloquantes et importantes vérifiées : elles sont faites (chaîne Rhône 3 sourcée dans faits, digue au conditionnel attribuée au chef du service, exemples de tâches sourcés, kicker neutre, carte « Fully », thème green partout). Il reste deux points mineurs non bloquants (durée de la scène statement, formulation des labels de stats).",
-   "t": "2026-12-14T04:23:46.450Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-14T04:23:46.452Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 7 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-14T04:24:11.579Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-14T04:24:11.895Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-14T04:24:12.652Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Tournasol7 / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-14T04:24:13.007Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-14T04:24:13.012Z"
-  },
   {
    "agent": "controleur",
    "texte": "Je regarde les images clés de la vidéo.",
@@ -407,120 +297,120 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-12-17T13:08:58.107Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 11242 crédits restants ce mois-ci.",
+   "t": "2026-12-17T18:18:34.623Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-17T18:18:34.625Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "255 articles lus, je regroupe par sujet.",
+   "t": "2026-12-17T18:18:43.245Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Lac des Toules : le solaire flottant s'arrête ». Une installation unique au monde s'arrête, et on peut dire simplement pourquoi : l'entretien coûte trop cher. Deux médias concordent, et la suspension du projet Gondosolar donne une suite concrète.",
+   "t": "2026-12-17T18:18:59.731Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-17T18:18:59.736Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-17T18:21:46.140Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits OK : tous les chiffres, dates et noms sont retrouvés dans les sources, y compris les 1810 m, 2019, 2024-2028, les exigences de sécurité et le rapport de novembre 2024. Sujet non sensible, pas de votation. À corriger : 1) la frise (scène 5) a des libellés qui ne collent pas à la voix et un ordre non chronologique : « Pilote arrêté » est calé sur « Il n'a pas pu se faire ». 2) La légende « Neige, glace et vents violents » est inventée : reste sur « conditions météo extrêmes ». 3) Attribue à Romande Energie la conclusion « la météo fait grimper la facture ». 4) Mets le jugement du Tribunal cantonal au passé ou « récemment » : il date de vendredi dernier. 5) Mineur : ajoute un titre à la carte Gondo et nuance « Un avenir possible ».",
+   "t": "2026-12-17T18:22:26.696Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-17T18:22:26.700Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-17T18:23:35.146Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites. Il reste une remarque mineure sur le libellé de la frise, facultative.",
+   "t": "2026-12-17T18:23:44.593Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-17T18:23:44.595Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 16 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-17T18:24:13.124Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-17T18:24:13.976Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-17T18:24:14.185Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-17T18:24:14.384Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Paebi / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-17T18:24:15.150Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-17T18:24:15.348Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-17T18:24:15.351Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-17T18:25:18.969Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Phase visuel : rien de bloquant, mais à corriger. Décale les textes et la frise dans la zone TikTok (x 100 à 900) sur les scènes carte, frise, recap et écran de fin. Raccourcis les deux statements « Une météo extrême » (8 s) et « Un vrai potentiel » (7 s) à 6 s maximum. Ajoute les sous-titres sur la scène recap et vérifie que les trois items sont visibles en même temps à la fin de la scène.",
+   "t": "2026-12-17T18:25:45.596Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.02 $ (Claude + ElevenLabs).",
+   "t": "2026-12-17T18:25:46.111Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-17T18:25:46.118Z"
   }
  ],
- "maj": "2026-12-17T13:08:58.107Z",
+ "maj": "2026-12-17T18:26:02.597Z",
  "episodes": [
-  {
-   "id": "2026-11-29-jour-votations-du-29-novembre-le-bilan",
-   "titre": "Votations du 29 novembre : le bilan",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "La voix dit « Les feux d'artifice bruyants seront interdits aux particuliers ». Le fait sourcé dit que l'initiative « vise à interdire » la vente et l'utilisation des pièces bruyantes, avec exceptions. La formulation au futur certain est un peu plus forte que la source.",
-     "correction_demandee": "Optionnel : « Les feux d'artifice bruyants seront limités pour les particuliers » ou « L'initiative vise à interdire les feux d'artifice bruyants aux particuliers »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "Le droit de veto du Conseil fédéral sur la réexportation n'est pas mentionné dans la voix. La photo du Piranha est illustrative et non trompeuse.",
-     "correction_demandee": "Optionnel : ajouter « sous conditions » à la phrase sur les pays partenaires."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 12,
-     "constat": "Les résultats valaisans (salaire minimum refusé, aéroport accepté) reposent sur des chiffres provisoires. Le lien Le Temps pointe vers une page en direct difficile à vérifier. Le fait sur l'aéroport vient de Le Matin.",
-     "correction_demandee": "Recontrôler les résultats sur une source officielle (État du Valais) ou une seconde source juste avant la publication à 17 h 30, et garder « provisoires » dans la voix."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Scène photoRonde « Matériel de guerre » (28,38 s à 37,62 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier la couverture sous-titres sur toute la durée de la scène et ajouter le sous-titre manquant."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Scène statement « En 2014 : plus de 80 % de non » : le « % » est détaché du « 80 » et passe seul en début de troisième ligne.",
-     "correction_demandee": "Garder « 80 % » sur la même ligne (espace insécable), par exemple « EN 2014 : / PLUS DE 80 % / DE NON »."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Titre « HAUSSE DE TVA: / NON » : « NON » reste seul sur la deuxième ligne (mot orphelin en fin de titre).",
-     "correction_demandee": "Reformuler ou recadrer le titre pour éviter le mot seul sur la dernière ligne, par exemple « Hausse de TVA : non » sur deux lignes équilibrées."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Titre « MATÉRIEL DE GUERRE: / OUI » : « OUI » reste seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Équilibrer les lignes du titre (par exemple « Matériel de guerre : oui » avec retour à la ligne avant « de guerre »)."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Titre « FEUX D'ARTIFICE: / OUI » : « OUI » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Équilibrer les lignes du titre ou raccourcir pour tenir sur une ligne."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Pastille « INITIATIVE DU CENTRE, PROJECTION SSR » : « SSR » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Raccourcir la pastille (par exemple « Initiative du Centre, sondage SSR ») ou l'élargir pour tenir sur une ligne."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Pastille « SALAIRE MINIMUM: NON, DE JUSTESSE » : « JUSTESSE » seul sur la deuxième ligne (mot orphelin).",
-     "correction_demandee": "Raccourcir la pastille (par exemple « Salaire minimum : non de justesse ») pour tenir sur une ligne ou équilibrer les deux lignes."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Pastille « VOTATIONS DU 29 NOVEMBRE » répétée par la date « 29 NOVEMBRE 2026 » juste en dessous : redondance visible.",
-     "correction_demandee": "Remplacer la pastille par une formulation différente (par exemple « Votation fédérale ») ou supprimer la répétition."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Deux-points collés au mot (« TVA: », « GUERRE: », « ARTIFICE: », « MARIÉS: », « SION: ») alors que la scène statement utilise « 2014 : » avec espace : typographie incohérente.",
-     "correction_demandee": "Harmoniser la typographie des deux-points dans toutes les scènes (espace avant le deux-points, comme « 2014 : »)."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 12,
-     "constat": "Sur l'image prélevée du récapitulatif, seuls les items 1 et 2 sont visibles ; l'item 3 « Valais: salaire non, aéroport oui » (prévu à 5,7 s) n'apparaît pas.",
-     "correction_demandee": "Vérifier sur une image postérieure à 5,7 s que l'item 3 est bien affiché."
-    }
-   ],
-   "description_tiktok": "Deux oui, deux non : le bilan des votations du 29 novembre, et ce que ça change pour toi. Chiffres : projections SSR, résultats valaisans provisoires.\nSources : RTS, Le Temps, Le Matin\n#Votations #Suisse #Valais #AVS #FeuxDArtifice",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "Non au financement de la 13e rente AVS par la TVA et oui à la loi sur le matériel de guerre, selon la deuxième projection SSR",
-     "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
-    },
-    {
-     "media": "Le Temps",
-     "titre": "En direct : les votations fédérales et élections",
-     "url": "https://www.letemps.ch/suisse/en-direct-les-votations-federales-et-elections-resultats-et-analyses"
-    },
-    {
-     "media": "Le Matin",
-     "titre": "Valais : le salaire minimum serait rejeté, mais de peu",
-     "url": "https://www.lematin.ch/story/valais-le-salaire-minimum-serait-rejete-mais-de-peu-103675651"
-    }
-   ],
-   "mp4": "out/votations-du-29-novembre-ce-qui-passe-et-ce-qui-to/2026-11-29-jour-votations-du-29-novembre-le-bilan.mp4",
-   "etat": "a_valider",
-   "cout_usd": 1.0966,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-29-jour-votations-du-29-novembre-le-bilan/LePouls_2026-11-29-jour-votations-du-29-novembre-le-bilan.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1JX_WG5jvDsWca_Xibpa3_HlrDWIxWPYW",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/28"
-  },
   {
    "id": "2026-11-30-jour-13e-rente-avs-le-non-a-la-tva-et-maintenant",
    "titre": "13e rente AVS : le non à la TVA, et maintenant ?",
@@ -2064,6 +1954,97 @@
      "correction_demandee": "Facultatif : dans la recap, dire « un retour espéré en 2028-2029 » sans répéter la date dans la voix."
     }
    ]
+  },
+  {
+   "id": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "titre": "Lac des Toules : le solaire flottant s'arrête",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "Le libellé « Extension prévue » de la frise (2024 à 2028) ne dit pas que ce grand parc est abandonné, alors que la scène 9 et la voix le disent.",
+     "correction_demandee": "Remplacer « Extension prévue » par « Grand parc prévu » pour rester fidèle à la voix, sans changer le reste."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Carte « Bourg-Saint-Pierre » : le kicker « ENVIRONNEMENT », le titre « Bourg-Saint-Pierre » et « Lac des Toules » commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900). Le sous-titre « près de Bourg-Saint-Pierre. » répète le titre.",
+     "correction_demandee": "Décaler les éléments de texte à gauche dans x ≥ 100 (ou recentrer la colonne), et raccourcir ou reformuler le sous-titre pour ne pas répéter le titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Statement « Une météo extrême » dure 8,08 s (16,5 s à 24,58 s), au-delà de la limite de 6 s.",
+     "correction_demandee": "Découper en deux scènes ou ajouter une image pour ramener la durée à 6 s maximum."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Frise « Un pilote, pas un parc » : les repères de la timeline commencent à x ≈ 50 et les dates/libellés à x ≈ 85, hors zone de sécurité.",
+     "correction_demandee": "Décaler la frise dans x = 100 à 900 pour tous les éléments (repères, dates, libellés)."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Statement « Un vrai potentiel » dure 7,06 s (37,68 s à 44,74 s), au-delà de la limite de 6 s.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum ou la scinder en deux scènes."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Carte « Gondo-Zwischbergen » : le kicker, le titre et le nom « Gondo » commencent à x ≈ 50, hors zone de sécurité. Le nom « Gondo » est répété en sous-titre de la carte et le libellé « Gondo » apparaît sous le titre.",
+     "correction_demandee": "Replacer les textes dans x = 100 à 900. Vérifier la redondance « Gondo » avec le sous-titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les repères, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, seul l'item 1 « Entretien trop cher » est visible ; les items 2 (3,78 s) et 3 (6,18 s) ne sont pas encore apparus à cet instant.",
+     "correction_demandee": "Ajouter les sous-titres sur toute la scène, décaler les éléments dans x = 100 à 900, et vérifier sur une image située après 6,2 s que les trois items sont visibles en même temps."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Décaler l'ensemble du bloc dans x = 100 à 900."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Photo d'ouverture « FIN D'UN PILOTE » : sur l'image prélevée en début de scène, le titre est encore en cours d'animation et partiellement coupé par le bas.",
+     "correction_demandee": "Vérifier sur une image après l'animation d'entrée que le titre est entièrement visible et lisible."
+    }
+   ],
+   "description_tiktok": "La première installation solaire flottante en montagne s'arrête au lac des Toules : selon Romande Energie, l'entretien coûte trop cher. Et en Haut-Valais, Gondosolar est freiné par la justice.\nSources : Le Nouvelliste, Blick, ATS\n#Valais #LacDesToules #Solaire #Energie #Gondosolar",
+   "sources": [
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Parc solaire flottant sur le lac des Toules: la première mondiale s'arrête, trop coûteuse à entretenir",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNd3ltM2tUWEVyYUM4ZHBCSFBtQ3JsM1NCZTJuYWFGcTJIZG1BenJ4WnF0N3FCLXQ3dm8yaUlkaDZCX18ySXg1d3lrRk5sUzFWWDNORFJ1LUhnRHBmaWJyd2VPM0g3MnVsNmJHX3kzWXh0VnN5UUpMTGJHbHltUG8xajZpc0huR0tqYmFJcFJXY0NoVXYyYUJTQm5MS1RqbmVxVm5YakF1c0k0TWNTQktHaXpqWUxPUmlDVU1vYTN1Z3R4bklFZ3RGNjVSZ21LdFczTy1yOUJFNDI3ZzFMQ0tDQzlkTk0zR3RMS0lqaWpOaHJOTV9yNW1Idjk3TjVic2Q5NUJ4alJveXk0Q0NqcDZ0T3ZhdGN4Uzl6eGJrRVc1Tzg3WHdwQmcw?oc=5"
+    },
+    {
+     "media": "Blick",
+     "titre": "Au lac des Toules, le solaire flottant victime de ses coûts",
+     "url": "https://www.blick.ch/fr/suisse/romande/valais-au-lac-des-toules-le-solaire-flottant-victime-de-ses-couts/629lbsz"
+    },
+    {
+     "media": "ATS",
+     "titre": "Parc solaire flottant: fin du projet-pilote du lac des Toules",
+     "url": "https://www.lfm.ch/actualite/suisse/parc-solaire-flottant-fin-du-projet-pilote-du-lac-des-toules/"
+    },
+    {
+     "media": "ATS",
+     "titre": "Parc solaire Gondosolar: succès pour Helvetia Nostra",
+     "url": "https://ee-news.ch/a/parc-solaire-gondosolar-succes-pour-helvetia-nostra"
+    }
+   ],
+   "mp4": "out/lac-des-toules-le-solaire-flottant-s-arrete/2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete.mp4",
+   "etat": "a_valider",
+   "cout_usd": 1.0108,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete/LePouls_2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1CCmXAJ-r6Sivd0GVgDpqWFm-lFxFxiPD",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/45"
   }
  ]
 }

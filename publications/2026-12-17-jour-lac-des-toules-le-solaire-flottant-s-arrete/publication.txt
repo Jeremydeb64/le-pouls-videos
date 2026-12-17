@@ -1,0 +1,31 @@
+LE POULS
+Lac des Toules : le solaire flottant s'arrête
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+La première installation solaire flottante en montagne s'arrête au lac des Toules : selon Romande Energie, l'entretien coûte trop cher. Et en Haut-Valais, Gondosolar est freiné par la justice.
+Sources : Le Nouvelliste, Blick, ATS
+#Valais #LacDesToules #Solaire #Energie #Gondosolar
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Parc solaire flottant sur le lac des Toules: la première mondiale s'arrête, trop coûteuse à entretenir (https://news.google.com/rss/articles/CBMipwJBVV95cUxNd3ltM2tUWEVyYUM4ZHBCSFBtQ3JsM1NCZTJuYWFGcTJIZG1BenJ4WnF0N3FCLXQ3dm8yaUlkaDZCX18ySXg1d3lrRk5sUzFWWDNORFJ1LUhnRHBmaWJyd2VPM0g3MnVsNmJHX3kzWXh0VnN5UUpMTGJHbHltUG8xajZpc0huR0tqYmFJcFJXY0NoVXYyYUJTQm5MS1RqbmVxVm5YakF1c0k0TWNTQktHaXpqWUxPUmlDVU1vYTN1Z3R4bklFZ3RGNjVSZ21LdFczTy1yOUJFNDI3ZzFMQ0tDQzlkTk0zR3RMS0lqaWpOaHJOTV9yNW1Idjk3TjVic2Q5NUJ4alJveXk0Q0NqcDZ0T3ZhdGN4Uzl6eGJrRVc1Tzg3WHdwQmcw?oc=5)
+- Blick : Au lac des Toules, le solaire flottant victime de ses coûts (https://www.blick.ch/fr/suisse/romande/valais-au-lac-des-toules-le-solaire-flottant-victime-de-ses-couts/629lbsz)
+- ATS : Parc solaire flottant: fin du projet-pilote du lac des Toules (https://www.lfm.ch/actualite/suisse/parc-solaire-flottant-fin-du-projet-pilote-du-lac-des-toules/)
+- ATS : Parc solaire Gondosolar: succès pour Helvetia Nostra (https://ee-news.ch/a/parc-solaire-gondosolar-succes-pour-helvetia-nostra)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 2) : Le libellé « Extension prévue » de la frise (2024 à 2028) ne dit pas que ce grand parc est abandonné, alors que la scène 9 et la voix le disent.
+- important (scène 2) : Carte « Bourg-Saint-Pierre » : le kicker « ENVIRONNEMENT », le titre « Bourg-Saint-Pierre » et « Lac des Toules » commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900). Le sous-titre « près de Bourg-Saint-Pierre. » répète le titre.
+- important (scène 4) : Statement « Une météo extrême » dure 8,08 s (16,5 s à 24,58 s), au-delà de la limite de 6 s.
+- important (scène 5) : Frise « Un pilote, pas un parc » : les repères de la timeline commencent à x ≈ 50 et les dates/libellés à x ≈ 85, hors zone de sécurité.
+- important (scène 6) : Statement « Un vrai potentiel » dure 7,06 s (37,68 s à 44,74 s), au-delà de la limite de 6 s.
+- important (scène 7) : Carte « Gondo-Zwischbergen » : le kicker, le titre et le nom « Gondo » commencent à x ≈ 50, hors zone de sécurité. Le nom « Gondo » est répété en sous-titre de la carte et le libellé « Gondo » apparaît sous le titre.
+- important (scène 11) : Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les repères, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, seul l'item 1 « Entretien trop cher » est visible ; les items 2 (3,78 s) et 3 (6,18 s) ne sont pas encore apparus à cet instant.
+- important (scène 12) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.
+- mineur (scène 1) : Photo d'ouverture « FIN D'UN PILOTE » : sur l'image prélevée en début de scène, le titre est encore en cours d'animation et partiellement coupé par le bas.

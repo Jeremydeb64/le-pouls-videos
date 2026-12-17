@@ -4619,6 +4619,116 @@
    "unite": "tokens",
    "usd": 0.0032,
    "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:18:59.730Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 93906,
+   "unite": "tokens",
+   "usd": 0.0109,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:21:46.138Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 115892,
+   "unite": "tokens",
+   "usd": 0.4313,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:21:46.138Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 4,
+   "unite": "recherches",
+   "usd": 0.04,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:22:26.696Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 84247,
+   "unite": "tokens",
+   "usd": 0.2137,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:22:26.696Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:23:35.144Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 70776,
+   "unite": "tokens",
+   "usd": 0.2376,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:23:35.144Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:23:44.592Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14626,
+   "unite": "tokens",
+   "usd": 0.0023,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:24:10.083Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 337,
+   "unite": "crédits",
+   "usd": 0.027,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:24:13.118Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 77,
+   "unite": "secondes",
+   "usd": 0.0047,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T18:25:45.595Z",
+   "contexte": "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20818,
+   "unite": "tokens",
+   "usd": 0.0042,
+   "execution": "édition jour 2026-12-17"
   }
  ],
  "executions": [
@@ -5081,6 +5191,11 @@
    "date": "2026-12-17T13:08:57.409Z",
    "etiquette": "édition jour 2026-12-17",
    "usd": 0.6047
+  },
+  {
+   "date": "2026-12-17T18:25:45.607Z",
+   "etiquette": "édition jour 2026-12-17",
+   "usd": 1.0217
   }
  ],
  "par_jour": {
@@ -5289,10 +5404,10 @@
    "total": 0.7433
   },
   "2026-12-17": {
-   "anthropic": 0.6047,
-   "elevenlabs": 0,
+   "anthropic": 1.5947,
+   "elevenlabs": 0.0317,
    "higgsfield": 0,
-   "total": 0.6047
+   "total": 1.6264
   }
  },
  "par_mois": {
@@ -5303,10 +5418,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 13.0197,
-   "elevenlabs": 0.5287,
+   "anthropic": 14.0097,
+   "elevenlabs": 0.5604,
    "higgsfield": 0,
-   "total": 13.5484
+   "total": 14.5701
   }
  },
  "par_video": {
@@ -5355,22 +5470,23 @@
   "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942,
   "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619,
   "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732,
-  "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver": 0.5933
+  "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver": 0.5933,
+  "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete": 1.0108
  },
  "soldes": {
-  "date": "2026-12-17T13:08:57.445Z",
+  "date": "2026-12-17T18:25:45.622Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 26230,
+   "credits_utilises": 26579,
    "credits_mois": 37472,
-   "credits_restants": 11242,
+   "credits_restants": 10893,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -16.5586,
+   "credit_estime_restant_usd": -17.5486,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-17T13:08:58.095Z"
+ "maj": "2026-12-17T18:25:46.107Z"
 }
