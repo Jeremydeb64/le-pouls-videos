@@ -3,76 +3,11 @@
  "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
-  "controleur": "termine",
+  "scenariste": "travaille",
+  "controleur": "travaille",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "controleur",
-   "texte": "Sujet sensible : attribue clairement au rapport commandé par le canton l'idée que la pratique respectait la loi. Ajoute une phrase de nuance (avis contesté, enquête en cours) et reformule le titre « Pas de reproche ». Cale la frise : « Novembre 2025 » est dit aux segments 20-21, pas 26. Raccours la scène statement (segments 11-15). Ajoute à `faits` le drame de Crans-Montana, les communes responsables et le Département de la sécurité. Ajoute Blick aux sources. Prends une photo plus neutre que le camion de pompiers et adoucis le ton de l'intro de Lucie.",
-   "t": "2026-12-13T05:12:47.570Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-13T05:12:47.573Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-13T05:14:09.675Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites, la vidéo peut passer. Deux retouches mineures facultatives : compléter la liste des faits (Crans-Montana, Ganzer et son département, swissinfo dans les sources) et attribuer la recommandation dans le titre.",
-   "t": "2026-12-13T05:14:29.559Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-13T05:14:29.561Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 5 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-13T05:14:51.736Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : MarylandGeoffrey / Wikimedia Commons, CC0.",
-   "t": "2026-12-13T05:14:52.475Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-13T05:14:53.067Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : EpsilonEridani / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-13T05:14:53.617Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Yves André The original uploader was Unine at French Wikiped / Wikimedia Commons, Public domain.",
-   "t": "2026-12-13T05:14:54.542Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Nikolai Bulykin / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-13T05:14:54.937Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Pearson Scott Foresman / Wikimedia Commons, Public domain.",
-   "t": "2026-12-13T05:14:55.368Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Roman Eisele / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-13T05:14:55.817Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
@@ -407,101 +342,75 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-16T06:34:04.127Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 11242 crédits restants ce mois-ci.",
+   "t": "2026-12-17T13:05:03.555Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-17T13:05:03.561Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "235 articles lus, je regroupe par sujet.",
+   "t": "2026-12-17T13:05:11.989Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Gorges du Trient : un crédit validé pour les sauver ». Un site naturel valaisan fermé va rouvrir grâce à un crédit précis, et trois médias concordent sur le fait.",
+   "t": "2026-12-17T13:05:31.697Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du 24 Heures.",
+   "t": "2026-12-17T13:05:31.703Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-17T13:06:58.298Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits sont bons : 1,35 million, vote unanime mercredi 16 décembre, travaux en 2027-2028, réouverture envisagée en 2028-2029. Quelques corrections à faire. 1) Scène 9 : le Pont du Gueuroz n'est pas dans les sources et n'a rien à voir avec le projet. Remplace-le par une photo des gorges ou de Vernayaz. 2) Scène 6 : la légende « Ouvertes depuis 1860 » est sous « passerelles neuves ». Précise que ce sont les gorges qui datent de 1860 et que les passerelles datent de 1981. 3) Les scènes 2, 3 et 4 répètent le titre dans le sous-titre (« Gorges du Trient », « Vernayaz »). Varie les titres et la légende de la scène 4, qui ne doit pas laisser croire que la photo montre l'assemblée. 4) Trop de dates dans la voix : enlève 1860 ou 1981, ou « plus de 160 ans ». 5) Statement « Pas de balade avant 2028 » : parle plutôt d'une réouverture « espérée ».",
+   "t": "2026-12-17T13:07:38.221Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-17T13:07:38.225Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-17T13:08:38.783Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Vérifications faites : titre « Un site historique » (plus de répétition du nom), légende 1860 retirée, carte titrée « Bas-Valais », légende de la photo du vote neutre, « Pas de balade avant 2028 au mieux », facture finale dite dans la voix, scène photo recadrée sur « Gorges du Trient ». Il reste un bloquant : le libellé de la recap « Passerelles neuves » affirme un fait qui n'a pas encore eu lieu. Remplace-le par « Passerelles à renouveler » et la vidéo peut repasser en OK. La correction est simple, donc une validation humaine rapide suffit.",
+   "t": "2026-12-17T13:08:57.403Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je bloque ce sujet, il ne part pas au montage.",
+   "t": "2026-12-17T13:08:57.405Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.60 $ (Claude + ElevenLabs).",
+   "t": "2026-12-17T13:08:58.100Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-12-17T13:08:58.107Z"
   }
  ],
- "maj": "2026-12-16T06:34:20.199Z",
+ "maj": "2026-12-17T13:08:58.107Z",
  "episodes": [
-  {
-   "id": "2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027",
-   "titre": "Monthey : se garer coûtera plus cher dès 2027",
-   "edition": "jour",
-   "decision": "BLOQUE",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "La valeur reste `1.5` dans les props de l'avantApres. La correction demandait un affichage « 1,50 » avec virgule. Le segment dit bien « 1,50 franc », mais le rendu de la valeur n'est pas encore vérifiable.",
-     "correction_demandee": "Vérifier au rendu que le grand libellé affiche « 1,50 » avec la virgule, et que l'unité « CHF par heure » ne met pas « francs » au pluriel."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 12,
-     "constat": "La ligne « Sources : Rhône FM, Watson, Radio Chablais, La Télé » peut laisser un mot orphelin en fin de ligne selon la largeur du cadre.",
-     "correction_demandee": "Vérifier au rendu qu'aucun mot n'est seul sur la deuxième ligne."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La photo « Monthey parking » peut montrer une enseigne ou un panneau de parking. C'est mineur et non bloquant pour un sujet sur le stationnement.",
-     "correction_demandee": "Au choix de Jérémy : vérifier que la photo retenue est neutre et lisible."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 7,
-     "constat": "La scène barres affiche « 1 h » pour « Dès 2027 » alors que la donnée est 2 et que le sous-titre dit « à 2 heures ». La barre orange couvre environ 41 % de la largeur, alors que 2 h sur un max de 3 h devraient donner environ 67 %.",
-     "correction_demandee": "Afficher « 2 h » et régler la largeur de la barre « Dès 2027 » à 2/3 de la barre « Aujourd'hui »."
-    },
-    {
-     "gravite": "bloquant",
-     "scene": 5,
-     "constat": "La scène avant/après affiche une flèche vers le bas (↓) avec « +33 % ». La donnée indique fleche « haut » et sens « hausse » : la visuel montre une baisse alors que le texte annonce une hausse.",
-     "correction_demandee": "Remplacer la flèche ↓ par une flèche ↑ pour que le visuel corresponde à la hausse de 1,5 à 2 CHF."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le titre « 50 CENTIMES / DE PLUS PAR / HEURE » laisse « HEURE » seul sur la dernière ligne (mot orphelin en fin de titre).",
-     "correction_demandee": "Reformuler ou recouper le titre pour éviter le mot seul, par exemple « DE PLUS / PAR HEURE » sur deux lignes."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le titre « ET LA DURÉE / CHANGE / AUSSI » laisse « AUSSI » seul sur la troisième ligne (mot orphelin).",
-     "correction_demandee": "Réorganiser les lignes du titre (par exemple « ET LA DURÉE CHANGE / AUSSI ») pour éviter le mot seul."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "Le sous-titre « l'heure passe de 1,50 franc » laisse « franc » seul sur la deuxième ligne. L'espacement de « CHF par heure » dans les cartes est très serré.",
-     "correction_demandee": "Raccourcir le sous-titre sur une ligne ou accepter le retour ; vérifier l'espacement des libellés « CHF par heure »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 11,
-     "constat": "L'image prélevée du récapitulatif ne montre que l'item 1. Les items 2 (à 5,8 s) et 3 (à 9,1 s) ne sont pas vérifiables sur cette image.",
-     "correction_demandee": "Vérifier sur une image prélevée après 9,1 s que les trois items sont visibles et que le sous-titre correspond à la voix."
-    }
-   ],
-   "description_tiktok": "À Monthey, l'heure de parking augmente de 50 centimes dans la plupart des parkings dès le 1er janvier 2027. Ce qui change pour toi.\nSources : Rhône FM, Watson, Radio Chablais, La Télé\n#Valais #Monthey #Stationnement #Chablais",
-   "sources": [
-    {
-     "media": "Rhône FM",
-     "titre": "Monthey : de nouveaux tarifs de stationnement dès 2027",
-     "url": "https://www.rhonefm.ch/suisse/monthey--de-nouveaux-tarifs-de-stationnement-des-2027-1882097"
-    },
-    {
-     "media": "Watson",
-     "titre": "Se garer à Monthey coûtera plus cher dès 2027",
-     "url": "https://www.watson.ch/fr/suisse/valais/299872761-se-garer-a-monthey-coutera-plus-cher-des-2027"
-    },
-    {
-     "media": "Radio Chablais",
-     "titre": "Se garer à Monthey coûtera plus cher dès janvier",
-     "url": "https://radiochablais.ch/infos/103279-se-garer-a-monthey-coutera-plus-cher-des-janvier-ou-les-tarifs-vont-ils-le-plus-grimper"
-    },
-    {
-     "media": "La Télé",
-     "titre": "Monthey : hausse de 50 centimes des tarifs de stationnement en 2027",
-     "url": "https://latele.ch/articles/monthey-vs-de-nouveaux-tarifs-de-stationnement-des-2027"
-    }
-   ],
-   "mp4": "out/monthey-le-stationnement-plus-cher-des-2027/2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp4",
-   "etat": "bloque",
-   "cout_usd": 0.7389,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027/LePouls_2026-11-28-jour-monthey-se-garer-coutera-plus-cher-des-2027.mp4",
-   "lien_drive": null,
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/27"
-  },
   {
    "id": "2026-11-29-jour-votations-du-29-novembre-le-bilan",
    "titre": "Votations du 29 novembre : le bilan",
@@ -2130,6 +2039,31 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn/LePouls_2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/19YyVjT1WOmocrAtdVtetbs5fUsm57_RO",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/44"
+  },
+  {
+   "id": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "titre": "Gorges du Trient : un crédit validé pour les sauver",
+   "etat": "bloque",
+   "problemes": [
+    {
+     "gravite": "bloquant",
+     "scene": 11,
+     "constat": "La recap affiche « Passerelles neuves » (item 2), alors que la voix dit « des passerelles à renouveler » et que les sources indiquent que le crédit sert à les renouveler. Le spectateur peut croire que les travaux sont terminés. C'est un fait inexact à l'écran.",
+     "correction_demandee": "Remplace le libellé de l'item 2 par « Passerelles à renouveler ». Le retour au Scénariste ayant déjà eu lieu, la correction est trivial mais doit être faite avant publication."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 6,
+     "constat": "La scène « Un lieu de vie » (seg 32) démarre sur « Et la facture finale… » alors que « un espace de rencontre » est aux segments 34-35. Le visuel arrive avant le texte qu'il illustre.",
+     "correction_demandee": "Décale le `from` de la photo sur le segment 34."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "Les dates 2028 et 2029 restent citées trois fois dans la voix (segments 28-29 et 41-42), avec la frise qui les répète aussi. C'est encore beaucoup de dates, même si la correction « 1860 / 1981 » est bien faite.",
+     "correction_demandee": "Facultatif : dans la recap, dire « un retour espéré en 2028-2029 » sans répéter la date dans la voix."
+    }
+   ]
   }
  ]
 }

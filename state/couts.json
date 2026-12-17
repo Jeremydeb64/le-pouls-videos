@@ -4539,6 +4539,86 @@
    "unite": "tokens",
    "usd": 0.0049,
    "execution": "édition jour 2026-12-16"
+  },
+  {
+   "date": "2026-12-17T13:05:31.695Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 96337,
+   "unite": "tokens",
+   "usd": 0.0114,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:06:58.295Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 57714,
+   "unite": "tokens",
+   "usd": 0.2319,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:06:58.295Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:07:38.219Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 37122,
+   "unite": "tokens",
+   "usd": 0.1181,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:07:38.219Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:08:38.781Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 59689,
+   "unite": "tokens",
+   "usd": 0.2001,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:08:38.781Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-17"
+  },
+  {
+   "date": "2026-12-17T13:08:57.402Z",
+   "contexte": "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15562,
+   "unite": "tokens",
+   "usd": 0.0032,
+   "execution": "édition jour 2026-12-17"
   }
  ],
  "executions": [
@@ -4996,6 +5076,11 @@
    "date": "2026-12-17T01:33:46.066Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-17T13:08:57.409Z",
+   "etiquette": "édition jour 2026-12-17",
+   "usd": 0.6047
   }
  ],
  "par_jour": {
@@ -5202,6 +5287,12 @@
    "elevenlabs": 0.0259,
    "higgsfield": 0,
    "total": 0.7433
+  },
+  "2026-12-17": {
+   "anthropic": 0.6047,
+   "elevenlabs": 0,
+   "higgsfield": 0,
+   "total": 0.6047
   }
  },
  "par_mois": {
@@ -5212,10 +5303,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 12.415,
+   "anthropic": 13.0197,
    "elevenlabs": 0.5287,
    "higgsfield": 0,
-   "total": 12.9437
+   "total": 13.5484
   }
  },
  "par_video": {
@@ -5263,10 +5354,11 @@
   "2026-12-13-jour-securite-incendie-le-canton-doit-mieux-surveiller-": 0.7507,
   "2026-12-14-jour-rhone-l-etat-manque-de-moyens-pour-entretenir-les-": 0.6942,
   "2026-12-15-jour-loup-le-valais-veut-tirer-une-partie-de-la-meute-d": 0.7619,
-  "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732
+  "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732,
+  "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver": 0.5933
  },
  "soldes": {
-  "date": "2026-12-17T01:33:46.609Z",
+  "date": "2026-12-17T13:08:57.445Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 26230,
@@ -5275,10 +5367,10 @@
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -15.9539,
+   "credit_estime_restant_usd": -16.5586,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-17T01:33:47.446Z"
+ "maj": "2026-12-17T13:08:58.095Z"
 }
