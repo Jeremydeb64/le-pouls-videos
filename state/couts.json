@@ -5306,6 +5306,11 @@
    "date": "2026-12-18T13:10:04.212Z",
    "etiquette": "édition jour 2026-12-18",
    "usd": 0.5511
+  },
+  {
+   "date": "2026-12-18T23:50:07.865Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5591,12 +5596,12 @@
   "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541
  },
  "soldes": {
-  "date": "2026-12-18T13:10:04.231Z",
+  "date": "2026-12-18T23:50:07.921Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 26822,
+   "credits_utilises": 27574,
    "credits_mois": 37472,
-   "credits_restants": 10650,
+   "credits_restants": 9898,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
@@ -5605,5 +5610,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-18T13:10:05.050Z"
+ "maj": "2026-12-18T23:50:08.518Z"
 }
