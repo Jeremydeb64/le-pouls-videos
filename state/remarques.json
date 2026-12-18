@@ -1,17 +1,5 @@
 [
  {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "versus",
-  "constat": "Scène versus « Deux regards sur le projet » : sur l'image prélevée, la carte « Les critiques / PS Suisse » est entièrement vide alors que la carte « Conseil fédéral » est remplie. Si c'est un décalage d'animation (point contre à 5 s), l'image reste incohérente avec la donnée."
- },
- {
-  "date": "dimanche, 6 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé."
- },
- {
   "date": "lundi, 7 décembre 2026",
   "gravite": "important",
   "type": "statement",
@@ -354,5 +342,17 @@
   "date": "jeudi, 17 décembre 2026",
   "gravite": "important",
   "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "vendredi, 18 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Carte « Blatten » : le sous-titre « une grande partie de Blatten. » répète le titre « Blatten »."
+ },
+ {
+  "date": "vendredi, 18 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Scène recap « À retenir » : le sous-titre « 65 % » répète l'item 2 « 65 % des coûts non couverts ». Sur l'image prélevée, l'item 3 « 1500 francs par habitant » n'est pas encore visible."
  }
 ]

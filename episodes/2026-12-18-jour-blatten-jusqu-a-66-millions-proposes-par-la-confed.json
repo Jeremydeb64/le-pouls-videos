@@ -1,0 +1,404 @@
+{
+ "id": "2026-12-18-jour-blatten-jusqu-a-66-millions-proposes-par-la-confed",
+ "rubrique": "VALAIS",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-18-jour-blatten-jusqu-a-66-millions-proposes-par-la-confed.mp3",
+ "duration": 59.42,
+ "captions": [
+  [
+   0.26,
+   1.7,
+   "Jusqu'à 66 millions"
+  ],
+  [
+   1.74,
+   3.3,
+   "de francs proposés pour Blatten."
+  ],
+  [
+   4.12,
+   4.98,
+   "Bonjour, c'est Lucie,"
+  ],
+  [
+   5.24,
+   6.8,
+   "et aujourd'hui, Berne propose"
+  ],
+  [
+   6.84,
+   8.16,
+   "un nouveau soutien au village."
+  ],
+  [
+   8.74,
+   9.94,
+   "Le Conseil fédéral suggère"
+  ],
+  [
+   9.98,
+   12.1,
+   "une aide extraordinaire supplémentaire."
+  ],
+  [
+   12.58,
+   13.1,
+   "Le 28 mai 2025,"
+  ],
+  [
+   14.18,
+   15.36,
+   "un éboulement a enseveli"
+  ],
+  [
+   15.42,
+   16.7,
+   "une grande partie de Blatten."
+  ],
+  [
+   17.28,
+   18.14,
+   "Il reste une centaine"
+  ],
+  [
+   18.18,
+   18.94,
+   "de millions de coûts"
+  ],
+  [
+   18.98,
+   19.6,
+   "non couverts,"
+  ],
+  [
+   19.74,
+   20.76,
+   "selon les estimations."
+  ],
+  [
+   21.84,
+   22.96,
+   "Mais comment Berne arrive-t-elle"
+  ],
+  [
+   23,
+   23.6,
+   "à ce montant ?"
+  ],
+  [
+   24.4,
+   25.42,
+   "Elle prendrait en charge"
+  ],
+  [
+   25.42,
+   26.44,
+   "65 %"
+  ],
+  [
+   26.44,
+   27.3,
+   "de cette facture."
+  ],
+  [
+   27.96,
+   28.62,
+   "Le projet de loi"
+  ],
+  [
+   28.7,
+   29.92,
+   "sur les dégâts d'intempéries"
+  ],
+  [
+   29.98,
+   30.8,
+   "prévoit la moitié"
+  ],
+  [
+   30.84,
+   31.82,
+   "des coûts non couverts."
+  ],
+  [
+   32.44,
+   34.32,
+   "Pour Blatten, Berne propose plus,"
+  ],
+  [
+   34.72,
+   35.64,
+   "car le canton du Valais"
+  ],
+  [
+   35.7,
+   37.26,
+   "porte déjà une lourde charge."
+  ],
+  [
+   37.94,
+   38.54,
+   "Et la commune ?"
+  ],
+  [
+   39.14,
+   40.42,
+   "Elle garderait 1500 francs"
+  ],
+  [
+   40.46,
+   41.06,
+   "par habitant."
+  ],
+  [
+   41.56,
+   42.42,
+   "Blatten compte près"
+  ],
+  [
+   42.46,
+   43.52,
+   "de 300 habitants."
+  ],
+  [
+   44.08,
+   45.74,
+   "Pour l'instant, c'est une proposition"
+  ],
+  [
+   45.78,
+   46.78,
+   "du Conseil fédéral."
+  ],
+  [
+   47.48,
+   48.16,
+   "À retenir :"
+  ],
+  [
+   48.68,
+   50.64,
+   "jusqu'à 66 millions proposés ;"
+  ],
+  [
+   50.64,
+   52.14,
+   "65 %"
+  ],
+  [
+   52.14,
+   53.2,
+   "des coûts non couverts ;"
+  ],
+  [
+   54.2,
+   54.96,
+   "1500 francs par habitant"
+  ],
+  [
+   55,
+   55.66,
+   "pour la commune."
+  ],
+  [
+   56.4,
+   57.62,
+   "C'était Lucie, pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Aide fédérale supplémentaire",
+    "prefix": "Jusqu'à",
+    "value": 66,
+    "label": "millions proposés",
+    "at": 0.26
+   },
+   "to": 8.64
+  },
+  {
+   "type": "statement",
+   "from": 8.64,
+   "theme": "green",
+   "props": {
+    "text": "Le *Lötschental*"
+   },
+   "to": 12.48
+  },
+  {
+   "type": "carte",
+   "from": 12.48,
+   "theme": "green",
+   "props": {
+    "kicker": "Éboulement du 28 mai 2025",
+    "communes": [
+     "Blatten"
+    ]
+   },
+   "to": 17.18
+  },
+  {
+   "type": "statement",
+   "from": 17.18,
+   "theme": "green",
+   "props": {
+    "kicker": "Estimation",
+    "text": "Une *centaine* de millions non couverts"
+   },
+   "to": 21.74
+  },
+  {
+   "type": "bigFigure",
+   "from": 21.74,
+   "theme": "green",
+   "props": {
+    "kicker": "Part prise en charge par Berne",
+    "value": 65,
+    "label": "% des coûts non couverts",
+    "at": 3.68
+   },
+   "to": 27.86
+  },
+  {
+   "type": "barres",
+   "from": 27.86,
+   "theme": "green",
+   "props": {
+    "kicker": "Part de la Confédération",
+    "items": [
+     {
+      "label": "Règle ordinaire",
+      "value": 50,
+      "at": 2.12
+     },
+     {
+      "label": "Blatten (proposition)",
+      "value": 65,
+      "at": 4.58,
+      "accent": true
+     }
+    ],
+    "unite": "%",
+    "note": "Selon le projet de loi et la proposition"
+   },
+   "to": 37.84
+  },
+  {
+   "type": "bigFigure",
+   "from": 37.84,
+   "theme": "green",
+   "props": {
+    "kicker": "Ce que garde la commune",
+    "value": 1500,
+    "label": "francs par habitant",
+    "at": 1.3
+   },
+   "to": 41.46
+  },
+  {
+   "type": "photoRonde",
+   "from": 41.46,
+   "theme": "green",
+   "props": {
+    "recherche": "Blatten Lötschental",
+    "kicker": "Une petite commune",
+    "title": "Un *village* de montagne",
+    "legende": "291 habitants fin 2025",
+    "src": "photo-2026-12-18-jour-blatten-jusqu-a-66-millions-proposes-par-la-confed-7.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 47.38
+  },
+  {
+   "type": "recap",
+   "from": 47.38,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Jusqu'à 66 millions proposés",
+      "at": 1.3
+     },
+     {
+      "n": 2,
+      "label": "65 % des coûts non couverts",
+      "at": 3.26
+     },
+     {
+      "n": 3,
+      "label": "1500 francs par habitant",
+      "at": 6.82
+     }
+    ]
+   },
+   "to": 56.3
+  },
+  {
+   "type": "outro",
+   "from": 56.3,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Nouvelliste, Blick, Keystone-ATS, RFJ"
+   },
+   "to": 59.42
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Eboulement de Blatten: une aide fédérale extraordinaire de 59 à 66 millions de francs proposée",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3cyMjFQNWM4eUl5Vm82UzZqR2FkNFRpUnlYWG54SFRJdXd6Y3Uza0JIelQwT2ZOVFZMaUxuamRlSmxRQ29CamJYNnJRSUdvS0lGY2RfS0JmNjBoZ0RhSTlKN1pGSFpWNEVVT1BhWjBQWlp3YXNVS1A5UnFicTBVOVdXZE5tSzZfMl9WclBrVnpkU1pFTFRnVE9FcWl2OU5faVExei1kWDYwSGw5eVJYTFF1aW9ZTlJIVnNKTEJGSE9QOVRrVS02dUNDQU5CWkFZODhMUFdlNkNEUFl3YUVOUVlmNA?oc=5"
+   },
+   {
+    "media": "Blick",
+    "titre": "Valais: Blatten devrait toucher 59 à 66 millions supplémentaires",
+    "url": "https://www.blick.ch/fr/suisse/valais-blatten-devrait-toucher-59-a-66-millions-supplementaires/f7yq101"
+   },
+   {
+    "media": "Keystone-ATS",
+    "titre": "Aide fédérale extraordinaire de 59 à 66 millions pour Blatten",
+    "url": "https://www.laliberte.ch/articles/aide-federale-extraordinaire-de-59-a-66-millions-pour-blatten-1510084"
+   },
+   {
+    "media": "RFJ",
+    "titre": "Aide fédérale extraordinaire de 59 à 66 millions pour Blatten",
+    "url": "https://www.rfj.ch/rfj/Actualite/economie/20261218-Aide-federale-extraordinaire-de-59-a-66-millions-pour-Blatten.html"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Aide fédérale extraordinaire supplémentaire de 59 à 66 millions de francs proposée pour Blatten par le Conseil fédéral",
+    "source": "https://www.blick.ch/fr/suisse/valais-blatten-devrait-toucher-59-a-66-millions-supplementaires/f7yq101"
+   },
+   {
+    "fait": "Coûts non couverts pour la commune estimés entre 90 et 102 millions, après déduction des assurances et des aides de la Confédération, du canton et de tiers",
+    "source": "https://www.laliberte.ch/articles/aide-federale-extraordinaire-de-59-a-66-millions-pour-blatten-1510084"
+   },
+   {
+    "fait": "La Confédération couvrirait 65 % des coûts imputables non couverts, contre 50 % prévus par la règle ordinaire du projet de loi, car le canton du Valais est particulièrement chargé",
+    "source": "https://www.blick.ch/fr/suisse/valais-blatten-devrait-toucher-59-a-66-millions-supplementaires/f7yq101"
+   },
+   {
+    "fait": "Une participation de 1500 francs par habitant resterait à la charge de la commune ; le Conseil fédéral propose que la Confédération et le canton assument conjointement le reste",
+    "source": "https://www.bluewin.ch/fr/infos/economie/aide-f-d-rale-extraordinaire-de-59-66-millions-pour-blatten-li.3719056"
+   },
+   {
+    "fait": "Blatten compte 291 habitants fin 2025 (OFS)",
+    "source": "https://tvsvizzera.it/tvs/cf:-60-milioni-per-blatten/92567048"
+   },
+   {
+    "fait": "Éboulement du 28 mai 2025 qui a enseveli une grande partie de Blatten et le hameau de Ried",
+    "source": "https://www.rfj.ch/rfj/Actualite/economie/20261218-Aide-federale-extraordinaire-de-59-a-66-millions-pour-Blatten.html"
+   }
+  ],
+  "sensible": true
+ }
+}

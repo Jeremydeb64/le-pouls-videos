@@ -1,0 +1,30 @@
+LE POULS
+Blatten : jusqu'à 66 millions proposés par la Confédération
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Le Conseil fédéral propose jusqu'à 66 millions de francs d'aide extraordinaire pour Blatten. Ce que cela changerait pour la commune.
+Sources : Le Nouvelliste, Blick, Keystone-ATS, RFJ
+#Valais #Blatten #Lötschental #Reconstruction
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Eboulement de Blatten: une aide fédérale extraordinaire de 59 à 66 millions de francs proposée (https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3cyMjFQNWM4eUl5Vm82UzZqR2FkNFRpUnlYWG54SFRJdXd6Y3Uza0JIelQwT2ZOVFZMaUxuamRlSmxRQ29CamJYNnJRSUdvS0lGY2RfS0JmNjBoZ0RhSTlKN1pGSFpWNEVVT1BhWjBQWlp3YXNVS1A5UnFicTBVOVdXZE5tSzZfMl9WclBrVnpkU1pFTFRnVE9FcWl2OU5faVExei1kWDYwSGw5eVJYTFF1aW9ZTlJIVnNKTEJGSE9QOVRrVS02dUNDQU5CWkFZODhMUFdlNkNEUFl3YUVOUVlmNA?oc=5)
+- Blick : Valais: Blatten devrait toucher 59 à 66 millions supplémentaires (https://www.blick.ch/fr/suisse/valais-blatten-devrait-toucher-59-a-66-millions-supplementaires/f7yq101)
+- Keystone-ATS : Aide fédérale extraordinaire de 59 à 66 millions pour Blatten (https://www.laliberte.ch/articles/aide-federale-extraordinaire-de-59-a-66-millions-pour-blatten-1510084)
+- RFJ : Aide fédérale extraordinaire de 59 à 66 millions pour Blatten (https://www.rfj.ch/rfj/Actualite/economie/20261218-Aide-federale-extraordinaire-de-59-a-66-millions-pour-Blatten.html)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 8) : Le texte affiché « de 300 habitants » arrondit 291 habitants fin 2025 sans le signaler, alors que la voix dit « près de trois cents habitants ». L'écart reste faible, mais l'écran devrait correspondre à la voix.
+- mineur (scène 10) : Le lien source du Nouvelliste reste un lien Google News, non vérifiable directement. RFJ est bien ajouté à la liste des sources.
+- mineur (scène 4) : La scène de barres affiche « 50 » et « 65 » et la voix cite le 65 % et la moitié des coûts. Les chiffres restent nombreux pour une vidéo de simplification, même si le 50 % est désormais dit simplement.
+- important (scène 2) : Carte « Blatten » : le sous-titre « une grande partie de Blatten. » répète le titre « Blatten ».
+- important (scène 8) : Scène recap « À retenir » : le sous-titre « 65 % » répète l'item 2 « 65 % des coûts non couverts ». Sur l'image prélevée, l'item 3 « 1500 francs par habitant » n'est pas encore visible.
+- mineur (scène 4) : Scène bigFigure « Part prise en charge par Berne » : sur l'image prélevée, le grand chiffre « 65 % » n'est pas encore affiché (animation en cours, at 3,68 s).
+- mineur (scène 5) : Scène barres : sur l'image prélevée, seule la barre « Règle ordinaire » est visible ; « Blatten (proposition) » (at 4,58 s) n'apparaît pas encore.
+- mineur (scène 0) : Scène bigFigure « 66 millions proposés » : sur une image intermédiaire, aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.
