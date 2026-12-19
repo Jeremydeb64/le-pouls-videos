@@ -1,0 +1,32 @@
+LE POULS
+Lex Weber : dix ans après, toujours plus de résidences secondaires
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Dix ans après la Lex Weber, les résidences secondaires continuent d'augmenter, et les habitants des stations en paient le prix.
+Sources : RTS, 24 heures, ARE
+#Valais #LexWeber #Logement #RésidencesSecondaires
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Malgré la Lex Weber, plus de 19'000 résidences secondaires ont été créées depuis 2016 (https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html)
+- 24 heures : Lex Weber: 19’000 résidences secondaires créées en 10 ans (https://www.24heures.ch/lex-weber-19000-residences-secondaires-creees-en-10-ans-490587274428)
+- ARE : Inventaire des logements de l'ARE (mars 2026), tel que repris par Offlist (https://www.offlist.ch/fr/journal/acheter-chalet-hors-marche-verbier-crans-montana)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 3) : Le label « % de résidences secondaires : plus de nouvelles » reste ambigu. La correction demandée (« seuil au-delà duquel on ne construit plus de résidences secondaires ») n'est que partiellement appliquée : on peut encore lire une limite générale à 20 %.
+- mineur (scène 2) : La nuance « hausse nette » n'est pas dite à l'oral (segment 14 « plus de dix-neuf mille résidences secondaires de plus »). Le chiffre est exact, mais la source distingue la hausse nette (+7,4 %) du brut.
+- mineur (scène 9) : Le kicker « Dans les communes touristiques » est plus général que la voix (« beaucoup de communes touristiques ») et que la source (« à prix moyens et élevés »).
+- important (scène 1) : Statement « La Lex Weber » : durée de 6,54 s (4,66 s à 11,2 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 5) : Statement « Les anciens logements » : durée de 8,64 s (30,24 s à 38,88 s), au-delà de la limite de 6 s.
+- important (scène 9) : Statement « Berne temporise » : durée de 6,94 s (66,04 s à 72,98 s), au-delà de la limite de 6 s.
+- important (scène 0) : Chrono : le sous-titre « continuent d'augmenter. » répète le titre « Et pourtant, les résidences secondaires augmentent. ».
+- important (scène 2) : bigFigure « Plus de 20 % » : sur l'image prélevée au début de la scène, ni le grand chiffre ni « Plus de » ne sont visibles, seul le sous-titre apparaît.
+- important (scène 3) : bigFigure « Plus de 19000 » : sur l'image prélevée, le grand chiffre et le libellé ne sont pas visibles, seul le sous-titre apparaît.
+- important (scène 7) : bigFigure « Moins de 1 % » : sur l'image prélevée, aucun grand chiffre ni libellé visible, seul le sous-titre apparaît.
+- important (scène 12) : Recap « À retenir » : le sous-titre « résidences secondaires en 10 ans ; » répète l'item 1 « Des résidences en hausse » et comporte un point-virgule orphelin.

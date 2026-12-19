@@ -1,53 +1,5 @@
 [
  {
-  "date": "lundi, 7 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Sur l'image prélevée de la scène barres « Fin novembre 2026 », la barre Valais affiche « 3,2 % » alors que les données donnent 3,6 %. Le Suisse affiche déjà sa valeur finale (3,1 %). Si c'est un compteur en cours d'animation, l'image reste incohérente avec la donnée."
- },
- {
-  "date": "lundi, 7 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Le crédit photo est dupliqué et illisible : « Photo : Unknown authorUnknown author, possibly Heinz Baumann… ». Le texte visible est défectueux, même si le crédit est présent."
- },
- {
-  "date": "mardi, 8 décembre 2026",
-  "gravite": "important",
-  "type": "avantApres",
-  "constat": "Scène avantApres « Sièges romands au Conseil fédéral » : sur l'image prélevée, il n'y a que le bandeau de titre, sans les colonnes « Aujourd'hui 2 » et « Si un UDC du ticket est élu 1 ». Aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Sur l'image prélevée du bigFigure, la valeur affiche « 21 » et le libellé « MILLIONS DE FRANCS » est coupé par le bas, alors que le sous-titre dit « Jusqu'à 38 millions de francs ». Si c'est une animation d'entrée, l'image reste à vérifier."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "barres",
-  "constat": "Redondance : le titre « Du 1er au 14 février » est répété à l'identique par le sous-titre « du 1er au 14 février. »."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Scène barres « Deux montants à distinguer » (12,96 s à 23,6 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Sur l'image prélevée de la scène barres « Qui paierait ? », aucune barre ni libellé (FIS, Communes maximum) n'est visible alors que la note « Plafond de la clause » apparaît seule. Si c'est une animation d'entrée (points à 3,84 s et 4,8 s), l'image reste à vérifier."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Redondance : le sous-titre « Seule une annulation joue » sous la photo répète la légende et le sous-titre au-dessus, et le caption « Seule une annulation » répète à nouveau la même phrase."
- },
- {
   "date": "mercredi, 9 décembre 2026",
   "gravite": "important",
   "type": "photoRonde",
@@ -354,5 +306,53 @@
   "gravite": "important",
   "type": "recap",
   "constat": "Scène recap « À retenir » : le sous-titre « 65 % » répète l'item 2 « 65 % des coûts non couverts ». Sur l'image prélevée, l'item 3 « 1500 francs par habitant » n'est pas encore visible."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « La Lex Weber » : durée de 6,54 s (4,66 s à 11,2 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Les anciens logements » : durée de 8,64 s (30,24 s à 38,88 s), au-delà de la limite de 6 s."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Berne temporise » : durée de 6,94 s (66,04 s à 72,98 s), au-delà de la limite de 6 s."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "chrono",
+  "constat": "Chrono : le sous-titre « continuent d'augmenter. » répète le titre « Et pourtant, les résidences secondaires augmentent. »."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "bigFigure « Plus de 20 % » : sur l'image prélevée au début de la scène, ni le grand chiffre ni « Plus de » ne sont visibles, seul le sous-titre apparaît."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "bigFigure « Plus de 19000 » : sur l'image prélevée, le grand chiffre et le libellé ne sont pas visibles, seul le sous-titre apparaît."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "bigFigure « Moins de 1 % » : sur l'image prélevée, aucun grand chiffre ni libellé visible, seul le sous-titre apparaît."
+ },
+ {
+  "date": "samedi, 19 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Recap « À retenir » : le sous-titre « résidences secondaires en 10 ans ; » répète l'item 1 « Des résidences en hausse » et comporte un point-virgule orphelin."
  }
 ]

@@ -9,121 +9,6 @@
  },
  "messages": [
   {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0.",
-   "t": "2026-12-15T10:49:07.048Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-15T10:49:07.052Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-15T10:50:24.629Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Vidéo bien charpentée, mais quatre points à reprendre : les sous-titres manquent sur le grand chiffre, plusieurs éléments commencent trop à gauche (carte, frise, recap, écran de fin), et trois sous-titres répètent un titre ou un item (« Simplon », « illégaux », « le canton »). Tu peux corriger ça ?",
-   "t": "2026-12-15T10:50:49.703Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.77 $ (Claude + ElevenLabs).",
-   "t": "2026-12-15T10:50:50.244Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-15T10:50:50.247Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 13676 crédits restants ce mois-ci.",
-   "t": "2026-12-16T06:26:48.691Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-16T06:26:48.694Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "247 articles lus, je regroupe par sujet.",
-   "t": "2026-12-16T06:26:56.083Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Budget 2027 : pas de renchérissement pour le personnel de l'État ». Plusieurs médias concordants sur une décision du Grand Conseil d'hier : elle touche directement les salaires des employés de l'État et le budget 2027. C'est le suivi d'un sujet déjà traité (la demande de 0,8 %), avec une décision désormais connue.",
-   "t": "2026-12-16T06:27:21.240Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-16T06:27:21.245Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-16T06:29:06.299Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Sujet bien documenté, faits OK : 91 contre 33, 0,8 %, 0,2 %, 17,7 millions, Biner, vote final vendredi. Trois corrections à faire. 1) L'accroche « pas de hausse de salaire » contredit l'explication qui suit. Parle de « coup de pouce » ou de « compensation des prix », enlève le « + » devant le 0 et change le kicker de la scène 5. 2) Choisis un seul chiffre, 17,7 ou 18 millions, partout. 3) Raccourcis le statement sur Biner, qui dépasse 6 s. Pense aussi à une photo du vrai Grand Conseil plutôt que du Palais du Gouvernement. Rien de sensible, pas d'enjeu de neutralité.",
-   "t": "2026-12-16T06:29:57.729Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-16T06:29:57.733Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-16T06:31:40.984Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les corrections demandées sont faites : accroche reformulée, « + » retiré, kicker de la scène 5 corrigé, 18 millions harmonisé, rattrapage passé en photoRonde, recherche photo corrigée. Il reste trois remarques mineures (libellés « contre » du vote, réserves dans la voix, durée de la scène 3 à vérifier en phase image).",
-   "t": "2026-12-16T06:31:54.287Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-16T06:31:54.289Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 30 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-16T06:32:24.150Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Lezecoto / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-16T06:32:26.096Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-16T06:32:26.188Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-16T06:32:26.509Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-16T06:32:26.513Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-16T06:33:28.139Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Photo 1 : remplace la femme par une image du Grand Conseil ou de Sion. Scène 5 : « 91 voix » devient « 91 députés ». Scène 10 : le sous-titre répète l'item 2, reformule-le. Vérifie que le chiffre 18 de la scène 7 et l'item 3 du recap s'affichent bien.",
    "t": "2026-12-16T06:34:03.578Z"
@@ -407,106 +292,125 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-18T13:10:05.058Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 9898 crédits restants ce mois-ci.",
+   "t": "2026-12-19T13:05:11.299Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-19T13:05:11.303Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "233 articles lus, je regroupe par sujet.",
+   "t": "2026-12-19T13:05:19.558Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Lex Weber : 19 000 résidences secondaires en plus depuis 2016 ». Le chiffre est précis, il vient d'une analyse de la Confédération, et il touche directement le logement dans les stations valaisannes.",
+   "t": "2026-12-19T13:05:35.458Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Suisse.",
+   "t": "2026-12-19T13:05:35.466Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-19T13:07:46.335Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Bon sujet, clair et équilibré, et le ton est sobre. Sept points à reprendre. 1) « Dix ans plus tard » suit le vote de 2012, ce qui est faux : dis « dix ans après son entrée en vigueur ». 2) Le label des 20 % ne doit pas laisser croire que toutes les communes sont plafonnées : c'est un seuil au-delà duquel on ne construit plus de nouvelles résidences secondaires. 3) Sources à ajouter dans `faits` pour « Valais en première ligne » et pour Anniviers, Nendaz et Val de Bagnes. 4) Kicker de la vacance : « communes touristiques », pas « en station » en général. 5) Sources à ajouter pour « les jeunes et les familles partent » et « transformer une location rapporte bien plus », sinon reformule. 6) Le statement du Conseil fédéral dure plus de 6 s : coupe-le en deux, et cite les logements d'utilité publique dans les faits. 7) Option : la photoRonde « Se loger devient difficile » dure environ 15 s, tu peux la couper en deux.",
+   "t": "2026-12-19T13:08:25.765Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-19T13:08:25.769Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-19T13:09:44.890Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites (chronologie, Valais retiré de la carte, sources des affirmations sur les ménages et les loyers, statement découpé avec la photo Berne, mention des logements d'utilité publique dans les faits). Il reste trois retouches mineures facultatives : le label du seuil de 20 %, la nuance « en net » et le kicker de la scène 9.",
+   "t": "2026-12-19T13:10:04.947Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-19T13:10:04.950Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 25 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-19T13:10:33.218Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:33.367Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:33.685Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:33.762Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:34.013Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:34.138Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-19T13:10:34.201Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-19T13:10:34.205Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-19T13:11:57.874Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Quatre statements dépassent 6 s (La Lex Weber, Les anciens logements, Berne temporise) : tu raccourcis ou tu découpes ? Le sous-titre de la première scène répète le titre, et celui du recap répète l'item 1 avec un « ; » en trop. Vérifie aussi que les grands chiffres des trois bigFigure sont bien lisibles à leur instant d'apparition.",
+   "t": "2026-12-19T13:12:23.600Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.81 $ (Claude + ElevenLabs).",
+   "t": "2026-12-19T13:12:24.183Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-19T13:12:24.187Z"
   }
  ],
- "maj": "2026-12-18T13:10:22.378Z",
+ "maj": "2026-12-19T13:12:42.646Z",
  "episodes": [
-  {
-   "id": "2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc",
-   "titre": "Conseil fédéral : un Valaisan sur le ticket UDC",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Correction 1 partiellement appliquée. « même » est supprimé et « Le Valais n'a plus… » n'est pas touché. En revanche, les critiques occupent toujours environ 17 segments (36 à 52) contre 5 pour les soutiens. La carte versus reste équilibrée (2 points de chaque côté), mais le temps de parole ne l'est pas. L'élément « les deux candidats regrettent l'incident » ajouté aux faits n'apparaît pas côté soutiens.",
-     "correction_demandee": "Optionnel à la prochaine version : ajouter « Les deux candidats regrettent l'incident » dans les points « Soutiens » (ou resserrer les segments critiques). Le contrôle ne bloque pas, le aller-retour a déjà été utilisé."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 5,
-     "constat": "Correction 3 non appliquée. L'item « Fin mars 2025 – Départ d'Amherd » est toujours à seg 24, avant « partie fin mars 2025 ». L'item « 9 déc. 2026 – Élection » reste à seg 27, au moment où la voix dit « 2025 ». Le décalage est visible mais ne rend aucun fait faux.",
-     "correction_demandee": "Optionnel : caler « Fin mars 2025 » sur seg 26 ou 27 et déplacer « 9 déc. 2026 » sur seg 26 ou 28 (« S'il est élu »)."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Redondance visible : le bandeau affiche « PALAIS FÉDÉRAL » et le titre répète « LE PALAIS FÉDÉRAL » quelques centimètres plus bas.",
-     "correction_demandee": "Changer le titre (par exemple « Le *Parlement* siège ici ») ou retirer le nom du bandeau et ne garder que le rôle « Berne »."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Le titre « Brig-Glis » est répété à l'identique par le sous-titre « Brig-Glis » juste en dessous.",
-     "correction_demandee": "Remplacer le sous-titre par une indication utile, par exemple « Haut-Valais », ou le supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Sur la carte, l'étiquette de lieu au bord gauche est coupée (« ien »), ce qui constitue un texte coupé.",
-     "correction_demandee": "Recadrer la carte pour que toutes les étiquettes soient entières, ou retirer l'étiquette coupée."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Sur l'image prélevée de la scène versus, le second point de la carte « Soutiens » (« Candidats jugés… ») est coupé par le bas, et la carte « Critiques » est vide. Cela peut venir d'une animation non terminée, mais l'image reste incohérente avec les données.",
-     "correction_demandee": "Vérifier sur le rendu final, à l'instant où les deux cartes sont complètes, que chaque point est entièrement visible et que la carte « Critiques » est remplie. Corriger le timing d'apparition si besoin."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Scène photoRonde « L'ALTERCATION DE 2024 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier que les sous-titres apparaissent pendant toute la scène ; les rétablir si la voix est active à cet instant."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Scène photoRonde « L'OPTION SCHNEGG » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier que les sous-titres apparaissent pendant toute la scène ; les rétablir si la voix est active à cet instant."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 10,
-     "constat": "Les deux items de la frise « Les auditions des partis » portent le même libellé « Auditions », ce qui alourdit la lecture.",
-     "correction_demandee": "Donner un libellé distinct à chaque item, par exemple « Auditions du Centre » et « Auditions du PS », si les données le permettent, ou ne garder qu'un seul libellé."
-    }
-   ],
-   "description_tiktok": "Le 9 décembre, le Parlement élit le successeur de Guy Parmelin. L'UDC propose deux candidats, dont le Haut-Valaisan Michael Graber.\nSources : Le Temps, RTS, Blick, Bluewin\n#Valais #ConseilFédéral #Politique #UDC",
-   "sources": [
-    {
-     "media": "Le Temps",
-     "titre": "Les paysans adoubent le ticket UDC, Pierre Alain Schnegg hante les couloirs du Palais fédéral",
-     "url": "https://www.letemps.ch/suisse/les-paysans-adoubent-le-ticket-udc-pierre-alain-schnegg-hante-les-couloirs-du-palais-federal"
-    },
-    {
-     "media": "RTS",
-     "titre": "Succession Parmelin : les paysans soutiennent le ticket UDC",
-     "url": "https://www.rts.ch/info/suisse/2026/article/succession-parmelin-les-paysans-soutiennent-le-ticket-udc-29433184.html"
-    },
-    {
-     "media": "RTS",
-     "titre": "Conseil fédéral : Pierre Alain Schnegg n'exclut pas une élection",
-     "url": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-pierre-alain-schnegg-n-exclut-pas-une-election-29432157.html"
-    },
-    {
-     "media": "Blick",
-     "titre": "Conseil fédéral : Michael Graber maintient sa candidature",
-     "url": "https://www.blick.ch/fr/suisse/conseil-federal-michael-graber-maintient-sa-candidature/hrrslpq"
-    },
-    {
-     "media": "Bluewin",
-     "titre": "Vidéo inédite sur leur altercation : Graber en a « tiré les leçons », Aeschi « regrette »",
-     "url": "https://www.bluewin.ch/fr/infos/suisse/de-nouveaux-details-sur-la-bagarre-entre-graber-et-aeschi-au-palais-federal-sont-desormais-rendus-publics-li.3690228"
-    }
-   ],
-   "mp4": "out/conseil-federal-le-ticket-udc-dont-le-valaisan-mic/2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.8187,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc/LePouls_2026-12-01-jour-conseil-federal-un-valaisan-sur-le-ticket-udc.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1Ss3ZCsnG2FcXbIgn2pCRC8yYovFl0ed0",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/30"
-  },
   {
    "id": "2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine",
    "titre": "Patrimoine valaisan : des communes à la traîne",
@@ -2040,6 +1944,104 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-18-jour-blatten-jusqu-a-66-millions-proposes-par-la-confed/LePouls_2026-12-18-jour-blatten-jusqu-a-66-millions-proposes-par-la-confed.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1VYBQhk2ugIQ5nomVy0XP30vR-xh5-sRx",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/46"
+  },
+  {
+   "id": "2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence",
+   "titre": "Lex Weber : dix ans après, toujours plus de résidences secondaires",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "Le label « % de résidences secondaires : plus de nouvelles » reste ambigu. La correction demandée (« seuil au-delà duquel on ne construit plus de résidences secondaires ») n'est que partiellement appliquée : on peut encore lire une limite générale à 20 %.",
+     "correction_demandee": "Reformuler le label, par exemple « % : seuil au-delà duquel on ne construit plus de résidences secondaires »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 2,
+     "constat": "La nuance « hausse nette » n'est pas dite à l'oral (segment 14 « plus de dix-neuf mille résidences secondaires de plus »). Le chiffre est exact, mais la source distingue la hausse nette (+7,4 %) du brut.",
+     "correction_demandee": "Optionnel : dire « en net » ou « +7,4 % » dans la voix."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "Le kicker « Dans les communes touristiques » est plus général que la voix (« beaucoup de communes touristiques ») et que la source (« à prix moyens et élevés »).",
+     "correction_demandee": "Aligner le kicker sur la voix : « Dans beaucoup de communes touristiques »."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Statement « La Lex Weber » : durée de 6,54 s (4,66 s à 11,2 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum (ex. to = 10,66) ou découper en deux écrans."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Statement « Les anciens logements » : durée de 8,64 s (30,24 s à 38,88 s), au-delà de la limite de 6 s.",
+     "correction_demandee": "Découper en deux scènes ou ajouter une image pour tenir sous 6 s."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Statement « Berne temporise » : durée de 6,94 s (66,04 s à 72,98 s), au-delà de la limite de 6 s.",
+     "correction_demandee": "Ramener la durée à 6 s maximum ou ajouter une image."
+    },
+    {
+     "gravite": "important",
+     "scene": 0,
+     "constat": "Chrono : le sous-titre « continuent d'augmenter. » répète le titre « Et pourtant, les résidences secondaires augmentent. ».",
+     "correction_demandee": "Remplacer le sous-titre par une information complémentaire ou le supprimer."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "bigFigure « Plus de 20 % » : sur l'image prélevée au début de la scène, ni le grand chiffre ni « Plus de » ne sont visibles, seul le sous-titre apparaît.",
+     "correction_demandee": "Vérifier que le chiffre est lisible et stabilisé à l'instant du sous-titre (at = 4,1 s), sinon ajuster l'animation."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "bigFigure « Plus de 19000 » : sur l'image prélevée, le grand chiffre et le libellé ne sont pas visibles, seul le sous-titre apparaît.",
+     "correction_demandee": "Vérifier la lisibilité du chiffre à l'instant at (3,86 s) ; s'assurer que le grand chiffre est stabilisé quand le sous-titre s'affiche."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "bigFigure « Moins de 1 % » : sur l'image prélevée, aucun grand chiffre ni libellé visible, seul le sous-titre apparaît.",
+     "correction_demandee": "Vérifier que le chiffre est visible et stabilisé à at = 4,2 s."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Recap « À retenir » : le sous-titre « résidences secondaires en 10 ans ; » répète l'item 1 « Des résidences en hausse » et comporte un point-virgule orphelin.",
+     "correction_demandee": "Supprimer le point-virgule et reformuler le sous-titre pour ne pas répéter l'item."
+    }
+   ],
+   "description_tiktok": "Dix ans après la Lex Weber, les résidences secondaires continuent d'augmenter, et les habitants des stations en paient le prix.\nSources : RTS, 24 heures, ARE\n#Valais #LexWeber #Logement #RésidencesSecondaires",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Malgré la Lex Weber, plus de 19'000 résidences secondaires ont été créées depuis 2016",
+     "url": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Lex Weber: 19’000 résidences secondaires créées en 10 ans",
+     "url": "https://www.24heures.ch/lex-weber-19000-residences-secondaires-creees-en-10-ans-490587274428"
+    },
+    {
+     "media": "ARE",
+     "titre": "Inventaire des logements de l'ARE (mars 2026), tel que repris par Offlist",
+     "url": "https://www.offlist.ch/fr/journal/acheter-chalet-hors-marche-verbier-crans-montana"
+    }
+   ],
+   "mp4": "out/lex-weber-19-000-residences-secondaires-en-plus-de/2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.8005,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence/LePouls_2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1dNIjl6WfLOpzgjE9qVIGL9_1gqrrWykf",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/47"
   }
  ]
 }

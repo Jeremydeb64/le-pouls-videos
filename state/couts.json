@@ -4829,6 +4829,116 @@
    "unite": "tokens",
    "usd": 0.0032,
    "execution": "édition jour 2026-12-18"
+  },
+  {
+   "date": "2026-12-19T13:05:35.457Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95999,
+   "unite": "tokens",
+   "usd": 0.0109,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:07:46.332Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 70441,
+   "unite": "tokens",
+   "usd": 0.3009,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:07:46.332Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:08:25.764Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 50349,
+   "unite": "tokens",
+   "usd": 0.1448,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:08:25.764Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:09:44.887Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 76069,
+   "unite": "tokens",
+   "usd": 0.2547,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:09:44.887Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:10:04.946Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 17240,
+   "unite": "tokens",
+   "usd": 0.0036,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:10:29.030Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 345,
+   "unite": "crédits",
+   "usd": 0.0276,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:10:33.210Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 82,
+   "unite": "secondes",
+   "usd": 0.005,
+   "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-19T13:12:23.598Z",
+   "contexte": "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 21952,
+   "unite": "tokens",
+   "usd": 0.0039,
+   "execution": "édition jour 2026-12-19"
   }
  ],
  "executions": [
@@ -5311,6 +5421,11 @@
    "date": "2026-12-18T23:50:07.865Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-19T13:12:23.607Z",
+   "etiquette": "édition jour 2026-12-19",
+   "usd": 0.8114
   }
  ],
  "par_jour": {
@@ -5529,6 +5644,12 @@
    "elevenlabs": 0.0222,
    "higgsfield": 0,
    "total": 0.5511
+  },
+  "2026-12-19": {
+   "anthropic": 0.7788,
+   "elevenlabs": 0.0326,
+   "higgsfield": 0,
+   "total": 0.8114
   }
  },
  "par_mois": {
@@ -5539,10 +5660,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 14.5386,
-   "elevenlabs": 0.5826,
+   "anthropic": 15.3174,
+   "elevenlabs": 0.6152,
    "higgsfield": 0,
-   "total": 15.1212
+   "total": 15.9326
   }
  },
  "par_video": {
@@ -5593,10 +5714,11 @@
   "2026-12-16-jour-budget-2027-pas-de-rencherissement-pour-le-personn": 0.732,
   "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver": 0.5933,
   "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete": 1.0108,
-  "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541
+  "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541,
+  "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005
  },
  "soldes": {
-  "date": "2026-12-18T23:50:07.921Z",
+  "date": "2026-12-19T13:12:23.633Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 27574,
@@ -5605,10 +5727,10 @@
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -18.0775,
+   "credit_estime_restant_usd": -18.8563,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-18T23:50:08.518Z"
+ "maj": "2026-12-19T13:12:24.177Z"
 }

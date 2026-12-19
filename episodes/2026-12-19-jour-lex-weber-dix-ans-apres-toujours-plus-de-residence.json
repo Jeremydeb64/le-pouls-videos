@@ -1,0 +1,504 @@
+{
+ "id": "2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence",
+ "rubrique": "SOCIÉTÉ",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence.mp3",
+ "duration": 83.98,
+ "captions": [
+  [
+   0.22,
+   1.66,
+   "Dix ans après la Lex Weber,"
+  ],
+  [
+   1.88,
+   3.04,
+   "les résidences secondaires"
+  ],
+  [
+   3.08,
+   3.98,
+   "continuent d'augmenter."
+  ],
+  [
+   4.76,
+   5.62,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.84,
+   6.36,
+   "et aujourd'hui,"
+  ],
+  [
+   6.54,
+   7.46,
+   "on regarde pourquoi."
+  ],
+  [
+   8.18,
+   9.56,
+   "La Lex Weber, c'est une loi"
+  ],
+  [
+   9.66,
+   10.3,
+   "née d'un vote en 2012."
+  ],
+  [
+   11.3,
+   12.4,
+   "Elle interdit d'autoriser"
+  ],
+  [
+   12.46,
+   14.1,
+   "de nouvelles résidences secondaires"
+  ],
+  [
+   14.14,
+   15.22,
+   "dans les communes qui en comptent"
+  ],
+  [
+   15.3,
+   16,
+   "déjà plus de 20 %."
+  ],
+  [
+   17.14,
+   18.8,
+   "Dix ans après son entrée en vigueur,"
+  ],
+  [
+   19,
+   20.54,
+   "la Confédération a fait le bilan."
+  ],
+  [
+   20.9,
+   21.98,
+   "Au final, plus de 19’000"
+  ],
+  [
+   22.74,
+   24.14,
+   "résidences secondaires de plus"
+  ],
+  [
+   24.18,
+   25.12,
+   "en Suisse, depuis 2016."
+  ],
+  [
+   26.4,
+   27.76,
+   "À Val de Bagnes et Crans-Montana,"
+  ],
+  [
+   28.02,
+   29.66,
+   "elles font plus de la moitié des logements."
+  ],
+  [
+   30.34,
+   31.44,
+   "Mais comment est-ce possible ?"
+  ],
+  [
+   32.08,
+   33.64,
+   "La loi a des portes de sortie."
+  ],
+  [
+   33.98,
+   34.92,
+   "Les anciens logements,"
+  ],
+  [
+   34.98,
+   35.58,
+   "construits avant 2012,"
+  ],
+  [
+   36.56,
+   38.44,
+   "peuvent devenir des résidences secondaires."
+  ],
+  [
+   38.98,
+   40.52,
+   "Les hôtels et logements touristiques"
+  ],
+  [
+   40.62,
+   41.64,
+   "restent aussi autorisés."
+  ],
+  [
+   42.08,
+   43.2,
+   "Tout comme la transformation"
+  ],
+  [
+   43.24,
+   44.04,
+   "d'anciennes granges."
+  ],
+  [
+   44.64,
+   45.48,
+   "Côté positif :"
+  ],
+  [
+   45.68,
+   46.52,
+   "on bétonne moins,"
+  ],
+  [
+   46.56,
+   48.2,
+   "et le tourisme ne s'est pas effondré."
+  ],
+  [
+   48.76,
+   50.46,
+   "Côté négatif, c'est le logement."
+  ],
+  [
+   51.02,
+   52.48,
+   "Dans beaucoup de communes touristiques,"
+  ],
+  [
+   52.86,
+   53.98,
+   "moins d'un logement sur 100"
+  ],
+  [
+   54.38,
+   54.9,
+   "est vacant."
+  ],
+  [
+   55.36,
+   56.72,
+   "Les ménages modestes partent,"
+  ],
+  [
+   56.94,
+   58.5,
+   "surtout les jeunes et les familles."
+  ],
+  [
+   59,
+   60.04,
+   "Les employeurs peinent"
+  ],
+  [
+   60.08,
+   61.14,
+   "à loger leur personnel."
+  ],
+  [
+   61.52,
+   62.78,
+   "Et transformer une location"
+  ],
+  [
+   62.82,
+   64.1,
+   "en résidence secondaire"
+  ],
+  [
+   64.14,
+   65.36,
+   "est bien plus lucratif."
+  ],
+  [
+   66.14,
+   67.7,
+   "Berne ne veut pas durcir la loi."
+  ],
+  [
+   68.06,
+   69.52,
+   "Le Conseil fédéral veut surtout"
+  ],
+  [
+   69.58,
+   70.8,
+   "étudier une meilleure aide"
+  ],
+  [
+   71.34,
+   72.34,
+   "aux logements d'utilité publique."
+  ],
+  [
+   73.08,
+   73.7,
+   "À retenir :"
+  ],
+  [
+   73.98,
+   74.26,
+   "plus de 19’000"
+  ],
+  [
+   75,
+   76.7,
+   "résidences secondaires en 10 ans ;"
+  ],
+  [
+   77.08,
+   78.2,
+   "la loi a des exceptions ;"
+  ],
+  [
+   78.62,
+   79.78,
+   "les habitants manquent de logements."
+  ],
+  [
+   80.88,
+   81.94,
+   "C'était Lucie, pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "chrono",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Lex Weber",
+    "label": "En vigueur depuis",
+    "value": 10,
+    "unit": "ans",
+    "headline": "Et pourtant, les résidences secondaires augmentent."
+   },
+   "to": 4.66
+  },
+  {
+   "type": "statement",
+   "from": 4.66,
+   "theme": "green",
+   "props": {
+    "text": "La *Lex Weber*"
+   },
+   "to": 11.2
+  },
+  {
+   "type": "bigFigure",
+   "from": 11.2,
+   "theme": "green",
+   "props": {
+    "kicker": "Le seuil de la Lex Weber",
+    "prefix": "Plus de",
+    "value": 20,
+    "label": "% de résidences secondaires : plus de nouvelles",
+    "at": 4.1
+   },
+   "to": 17.04
+  },
+  {
+   "type": "bigFigure",
+   "from": 17.04,
+   "theme": "green",
+   "props": {
+    "kicker": "Bilan fédéral, hausse nette",
+    "prefix": "Plus de",
+    "value": 19000,
+    "label": "résidences secondaires de plus depuis 2016",
+    "at": 3.86
+   },
+   "to": 26.3
+  },
+  {
+   "type": "carte",
+   "from": 26.3,
+   "theme": "green",
+   "props": {
+    "kicker": "Plus de 50 % de résidences secondaires",
+    "communes": [
+     "Val de Bagnes",
+     "Crans-Montana"
+    ]
+   },
+   "to": 30.24
+  },
+  {
+   "type": "statement",
+   "from": 30.24,
+   "theme": "green",
+   "props": {
+    "text": "Les *anciens* logements"
+   },
+   "to": 38.88
+  },
+  {
+   "type": "statement",
+   "from": 38.88,
+   "theme": "green",
+   "props": {
+    "text": "Hôtels et *granges*"
+   },
+   "to": 44.54
+  },
+  {
+   "type": "statement",
+   "from": 44.54,
+   "theme": "green",
+   "props": {
+    "kicker": "Le bon côté",
+    "text": "Moins de *béton*, un tourisme qui tient"
+   },
+   "to": 48.66
+  },
+  {
+   "type": "bigFigure",
+   "from": 48.66,
+   "theme": "green",
+   "props": {
+    "kicker": "Dans les communes touristiques",
+    "prefix": "Moins de",
+    "value": 1,
+    "label": "% de logements vacants",
+    "at": 4.2
+   },
+   "to": 55.26
+  },
+  {
+   "type": "statement",
+   "from": 55.26,
+   "theme": "green",
+   "props": {
+    "text": "Les ménages *partent*"
+   },
+   "to": 58.9
+  },
+  {
+   "type": "statement",
+   "from": 58.9,
+   "theme": "green",
+   "props": {
+    "text": "Loger le *personnel*"
+   },
+   "to": 61.42
+  },
+  {
+   "type": "statement",
+   "from": 61.42,
+   "theme": "green",
+   "props": {
+    "kicker": "Le revers de la médaille",
+    "text": "Une résidence secondaire *rapporte* plus"
+   },
+   "to": 66.04
+  },
+  {
+   "type": "statement",
+   "from": 66.04,
+   "theme": "green",
+   "props": {
+    "text": "Berne *temporise*"
+   },
+   "to": 72.98
+  },
+  {
+   "type": "recap",
+   "from": 72.98,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Des résidences en hausse",
+      "at": 1
+     },
+     {
+      "n": 2,
+      "label": "Des exceptions dans la loi",
+      "at": 4.1
+     },
+     {
+      "n": 3,
+      "label": "Se loger devient dur",
+      "at": 5.64
+     }
+    ]
+   },
+   "to": 80.78
+  },
+  {
+   "type": "outro",
+   "from": 80.78,
+   "theme": "green",
+   "props": {
+    "sources": "RTS, 24 heures, ARE"
+   },
+   "to": 83.98
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "RTS",
+    "titre": "Malgré la Lex Weber, plus de 19'000 résidences secondaires ont été créées depuis 2016",
+    "url": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Lex Weber: 19’000 résidences secondaires créées en 10 ans",
+    "url": "https://www.24heures.ch/lex-weber-19000-residences-secondaires-creees-en-10-ans-490587274428"
+   },
+   {
+    "media": "ARE",
+    "titre": "Inventaire des logements de l'ARE (mars 2026), tel que repris par Offlist",
+    "url": "https://www.offlist.ch/fr/journal/acheter-chalet-hors-marche-verbier-crans-montana"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Plus de 19’000 résidences secondaires créées depuis 2016 : c'est la hausse nette (+7,4 %), selon une évaluation de la Confédération",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "La hausse nette de 19’000 correspond à la hausse relative de 7,4 % ; le registre recense 8320 constructions neuves, 6559 transformations et 5871 changements d'affectation d'ancien droit",
+    "source": "https://www.24heures.ch/lex-weber-19000-residences-secondaires-creees-en-10-ans-490587274428"
+   },
+   {
+    "fait": "Initiative acceptée le 11 mars 2012 ; loi sur les résidences secondaires en vigueur début 2016 ; plus de nouvelles résidences secondaires autorisées dans les communes dépassant 20 %",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "Poids des résidences secondaires selon l'inventaire des logements de l'ARE (mars 2026, données au 31 décembre 2025) : 54,1 % à Val de Bagnes et 58,0 % à Crans-Montana",
+    "source": "https://www.offlist.ch/fr/journal/acheter-chalet-hors-marche-verbier-crans-montana"
+   },
+   {
+    "fait": "Exceptions : logements d'ancien droit (avant 2012), exploitation hôtelière ou para-hôtelière, bâtiments classés, granges et fermes historiques",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "La Lex Weber a freiné le mitage du territoire ; nuitées hôtelières et emplois touristiques ont continué de progresser en montagne",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "Taux de vacance sous 1 % dans les communes touristiques à prix moyens et élevés ; les ménages modestes (notamment jeunes et familles) partent ; les employeurs peinent à loger le personnel",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "Les propriétaires sont tentés de transformer des appartements de location en logements de villégiature bien plus lucratifs ; les résidences secondaires affichent 10 à 17 % de supplément de prix",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   },
+   {
+    "fait": "Le Conseil fédéral ne juge pas opportun de durcir la loi et étudie une meilleure utilisation des aides à la construction de logements d'utilité publique pour les communes de montagne",
+    "source": "https://www.rts.ch/info/suisse/2026/article/malgre-la-lex-weber-plus-19-000-residences-secondaires-creees-29451269.html"
+   }
+  ],
+  "sensible": false
+ }
+}
