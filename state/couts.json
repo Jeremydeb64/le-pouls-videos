@@ -5426,6 +5426,11 @@
    "date": "2026-12-19T13:12:23.607Z",
    "etiquette": "édition jour 2026-12-19",
    "usd": 0.8114
+  },
+  {
+   "date": "2026-12-19T23:20:52.168Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5718,12 +5723,12 @@
   "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005
  },
  "soldes": {
-  "date": "2026-12-19T13:12:23.633Z",
+  "date": "2026-12-19T23:20:52.217Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 27574,
+   "credits_utilises": 27932,
    "credits_mois": 37472,
-   "credits_restants": 9898,
+   "credits_restants": 9540,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
@@ -5732,5 +5737,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-19T13:12:24.177Z"
+ "maj": "2026-12-19T23:20:52.840Z"
 }
