@@ -4939,6 +4939,116 @@
    "unite": "tokens",
    "usd": 0.0039,
    "execution": "édition jour 2026-12-19"
+  },
+  {
+   "date": "2026-12-20T13:05:40.373Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95688,
+   "unite": "tokens",
+   "usd": 0.0112,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:07:09.634Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 62671,
+   "unite": "tokens",
+   "usd": 0.2358,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:07:09.634Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:07:44.399Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 47566,
+   "unite": "tokens",
+   "usd": 0.1346,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:07:44.399Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:09:36.962Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 78835,
+   "unite": "tokens",
+   "usd": 0.3011,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:09:36.962Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:09:49.738Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14553,
+   "unite": "tokens",
+   "usd": 0.0027,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:10:06.971Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 280,
+   "unite": "crédits",
+   "usd": 0.0224,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:10:10.025Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 65,
+   "unite": "secondes",
+   "usd": 0.004,
+   "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-20T13:11:45.634Z",
+   "contexte": "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 22346,
+   "unite": "tokens",
+   "usd": 0.0049,
+   "execution": "édition jour 2026-12-20"
   }
  ],
  "executions": [
@@ -5431,6 +5541,11 @@
    "date": "2026-12-19T23:20:52.168Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-20T13:11:45.639Z",
+   "etiquette": "édition jour 2026-12-20",
+   "usd": 0.7767
   }
  ],
  "par_jour": {
@@ -5655,6 +5770,12 @@
    "elevenlabs": 0.0326,
    "higgsfield": 0,
    "total": 0.8114
+  },
+  "2026-12-20": {
+   "anthropic": 0.7503,
+   "elevenlabs": 0.0264,
+   "higgsfield": 0,
+   "total": 0.7767
   }
  },
  "par_mois": {
@@ -5665,10 +5786,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 15.3174,
-   "elevenlabs": 0.6152,
+   "anthropic": 16.0677,
+   "elevenlabs": 0.6416,
    "higgsfield": 0,
-   "total": 15.9326
+   "total": 16.7093
   }
  },
  "par_video": {
@@ -5720,22 +5841,23 @@
   "2026-12-17-jour-gorges-du-trient-un-credit-valide-pour-les-sauver": 0.5933,
   "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete": 1.0108,
   "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541,
-  "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005
+  "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005,
+  "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais": 0.7655
  },
  "soldes": {
-  "date": "2026-12-19T23:20:52.217Z",
+  "date": "2026-12-20T13:11:45.656Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 27932,
+   "credits_utilises": 28222,
    "credits_mois": 37472,
-   "credits_restants": 9540,
+   "credits_restants": 9250,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -18.8563,
+   "credit_estime_restant_usd": -19.6066,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-19T23:20:52.840Z"
+ "maj": "2026-12-20T13:11:46.091Z"
 }

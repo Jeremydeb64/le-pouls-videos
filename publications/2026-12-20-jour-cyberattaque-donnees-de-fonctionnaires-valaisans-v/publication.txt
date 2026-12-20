@@ -1,0 +1,33 @@
+LE POULS
+Cyberattaque : données de fonctionnaires valaisans volées
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Des données de fonctionnaires valaisans ont été volées lors d'une cyberattaque : ce qu'on sait, ce qu'on ignore, et comment rester prudent.
+Sources : Le Temps, 24 heures, RTS, Swissinfo
+#Valais #Cyberattaque #FMEP #Liddes
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Temps : Des données de milliers de fonctionnaires valaisans dérobées lors d'une cyberattaque (https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque)
+- 24 heures : Cyberattaque en Valais, des milliers de fonctionnaires voient leurs données dérobées (https://www.24heures.ch/cyberattaque-des-donnees-de-fonctionnaires-valaisans-derobees-156100348410)
+- RTS : Cyberattaque en Valais : les données de fonctionnaires dérobées (https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html)
+- Swissinfo : Cyberattackers steal data of Swiss canton civil servants (https://www.swissinfo.ch/eng/various/cyberattack-data-on-valais-civil-servants-stolen/92574455)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 3) : La photo de salle serveurs (« data center server racks ») reste générique, sans enseigne. Le prestataire n'est pas nommé, donc le risque de confusion est faible.
+- important (scène 3) : Statement « Un prestataire informatique » dure 8,88 s (9,14 s à 18,02 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 1) : Repères hors zone de sécurité : le logo « VALAIS » et sa pastille sont à x ≈ 50 sur toutes les scènes, et le logo « /// » et la ligne « Sources » sont à x ≈ 50 à l'écran de fin.
+- important (scène 2) : Bandeau de photo : « PERSONNEL DE L'ÉTAT » et « DONNÉES VOLÉES » commencent à x ≈ 42 et le bandeau touche le bord gauche ; le titre « UNE CYBERATTAQUE EN VALAIS » commence à x ≈ 80, hors zone TikTok (x = 100 à 900).
+- important (scène 8) : Bandeau de photo : « TUNNEL DU GRAND-SAINT-BERNARD » et « SANS CONSÉQUENCE » commencent à x ≈ 42 ; le titre « LE TUNNEL ROUTIER » commence à x ≈ 55, hors zone de sécurité.
+- important (scène 5) : Stats « Selon la FMEP » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les grands chiffres et libellés commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 7) : Carte « Liddes » : le nom « Liddes » apparaît en titre et est répété en sous-titre sous la carte. Le titre et le libellé commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 11) : Recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les puces et libellés commencent à x ≈ 50. Sur l'image prélevée, l'item 3 « Prudence sur les e-mails » n'est pas encore visible.
+- important (scène 12) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.
+- mineur (scène 8) : Le titre « LE TUNNEL ROUTIER » répète le mot « tunnel » déjà présent dans le bandeau « TUNNEL DU GRAND-SAINT-BERNARD ».
+- mineur (scène 10) : La photo de la photoRonde montre une femme identifiable qui marche avec un téléphone : elle peut être perçue comme une victime potentielle de l'attaque, ce qui n'est pas le propos.

@@ -10,111 +10,6 @@
  "messages": [
   {
    "agent": "controleur",
-   "texte": "Photo 1 : remplace la femme par une image du Grand Conseil ou de Sion. Scène 5 : « 91 voix » devient « 91 députés ». Scène 10 : le sous-titre répète l'item 2, reformule-le. Vérifie que le chiffre 18 de la scène 7 et l'item 3 du recap s'affichent bien.",
-   "t": "2026-12-16T06:34:03.578Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.74 $ (Claude + ElevenLabs).",
-   "t": "2026-12-16T06:34:04.124Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-16T06:34:04.127Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 11242 crédits restants ce mois-ci.",
-   "t": "2026-12-17T13:05:03.555Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-17T13:05:03.561Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "235 articles lus, je regroupe par sujet.",
-   "t": "2026-12-17T13:05:11.989Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Gorges du Trient : un crédit validé pour les sauver ». Un site naturel valaisan fermé va rouvrir grâce à un crédit précis, et trois médias concordent sur le fait.",
-   "t": "2026-12-17T13:05:31.697Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du 24 Heures.",
-   "t": "2026-12-17T13:05:31.703Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-17T13:06:58.298Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les faits sont bons : 1,35 million, vote unanime mercredi 16 décembre, travaux en 2027-2028, réouverture envisagée en 2028-2029. Quelques corrections à faire. 1) Scène 9 : le Pont du Gueuroz n'est pas dans les sources et n'a rien à voir avec le projet. Remplace-le par une photo des gorges ou de Vernayaz. 2) Scène 6 : la légende « Ouvertes depuis 1860 » est sous « passerelles neuves ». Précise que ce sont les gorges qui datent de 1860 et que les passerelles datent de 1981. 3) Les scènes 2, 3 et 4 répètent le titre dans le sous-titre (« Gorges du Trient », « Vernayaz »). Varie les titres et la légende de la scène 4, qui ne doit pas laisser croire que la photo montre l'assemblée. 4) Trop de dates dans la voix : enlève 1860 ou 1981, ou « plus de 160 ans ». 5) Statement « Pas de balade avant 2028 » : parle plutôt d'une réouverture « espérée ».",
-   "t": "2026-12-17T13:07:38.221Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-17T13:07:38.225Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-17T13:08:38.783Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Vérifications faites : titre « Un site historique » (plus de répétition du nom), légende 1860 retirée, carte titrée « Bas-Valais », légende de la photo du vote neutre, « Pas de balade avant 2028 au mieux », facture finale dite dans la voix, scène photo recadrée sur « Gorges du Trient ». Il reste un bloquant : le libellé de la recap « Passerelles neuves » affirme un fait qui n'a pas encore eu lieu. Remplace-le par « Passerelles à renouveler » et la vidéo peut repasser en OK. La correction est simple, donc une validation humaine rapide suffit.",
-   "t": "2026-12-17T13:08:57.403Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je bloque ce sujet, il ne part pas au montage.",
-   "t": "2026-12-17T13:08:57.405Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.60 $ (Claude + ElevenLabs).",
-   "t": "2026-12-17T13:08:58.100Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-12-17T13:08:58.107Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 11242 crédits restants ce mois-ci.",
-   "t": "2026-12-17T18:18:34.623Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-17T18:18:34.625Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "255 articles lus, je regroupe par sujet.",
-   "t": "2026-12-17T18:18:43.245Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Lac des Toules : le solaire flottant s'arrête ». Une installation unique au monde s'arrête, et on peut dire simplement pourquoi : l'entretien coûte trop cher. Deux médias concordent, et la suspension du projet Gondosolar donne une suite concrète.",
-   "t": "2026-12-17T18:18:59.731Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-17T18:18:59.736Z"
-  },
-  {
-   "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
    "t": "2026-12-17T18:21:46.140Z"
   },
@@ -407,83 +302,115 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-19T13:12:24.187Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 9540 crédits restants ce mois-ci.",
+   "t": "2026-12-20T13:05:09.036Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-20T13:05:09.038Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "232 articles lus, je regroupe par sujet.",
+   "t": "2026-12-20T13:05:17.460Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Cyberattaque : des milliers de fonctionnaires valaisans voient leurs données dérobées ». Des données personnelles d'agents de l'État sont volées : c'est un enjeu direct pour des milliers de Valaisans, confirmé par plusieurs médias. Le nombre exact de personnes touchées et la réponse officielle restent à vérifier.",
+   "t": "2026-12-20T13:05:40.374Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Temps.",
+   "t": "2026-12-20T13:05:40.380Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-20T13:07:09.637Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Deux points à reprendre. 1) Le chiffre des 600 policiers vient du pirate : dis-le à l'écran (« Selon le pirate ») et dans la voix. 2) La frise ne colle pas à la voix : le kicker dit « Ce que l'on sait » alors que la voix parle de ce qu'on ignore, et les dates 19 et 20 décembre ne sont ni dites ni dans les faits. Remplace-la par un statement « Le nombre de victimes reste *inconnu* ». Corrige aussi le calage du 20000 (segment 1) et ajoute le fait sur Liddes (« activité non touchée ») dans `faits`.",
+   "t": "2026-12-20T13:07:44.400Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-20T13:07:44.403Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-20T13:09:36.964Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : attribution « Selon le pirate » et « Non confirmé » pour les 600 policiers, frise remplacée par le statement « Le nombre de victimes reste inconnu », fait Liddes ajouté aux faits, phrase du tunnel complétée, bigFigure 20000 calé sur le segment 1 et photo neutre pour le prestataire. Aucun nouveau point bloquant.",
+   "t": "2026-12-20T13:09:49.739Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-20T13:09:49.741Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 10 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-20T13:10:10.029Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-20T13:10:10.861Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-20T13:10:10.957Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Lysippos / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-20T13:10:11.442Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Jerónimo  Roure / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-20T13:10:11.738Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-20T13:10:11.741Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-20T13:11:12.275Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois scènes à reprendre : le statement « Un prestataire informatique » dépasse 6 s, et les recaps et stats n'affichent pas de sous-titre sur l'image prélevée. Il faut aussi décaler vers l'intérieur de x = 100 les bandeaux de photo, le logo VALAIS, les puces et la fin de vidéo. Tu peux raccourcir la voix du statement et vérifier le sous-titre sur les scènes stats et recap ?",
+   "t": "2026-12-20T13:11:45.635Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.78 $ (Claude + ElevenLabs).",
+   "t": "2026-12-20T13:11:46.096Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-20T13:11:46.098Z"
   }
  ],
- "maj": "2026-12-19T13:12:42.646Z",
+ "maj": "2026-12-20T13:11:59.192Z",
  "episodes": [
-  {
-   "id": "2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine",
-   "titre": "Patrimoine valaisan : des communes à la traîne",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 11,
-     "constat": "L'item 2 du récapitulatif et le segment 57 à 59 disent « le Canton ne peut forcer » (sans « pas »). La formule est grammaticalement incomplète, même si la nuance « pour les bâtiments locaux » est bien présente.",
-     "correction_demandee": "Écris « ne peut pas forcer » dans l'item 2 et dans la voix (« le Canton dit ne pas pouvoir forcer » est déjà correct à l'oral, vérifie seulement l'écran)."
-    },
-    {
-     "gravite": "important",
-     "scene": 0,
-     "constat": "Sur l'image prélevée au début de la scène bigFigure, le « 11 » est en cours de comptage et « COMMUNES SUR 122 » est coupé par le bas, alors que le sous-titre affiche « Seules 18 communes ». Si c'est une animation d'entrée, l'image reste à vérifier.",
-     "correction_demandee": "Vérifier que le compteur et le libellé sont entièrement affichés avant la première image de contrôle, ou prélever l'image plus tard dans la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Sur l'image prélevée de la frise, seul l'item 1 « Étape 1 / Recenser les bâtiments » est visible. L'item 2 « Les mettre sous protection » (prévu à 3,76 s) n'apparaît pas.",
-     "correction_demandee": "Vérifier l'apparition de l'item 2 à 3,76 s et prélever une image où les deux items sont visibles."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Sur l'image prélevée du récapitulatif, seul l'item 1 est visible. Les items 2 « Bâtiments locaux : le Canton ne peut forcer » (5,1 s) et 3 « 4 sites jugés menacés » (9,32 s) n'apparaissent pas à cet instant.",
-     "correction_demandee": "Vérifier que chaque item apparaît à son horodatage et contrôler une image où la liste complète est visible."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Redondance dans la carte : le titre « Monthey, Fully, Vex » est répété à l'identique par le sous-titre situé juste en dessous.",
-     "correction_demandee": "Supprimer le sous-titre répété ou le remplacer par une information différente (par exemple « Quatre sites jugés menacés » déjà en pastille, ou le nombre de sites)."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "La photo de fond (lac de montagne avec chalets) illustre mal le titre « Aucune défense juridique » et la recherche « Valais village street ». Elle n'est pas trompeuse, mais le lien avec un bâtiment non protégé reste faible.",
-     "correction_demandee": "Choisir une photo de village ou de bâtiment valaisan plus proche du sujet si une option est disponible."
-    }
-   ],
-   "description_tiktok": "Seules 18 communes valaisannes sur 122 ont un inventaire validé de leurs bâtiments à protéger. Pour les bâtiments locaux, le Canton dit ne pas pouvoir les forcer.\nSources : Le Temps, Le Nouvelliste, 20 minutes, État du Valais\n#Valais #Patrimoine #Monthey #Fully #Vex",
-   "sources": [
-    {
-     "media": "Le Temps",
-     "titre": "Pour les défenseurs du patrimoine, «de nombreuses communes valaisannes refusent de respecter la loi»",
-     "url": "https://www.letemps.ch/suisse/valais/pour-les-defenseurs-du-patrimoine-de-nombreuses-communes-valaisannes-refusent-de-respecter-la-loi"
-    },
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Bâtiments historiques en danger en Valais",
-     "url": "https://www.lenouvelliste.ch/valais/chablais-valaisan/monthey-district/monthey-commune/batiments-historiques-en-danger-en-valais-nous-sommes-en-passe-deffacer-completement-un-pan-de-lhistoire-du-canton-1523764"
-    },
-    {
-     "media": "20 minutes",
-     "titre": "Patrimoine suisse dénonce la menace sur les sites historiques en Valais",
-     "url": "https://www.20min.ch/fr/story/valais-patrimoine-suisse-veut-sauver-des-batiments-menaces-103677599"
-    },
-    {
-     "media": "État du Valais",
-     "titre": "Guide inventaire, classement, mise sous protection 2023",
-     "url": "https://www.vs.ch/documents/208226/27089224/Guide+inventaire+classement+mise+sous+protection+2023.pdf/64e86ce5-769e-27ab-c4ef-d3d22a5938c0?t=1698931075513&v=1.0"
-    }
-   ],
-   "mp4": "out/batiments-historiques-en-valais-des-communes-qui-n/2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.6576,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine/LePouls_2026-12-02-jour-patrimoine-valaisan-des-communes-a-la-traine.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1bcYa18Hv0xDFk42jQsXk7ZlsSGTdODez",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/31"
-  },
   {
    "id": "2026-12-03-jour-valeur-locative-la-fin-d-un-impot-un-nouveau-pour-",
    "titre": "Valeur locative : la fin d'un impôt, un nouveau pour les chalets",
@@ -2042,6 +1969,109 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence/LePouls_2026-12-19-jour-lex-weber-dix-ans-apres-toujours-plus-de-residence.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1dNIjl6WfLOpzgjE9qVIGL9_1gqrrWykf",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/47"
+  },
+  {
+   "id": "2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v",
+   "titre": "Cyberattaque : données de fonctionnaires valaisans volées",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 3,
+     "constat": "La photo de salle serveurs (« data center server racks ») reste générique, sans enseigne. Le prestataire n'est pas nommé, donc le risque de confusion est faible.",
+     "correction_demandee": "Aucune modification en phase texte. Vérifier sur les images que rien ne désigne un prestataire précis (logo, enseigne, nom de société)."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Statement « Un prestataire informatique » dure 8,88 s (9,14 s à 18,02 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Raccourcir la voix de cette scène à 6 s maximum, ou la découper en deux scènes (par exemple « Un prestataire » puis « informatique »)."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Repères hors zone de sécurité : le logo « VALAIS » et sa pastille sont à x ≈ 50 sur toutes les scènes, et le logo « /// » et la ligne « Sources » sont à x ≈ 50 à l'écran de fin.",
+     "correction_demandee": "Replacer le logo de rubrique et les éléments de bordure à x ≥ 100 sur toutes les scènes, y compris l'écran de fin."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Bandeau de photo : « PERSONNEL DE L'ÉTAT » et « DONNÉES VOLÉES » commencent à x ≈ 42 et le bandeau touche le bord gauche ; le titre « UNE CYBERATTAQUE EN VALAIS » commence à x ≈ 80, hors zone TikTok (x = 100 à 900).",
+     "correction_demandee": "Décaler le bandeau et le titre à l'intérieur de x = 100 à 900, ou réduire la largeur du titre pour qu'il tienne dans la zone."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Bandeau de photo : « TUNNEL DU GRAND-SAINT-BERNARD » et « SANS CONSÉQUENCE » commencent à x ≈ 42 ; le titre « LE TUNNEL ROUTIER » commence à x ≈ 55, hors zone de sécurité.",
+     "correction_demandee": "Replacer le bandeau et le titre dans la zone x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Stats « Selon la FMEP » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les grands chiffres et libellés commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Vérifier que le sous-titre apparaît pendant toute la scène, et décaler les chiffres et libellés à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Carte « Liddes » : le nom « Liddes » apparaît en titre et est répété en sous-titre sous la carte. Le titre et le libellé commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Supprimer le libellé répété sous le titre (ou remplacer par une précision utile) et décaler titre et libellé à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les puces et libellés commencent à x ≈ 50. Sur l'image prélevée, l'item 3 « Prudence sur les e-mails » n'est pas encore visible.",
+     "correction_demandee": "Vérifier la présence du sous-titre sur toute la scène, décaler les puces et libellés à x ≥ 100, et vérifier que les trois items sont affichés à leur moment d'apparition."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Décaler ces éléments à x ≥ 100."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "Le titre « LE TUNNEL ROUTIER » répète le mot « tunnel » déjà présent dans le bandeau « TUNNEL DU GRAND-SAINT-BERNARD ».",
+     "correction_demandee": "Reformuler le titre, par exemple « Un ouvrage *routier* » ou « Le *Grand-Saint-Bernard* »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 10,
+     "constat": "La photo de la photoRonde montre une femme identifiable qui marche avec un téléphone : elle peut être perçue comme une victime potentielle de l'attaque, ce qui n'est pas le propos.",
+     "correction_demandee": "Choisir une photo d'illustration plus neutre (smartphone seul, main sur un écran) ou dont la personne n'est pas identifiable."
+    }
+   ],
+   "description_tiktok": "Des données de fonctionnaires valaisans ont été volées lors d'une cyberattaque : ce qu'on sait, ce qu'on ignore, et comment rester prudent.\nSources : Le Temps, 24 heures, RTS, Swissinfo\n#Valais #Cyberattaque #FMEP #Liddes",
+   "sources": [
+    {
+     "media": "Le Temps",
+     "titre": "Des données de milliers de fonctionnaires valaisans dérobées lors d'une cyberattaque",
+     "url": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Cyberattaque en Valais, des milliers de fonctionnaires voient leurs données dérobées",
+     "url": "https://www.24heures.ch/cyberattaque-des-donnees-de-fonctionnaires-valaisans-derobees-156100348410"
+    },
+    {
+     "media": "RTS",
+     "titre": "Cyberattaque en Valais : les données de fonctionnaires dérobées",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html"
+    },
+    {
+     "media": "Swissinfo",
+     "titre": "Cyberattackers steal data of Swiss canton civil servants",
+     "url": "https://www.swissinfo.ch/eng/various/cyberattack-data-on-valais-civil-servants-stolen/92574455"
+    }
+   ],
+   "mp4": "out/cyberattaque-des-milliers-de-fonctionnaires-valais/2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.7655,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v/LePouls_2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1ET__WYiAydV4w9gTwDvRXck1kWLuUWnR",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/48"
   }
  ]
 }

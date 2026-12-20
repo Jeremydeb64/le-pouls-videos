@@ -1,0 +1,465 @@
+{
+ "id": "2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v",
+ "rubrique": "VALAIS",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v.mp3",
+ "duration": 66.9,
+ "captions": [
+  [
+   0.1,
+   1.5,
+   "Un pirate affirme avoir volé"
+  ],
+  [
+   1.54,
+   2.94,
+   "près de 20’000 adresses e-mail"
+  ],
+  [
+   3,
+   4.02,
+   "de fonctionnaires valaisans."
+  ],
+  [
+   4.72,
+   5.66,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.86,
+   7.42,
+   "et aujourd'hui, une cyberattaque"
+  ],
+  [
+   7.46,
+   8.84,
+   "contre le personnel de l'État."
+  ],
+  [
+   9.24,
+   10.94,
+   "Elle a visé un prestataire informatique"
+  ],
+  [
+   10.98,
+   12.54,
+   "de la FMEP, la fédération"
+  ],
+  [
+   12.58,
+   14.42,
+   "des enseignants et du personnel de l'État."
+  ],
+  [
+   14.82,
+   16.06,
+   "Elle date du 9 décembre."
+  ],
+  [
+   16.56,
+   17.54,
+   "Que contiennent ces données ?"
+  ],
+  [
+   18.12,
+   19.62,
+   "Des noms, des dates de naissance,"
+  ],
+  [
+   19.8,
+   20.82,
+   "des adresses privées"
+  ],
+  [
+   20.88,
+   21.86,
+   "et parfois la fonction."
+  ],
+  [
+   22.28,
+   23.92,
+   "Selon la FMEP, ni mot de passe"
+  ],
+  [
+   23.98,
+   25.4,
+   "ni donnée bancaire n'ont été volés."
+  ],
+  [
+   25.9,
+   26.92,
+   "Mais un point inquiète :"
+  ],
+  [
+   27.2,
+   28.14,
+   "le pirate affirme que"
+  ],
+  [
+   28.16,
+   29.4,
+   "près de 600 adresses"
+  ],
+  [
+   29.46,
+   30.6,
+   "concerneraient des policiers."
+  ],
+  [
+   31.04,
+   31.76,
+   "Il a aussi touché"
+  ],
+  [
+   31.8,
+   32.68,
+   "la commune de Liddes,"
+  ],
+  [
+   32.86,
+   33.74,
+   "qui a porté plainte"
+  ],
+  [
+   33.84,
+   34.9,
+   "et dit que son activité"
+  ],
+  [
+   34.94,
+   35.6,
+   "n'est pas touchée."
+  ],
+  [
+   36.16,
+   37.44,
+   "Le tunnel du Grand-Saint-Bernard"
+  ],
+  [
+   37.48,
+   38.22,
+   "est visé aussi :"
+  ],
+  [
+   38.54,
+   40.36,
+   "le pirate a récupéré l'adresse e-mail"
+  ],
+  [
+   40.4,
+   41.42,
+   "de sa salle de commande,"
+  ],
+  [
+   41.86,
+   43.62,
+   "sans conséquence selon son directeur."
+  ],
+  [
+   44.46,
+   45.18,
+   "Ce qu'on ignore :"
+  ],
+  [
+   45.46,
+   46.94,
+   "le nombre exact de victimes."
+  ],
+  [
+   47.24,
+   48.16,
+   "Une plainte est déposée,"
+  ],
+  [
+   48.48,
+   49.34,
+   "la police enquête."
+  ],
+  [
+   49.88,
+   50.52,
+   "Et concrètement ?"
+  ],
+  [
+   51,
+   51.98,
+   "Méfie-toi des messages"
+  ],
+  [
+   52.02,
+   53.7,
+   "qui citent ton nom ou ton adresse."
+  ],
+  [
+   54.06,
+   54.6,
+   "Dans le doute,"
+  ],
+  [
+   54.84,
+   56.08,
+   "ne clique sur aucun lien."
+  ],
+  [
+   56.64,
+   57.3,
+   "À retenir :"
+  ],
+  [
+   57.54,
+   58.76,
+   "des données personnelles volées,"
+  ],
+  [
+   59.02,
+   59.9,
+   "pas de mot de passe pris,"
+  ],
+  [
+   60.28,
+   61.96,
+   "de la prudence avec tes e-mails."
+  ],
+  [
+   62.66,
+   63.7,
+   "C'était Lucie, pour Le Pouls."
+  ],
+  [
+   64.3,
+   65.1,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "bigFigure",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Selon le pirate",
+    "prefix": "Près de",
+    "value": 20000,
+    "label": "adresses e-mail",
+    "at": 1.54
+   },
+   "to": 4.62
+  },
+  {
+   "type": "photo",
+   "from": 4.62,
+   "theme": "green",
+   "props": {
+    "recherche": "Sion Valais",
+    "kicker": "Valais",
+    "title": "Une *cyberattaque* en Valais",
+    "nom": "Personnel de l'État",
+    "role": "Données volées",
+    "src": "photo-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v-1.jpg",
+    "credit": "Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 9.14
+  },
+  {
+   "type": "statement",
+   "from": 9.14,
+   "theme": "green",
+   "props": {
+    "text": "Un *prestataire* informatique"
+   },
+   "to": 18.02
+  },
+  {
+   "type": "statement",
+   "from": 18.02,
+   "theme": "green",
+   "props": {
+    "kicker": "Ce qui a été volé",
+    "text": "Noms, *adresses*, dates de naissance"
+   },
+   "to": 22.18
+  },
+  {
+   "type": "stats",
+   "from": 22.18,
+   "theme": "green",
+   "props": {
+    "kicker": "Selon la FMEP",
+    "items": [
+     {
+      "value": 0,
+      "label": "mot de passe volé",
+      "at": 0.1
+     },
+     {
+      "value": 0,
+      "label": "compte bancaire volé",
+      "at": 1.8
+     }
+    ]
+   },
+   "to": 27.1
+  },
+  {
+   "type": "bigFigure",
+   "from": 27.1,
+   "theme": "green",
+   "props": {
+    "kicker": "Non confirmé",
+    "prefix": "Près de",
+    "value": 600,
+    "label": "adresses de policiers",
+    "at": 1.06
+   },
+   "to": 30.94
+  },
+  {
+   "type": "carte",
+   "from": 30.94,
+   "theme": "green",
+   "props": {
+    "kicker": "Commune visée",
+    "communes": [
+     "Liddes"
+    ],
+    "titre": "Liddes",
+    "at": 0.86
+   },
+   "to": 36.06
+  },
+  {
+   "type": "photo",
+   "from": 36.06,
+   "theme": "green",
+   "props": {
+    "recherche": "Great St Bernard Tunnel",
+    "kicker": "Aussi visé",
+    "title": "Le *tunnel* routier",
+    "nom": "Tunnel du Grand-Saint-Bernard",
+    "role": "Sans conséquence",
+    "src": "photo-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v-7.jpg",
+    "credit": "Photo : Lysippos / Wikimedia Commons, CC BY-SA 3.0"
+   },
+   "to": 44.36
+  },
+  {
+   "type": "statement",
+   "from": 44.36,
+   "theme": "green",
+   "props": {
+    "kicker": "Ce qu'on ignore",
+    "text": "Le nombre de victimes reste *inconnu*"
+   },
+   "to": 49.78
+  },
+  {
+   "type": "photoRonde",
+   "from": 49.78,
+   "theme": "green",
+   "props": {
+    "recherche": "smartphone email",
+    "kicker": "Que faire ?",
+    "title": "Un message *suspect* ?",
+    "legende": "Ne clique sur aucun lien",
+    "src": "photo-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v-9.jpg",
+    "credit": "Photo : Jerónimo  Roure / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 56.54
+  },
+  {
+   "type": "recap",
+   "from": 56.54,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Données personnelles",
+      "at": 1
+     },
+     {
+      "n": 2,
+      "label": "Pas de mot de passe",
+      "at": 2.48
+     },
+     {
+      "n": 3,
+      "label": "Prudence sur les e-mails",
+      "at": 3.74
+     }
+    ]
+   },
+   "to": 62.56
+  },
+  {
+   "type": "outro",
+   "from": 62.56,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Temps, 24 heures, RTS, Swissinfo"
+   },
+   "to": 66.9
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Le Temps",
+    "titre": "Des données de milliers de fonctionnaires valaisans dérobées lors d'une cyberattaque",
+    "url": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Cyberattaque en Valais, des milliers de fonctionnaires voient leurs données dérobées",
+    "url": "https://www.24heures.ch/cyberattaque-des-donnees-de-fonctionnaires-valaisans-derobees-156100348410"
+   },
+   {
+    "media": "RTS",
+    "titre": "Cyberattaque en Valais : les données de fonctionnaires dérobées",
+    "url": "https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html"
+   },
+   {
+    "media": "Swissinfo",
+    "titre": "Cyberattackers steal data of Swiss canton civil servants",
+    "url": "https://www.swissinfo.ch/eng/various/cyberattack-data-on-valais-civil-servants-stolen/92574455"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Cyberattaque du 9 décembre contre un prestataire informatique, signalée par la FMEP dès mercredi",
+    "source": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+   },
+   {
+    "fait": "Le pirate affirme avoir volé près de 20’000 adresses e-mail (chiffre revendiqué, non confirmé)",
+    "source": "https://www.swissinfo.ch/eng/various/cyberattack-data-on-valais-civil-servants-stolen/92574455"
+   },
+   {
+    "fait": "Noms, dates de naissance, adresses privées, e-mails et parfois fonction volés ; selon la FMEP ni mot de passe ni donnée bancaire",
+    "source": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+   },
+   {
+    "fait": "Près de 600 adresses porteraient sur des membres de la police (selon ce que revendique le hacker)",
+    "source": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+   },
+   {
+    "fait": "La FMEP a déposé plainte et informé le préposé cantonal ; la police a lancé une investigation préliminaire",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html"
+   },
+   {
+    "fait": "Liddes a porté plainte ; données personnelles mais non sensibles selon sa présidente ; l'activité de la commune n'est pas remise en cause",
+    "source": "https://www.24heures.ch/cyberattaque-des-donnees-de-fonctionnaires-valaisans-derobees-156100348410"
+   },
+   {
+    "fait": "Tunnel du Grand-Saint-Bernard : le hacker a récupéré l'adresse e-mail de la salle de commande, pas de conséquence selon le directeur, système d'exploitation séparé, pas de rançon",
+    "source": "https://www.letemps.ch/suisse/valais/des-donnees-de-milliers-de-fonctionnaires-valaisans-derobees-lors-d-une-cyberattaque"
+   },
+   {
+    "fait": "La revendication a été relayée samedi soir (19 décembre) par un site qui recense les revendications de hackers",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/cyberattaque-en-valais-les-donnees-de-fonctionnaires-derobees-29453884.html"
+   }
+  ],
+  "sensible": false
+ }
+}

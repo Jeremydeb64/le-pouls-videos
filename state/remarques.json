@@ -1,53 +1,5 @@
 [
  {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène versus « Deux regards sur la clause » : sur l'image prélevée, le point de la carte « Selon les communes » est coupé en « Pas à mettre au » (la fin de la phrase n'est pas visible). Si c'est une animation (point à 2,58 s), l'image reste à vérifier."
- },
- {
-  "date": "mercredi, 9 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Scène recap « À retenir » : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « Clause hors budget » (4,7 s) n'apparaît pas à cet instant. Le sous-titre « jusqu'à 38 millions en plus » reprend le contenu de l'item 2."
- },
- {
-  "date": "jeudi, 10 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Scène barres « Postes menacés (selon Unia) » (17,9 s à 24,76 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seule la barre Suisse est visible à cet instant, Bâle et Monthey ne sont pas encore affichés."
- },
- {
-  "date": "jeudi, 10 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Scène recap « À retenir » (53,48 s à 60,38 s) : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Canton préoccupé » (3,8 s) n'apparaît pas à cet instant. Aucun sous-titre distinct n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "jeudi, 10 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Scène photo « Un canton préoccupé » : la carte « CONSEIL D'ÉTAT / VALAIS » commence au bord gauche de l'écran (x ≈ 0) et son texte débute à x ≈ 42, hors de la zone de sécurité TikTok (x = 100 à 900)."
- },
- {
-  "date": "jeudi, 10 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "Scène photoRonde « Un site important » : le mot « important » est répété dans le titre et dans le sous-titre « que Monthey reste très important pour elle. », ce qui alourdit la compréhension."
- },
- {
-  "date": "vendredi, 11 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "À 0 s, le fragment « 0,8 %: » (texte de la scène statement suivante) apparaît sous la photo pendant que le titre « DES SALAIRES EN JEU » est encore en animation et coupé par le bas."
- },
- {
-  "date": "vendredi, 11 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas / Wikimedia Commons… »), il est peu lisible et placé au milieu de l'écran."
- },
- {
   "date": "vendredi, 11 décembre 2026",
   "gravite": "important",
   "type": "stats",
@@ -354,5 +306,52 @@
   "gravite": "important",
   "type": "statement",
   "constat": "Recap « À retenir » : le sous-titre « résidences secondaires en 10 ans ; » répète l'item 1 « Des résidences en hausse » et comporte un point-virgule orphelin."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Un prestataire informatique » dure 8,88 s (9,14 s à 18,02 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Repères hors zone de sécurité : le logo « VALAIS » et sa pastille sont à x ≈ 50 sur toutes les scènes, et le logo « /// » et la ligne « Sources » sont à x ≈ 50 à l'écran de fin."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Bandeau de photo : « PERSONNEL DE L'ÉTAT » et « DONNÉES VOLÉES » commencent à x ≈ 42 et le bandeau touche le bord gauche ; le titre « UNE CYBERATTAQUE EN VALAIS » commence à x ≈ 80, hors zone TikTok (x = 100 à 900)."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Bandeau de photo : « TUNNEL DU GRAND-SAINT-BERNARD » et « SANS CONSÉQUENCE » commencent à x ≈ 42 ; le titre « LE TUNNEL ROUTIER » commence à x ≈ 55, hors zone de sécurité."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Stats « Selon la FMEP » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les grands chiffres et libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Carte « Liddes » : le nom « Liddes » apparaît en titre et est répété en sous-titre sous la carte. Le titre et le libellé commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les puces et libellés commencent à x ≈ 50. Sur l'image prélevée, l'item 3 « Prudence sur les e-mails » n'est pas encore visible."
+ },
+ {
+  "date": "dimanche, 20 décembre 2026",
+  "gravite": "important",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
  }
 ]
