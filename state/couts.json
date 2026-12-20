@@ -5546,6 +5546,11 @@
    "date": "2026-12-20T13:11:45.639Z",
    "etiquette": "édition jour 2026-12-20",
    "usd": 0.7767
+  },
+  {
+   "date": "2026-12-20T23:46:54.020Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -5845,7 +5850,7 @@
   "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais": 0.7655
  },
  "soldes": {
-  "date": "2026-12-20T13:11:45.656Z",
+  "date": "2026-12-20T23:46:54.100Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 28222,
@@ -5859,5 +5864,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-20T13:11:46.091Z"
+ "maj": "2026-12-20T23:46:54.706Z"
 }
