@@ -1,0 +1,35 @@
+LE POULS
+Blatten : un téléphérique ouvert toute l'année
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Un téléphérique de 1,5 km rend Blatten accessible toute l'année, en attendant la nouvelle route.
+Sources : RTS, Le Temps, Watson
+#Valais #Blatten #Lötschental #Téléphérique
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Le téléphérique provisoire qui doit faciliter l'accès à la région de Blatten a été inauguré (https://www.rts.ch/info/regions/valais/2026/article/blatten-le-telepherique-provisoire-d-acces-est-inaugure-29455263.html)
+- Le Temps : Un téléphérique garantit désormais l'accès permanent au village (https://www.letemps.ch/suisse/valais/une-installation-necessaire-a-la-reconstruction-de-blatten-un-telepherique-garantit-desormais-l-acces-permanent-au-village)
+- Watson : Un téléphérique permet désormais d'accéder à Blatten en toute saison (https://www.watson.ch/fr/suisse/valais/481615529-un-telepherique-permet-desormais-d-acceder-a-blatten-en-toute-saison)
+
+=== CONTRÔLE ===
+Décision : BLOQUE
+- mineur (scène 5) : Le kicker « Selon Franz Ruppen » est posé sur une photo de village qui n'est pas son portrait. La légende est attribuée et la correction permettait cette option, mais le kicker peut encore prêter à confusion.
+- mineur (scène 0) : `sensible` reste à false alors que le sujet découle de l'éboulement. Le texte reste sobre et ne contient ni effet festif ni reconstitution.
+- bloquant (scène 7) : Carte « Coût final » : le libellé « millions » est coupé par le bas de la carte. Le chiffre affiché est 9,8, alors que l'épisode indique 10,1. La flèche « ↓ » est orientée vers le bas alors que le texte annonce « +9 % ».
+- important (scène 1) : Statement « Le téléphérique » : le titre « TÉLÉPHÉRIQUE » commence à x ≈ 70, hors zone de sécurité TikTok (x = 100 à 900).
+- important (scène 2) : Carte « Lötschental » : la pastille « TÉLÉPHÉRIQUE PROVISOIRE », la carte, le logo « VALAIS » commencent à x ≈ 50, hors zone de sécurité. Aucun sous-titre visible sur l'image prélevée au début de la scène.
+- important (scène 3) : Frise « Après l'éboulement » : la pastille, le repère et les dates/libellés commencent à x ≈ 50 et 85, hors zone de sécurité.
+- important (scène 4) : Stats « En bref » : les grands chiffres « 2 » et « 8 », la pastille et le logo commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 5) : Statement « Un outil quotidien » dure 6,74 s (32,74 s à 39,48 s), au-delà de la limite de 6 s. « QUOTIDIEN » commence à x ≈ 85, hors zone de sécurité.
+- important (scène 6) : Frise « Un chantier express » : la pastille et la date commencent à x ≈ 50 et 85. Le sous-titre « entre la première séance » commence à x ≈ 67, hors zone de sécurité.
+- important (scène 8) : Stats « Pour les habitants » : le chiffre « 86 » et le libellé « logements ouverts » commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 9) : Frise « Service provisoire » : la pastille, le repère et les libellés commencent à x ≈ 50 et 85, hors zone de sécurité.
+- important (scène 10) : Recap « À retenir » : les puces et libellés commencent à x ≈ 50, hors zone de sécurité. Aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.
+- important (scène 11) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.
+- mineur (scène 7) : Aucun sous-titre visible sur l'image prélevée pendant la voix.

@@ -5119,6 +5119,126 @@
    "unite": "tokens",
    "usd": 0.003,
    "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:37:50.592Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95916,
+   "unite": "tokens",
+   "usd": 0.0109,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:39:14.202Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 54316,
+   "unite": "tokens",
+   "usd": 0.2168,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:39:14.202Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:39:54.159Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 50341,
+   "unite": "tokens",
+   "usd": 0.1436,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:39:54.159Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:41:17.025Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 37794,
+   "unite": "tokens",
+   "usd": 0.1901,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:41:28.318Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 15185,
+   "unite": "tokens",
+   "usd": 0.0025,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:41:48.472Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 316,
+   "unite": "crédits",
+   "usd": 0.0253,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:41:51.589Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 75,
+   "unite": "secondes",
+   "usd": 0.0046,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:43:27.527Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20148,
+   "unite": "tokens",
+   "usd": 0.0039,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:43:45.063Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 14443,
+   "unite": "tokens",
+   "usd": 0.0481,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T21:45:10.032Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20089,
+   "unite": "tokens",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-21"
   }
  ],
  "executions": [
@@ -5626,6 +5746,11 @@
    "date": "2026-12-21T13:09:40.503Z",
    "etiquette": "édition jour 2026-12-21",
    "usd": 0.6105
+  },
+  {
+   "date": "2026-12-21T21:45:10.039Z",
+   "etiquette": "édition jour 2026-12-21",
+   "usd": 0.6796
   }
  ],
  "par_jour": {
@@ -5858,10 +5983,10 @@
    "total": 0.7767
   },
   "2026-12-21": {
-   "anthropic": 0.6105,
-   "elevenlabs": 0,
+   "anthropic": 1.2602,
+   "elevenlabs": 0.0299,
    "higgsfield": 0,
-   "total": 0.6105
+   "total": 1.2901
   }
  },
  "par_mois": {
@@ -5872,10 +5997,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 16.6782,
-   "elevenlabs": 0.6416,
+   "anthropic": 17.3279,
+   "elevenlabs": 0.6715,
    "higgsfield": 0,
-   "total": 17.3198
+   "total": 17.9994
   }
  },
  "par_video": {
@@ -5929,22 +6054,23 @@
   "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541,
   "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005,
   "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais": 0.7655,
-  "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag": 0.6002
+  "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag": 0.6002,
+  "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible": 0.6687
  },
  "soldes": {
-  "date": "2026-12-21T13:09:40.544Z",
+  "date": "2026-12-21T21:45:10.064Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 28626,
+   "credits_utilises": 28953,
    "credits_mois": 37472,
-   "credits_restants": 8846,
+   "credits_restants": 8519,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -20.2171,
+   "credit_estime_restant_usd": -20.8668,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-21T13:09:40.925Z"
+ "maj": "2026-12-21T21:45:10.589Z"
 }
