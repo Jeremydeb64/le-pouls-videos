@@ -3,76 +3,11 @@
  "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
-  "controleur": "termine",
+  "scenariste": "travaille",
+  "controleur": "travaille",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-17T18:21:46.140Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Faits OK : tous les chiffres, dates et noms sont retrouvés dans les sources, y compris les 1810 m, 2019, 2024-2028, les exigences de sécurité et le rapport de novembre 2024. Sujet non sensible, pas de votation. À corriger : 1) la frise (scène 5) a des libellés qui ne collent pas à la voix et un ordre non chronologique : « Pilote arrêté » est calé sur « Il n'a pas pu se faire ». 2) La légende « Neige, glace et vents violents » est inventée : reste sur « conditions météo extrêmes ». 3) Attribue à Romande Energie la conclusion « la météo fait grimper la facture ». 4) Mets le jugement du Tribunal cantonal au passé ou « récemment » : il date de vendredi dernier. 5) Mineur : ajoute un titre à la carte Gondo et nuance « Un avenir possible ».",
-   "t": "2026-12-17T18:22:26.696Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-17T18:22:26.700Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-17T18:23:35.146Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites. Il reste une remarque mineure sur le libellé de la frise, facultative.",
-   "t": "2026-12-17T18:23:44.593Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-17T18:23:44.595Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 16 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-17T18:24:13.124Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-17T18:24:13.976Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-17T18:24:14.185Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-17T18:24:14.384Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Paebi / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-17T18:24:15.150Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-17T18:24:15.348Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-17T18:24:15.351Z"
-  },
   {
    "agent": "controleur",
    "texte": "Je regarde les images clés de la vidéo.",
@@ -407,76 +342,75 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-20T13:11:46.098Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 8846 crédits restants ce mois-ci.",
+   "t": "2026-12-21T13:05:09.027Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-21T13:05:09.031Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "214 articles lus, je regroupe par sujet.",
+   "t": "2026-12-21T13:05:16.397Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Blatten : un téléphérique garantit l'accès au village toute l'année ». Un téléphérique qui sort un village valaisan de l'isolement, avec des chiffres simples (1,5 km, accès toute l'année) et trois médias concordants publiés aujourd'hui.",
+   "t": "2026-12-21T13:05:29.537Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Temps.",
+   "t": "2026-12-21T13:05:29.544Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-21T13:07:48.294Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits principaux sont bons : 1,5 km, 5 min, 2 cabines de 8 places, 10,1 millions contre 9,3, 13 et 21 décembre, route de secours depuis Weissenried. À corriger : (1) la citation de Franz Ruppen « vie quotidienne » et « pas une attraction » ne sont pas sourcées. Ajoute-les aux faits ou reformule avec ce qui est vérifié. (2) Le retour des habitants pendant les fêtes n'est pas sourcé. (3) La photo de la scène 7 est un téléphérique générique légendé comme le vrai : cherche une vraie photo ou neutralise la légende. (4) Allège les chiffres : enlève le doublon « 5 minutes » de la scène stats et un chiffre secondaire dans la voix. (5) Attribue les 86 logements à la commune. (6) Ajoute Blick aux sources ou change la source de l'éboulement. Garde un ton sobre.",
+   "t": "2026-12-21T13:08:22.881Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-21T13:08:22.885Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-21T13:09:25.740Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Il reste un chiffre non sourcé : « 5 minutes de cabine ». Ajoute sa source dans `faits` (ou remplace par 1,5 km), puis l'épisode est bon. Les autres corrections demandées sont faites : citation de Ruppen sourcée, habitants et fêtes sourcés, photo du vrai téléphérique, attribution des 86 logements, Blick retiré, phrases « Mais » réglées.",
+   "t": "2026-12-21T13:09:40.497Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je bloque ce sujet, il ne part pas au montage.",
+   "t": "2026-12-21T13:09:40.499Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.61 $ (Claude + ElevenLabs).",
+   "t": "2026-12-21T13:09:40.931Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-12-21T13:09:40.934Z"
   }
  ],
- "maj": "2026-12-20T13:11:59.192Z",
+ "maj": "2026-12-21T13:09:40.934Z",
  "episodes": [
-  {
-   "id": "2026-12-03-jour-valeur-locative-la-fin-d-un-impot-un-nouveau-pour-",
-   "titre": "Valeur locative : la fin d'un impôt, un nouveau pour les chalets",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La correction n'est pas appliquée : la scène barres démarre toujours au segment 39, avec « Pertes » à 39 et « Nouvel impôt » à 40. La photo « Un nouvel impôt » s'arrête donc au segment 38, alors que le segment 38 (« Il rapporterait environ ») et les segments 35 à 37 (valeur officielle) doivent rester sur la photo. Le graphique n'est pas synchronisé avec la voix.",
-     "correction_demandee": "Démarrer les barres au segment 38 (« Pertes » à 38, « Nouvel impôt » à 39), prolonger la photo « Un nouvel impôt » jusqu'au segment 37, et garder la note « 19 millions » au segment 40 ou 41. À vérifier lors de la phase image."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "La photo du Palais du Gouvernement illustre une consultation menée par le Département des finances et de l'énergie, pas par le Conseil d'État. Le lien reste indirect, mais la voix et le kicker sont désormais corrects.",
-     "correction_demandee": "Aucune action obligatoire. Si la place le permet, mentionner « Le Canton » dans le sous-titre ou la légende plutôt que le seul bâtiment."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "La scène statement « Fin du loyer fictif et de la déduction » dure 6,44 s (50,26 s à 56,70 s), au-delà de la limite de 6 secondes pour un statement.",
-     "correction_demandee": "Raccourcir la scène à 6 s maximum, ou la découper en deux scènes, ou ajouter une image pendant la fin de la phrase."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "Sur l'image prélevée de la scène récapitulatif, le titre de l'item 1 « 2029 : fin de la valeur locative » laisse « locative » seul sur la deuxième ligne (mot orphelin en fin de titre). Les items 2 et 3 ne sont pas visibles sur cette image, et aucun sous-titre n'apparaît alors que la scène n'est pas exemptée.",
-     "correction_demandee": "Reformuler ou raccourcir l'item 1 pour éviter le mot seul en fin de ligne (ex. « 2029 : fin de la valeur locative » sur une ligne si la largeur le permet, ou un libellé plus court). Vérifier que les sous-titres s'affichent pendant toute la scène récapitulatif et que les items 2 et 3 apparaissent à leur heure prévue."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Sur l'image prélevée de la scène photo « Logement et impôt » (3,94 s à 10,62 s), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier l'affichage des sous-titres sur toute la scène photo ; si l'image est prise pendant une pause, en fournir une autre au moment où la voix parle."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Sur l'image prélevée de la scène bigFigure, la valeur « 73 » et le préfixe « Environ » ne sont pas encore affichés alors que le sous-titre dit « perdraient environ ». Si c'est une animation d'entrée, l'image reste à vérifier.",
-     "correction_demandee": "Vérifier sur une image prélevée au moment où la valeur est affichée (à partir de 4,5 s dans la scène) que « Environ 73 millions de francs » est lisible et complet."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "La légende « Consultation publique en cours » répète l'idée du titre « La consultation » et du sous-titre « Jusqu'au 30 janvier ».",
-     "correction_demandee": "Remplacer la légende par une information complémentaire ou la supprimer pour alléger l'écran."
-    }
-   ],
-   "description_tiktok": "Fin de la valeur locative en 2029 : ce que le Valais propose aux propriétaires, et un nouvel impôt pour les résidences secondaires.\nSources : État du Valais, La Télé\n#Valais #ValeurLocative #Impôts #RésidencesSecondaires",
-   "sources": [
-    {
-     "media": "État du Valais",
-     "titre": "Mise en consultation de la révision de la loi fiscale",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQM1EtaXNnTWZVVmdCTW82ZEtUNlUyQ01IT09DY0J3bVlFa0hRbE5UWFVRNjdPdkU0VlV0SXBvOXNWaC1BNy1iakhJOUIzUENmVVc1SGplYkFXQWE3S092SGlIQ2d3WS1JeGlGTkVGVE1TVlBuUDB4NTd4QkRqcVdWRkJ3UHIzLVVrX0hudlJidDVBQ3JTTlNRNFZSWC1oTjYxM2cweW1xSnUtODNveGtmakE2b0xnV3RQMU1TSnR0cjB0RUhCRWplVl9EWFhWRHV2MDl0MDlJZVlOSS1IbU11aVRmeGFfVzM2UnQ2cHNhT0UycERqbWk1czBFdlBpaFB6T1lscGx3akk2T1dQRnpaVmJqaDhjcTNmN3kxRHEybW9aQ0lvMWJsdENOdGx3TkFiTXhn?oc=5"
-    },
-    {
-     "media": "La Télé",
-     "titre": "Valais : révision fiscale et nouvel impôt sur les résidences secondaires",
-     "url": "https://latele.ch/articles/avant-projet-pour-reviser-partiellement-la-loi-fiscale-valaisanne"
-    }
-   ],
-   "mp4": "out/valeur-locative-fin-de-l-impot-sur-le-loyer-fictif/2026-12-03-jour-valeur-locative-la-fin-d-un-impot-un-nouveau-pour-.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.7505
-  },
   {
    "id": "2026-12-04-jour-a9-le-tunnel-de-riedberg-ouvre-en-decembre-2027",
    "titre": "A9 : le tunnel de Riedberg ouvre en décembre 2027",
@@ -2072,6 +2006,31 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v/LePouls_2026-12-20-jour-cyberattaque-donnees-de-fonctionnaires-valaisans-v.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1ET__WYiAydV4w9gTwDvRXck1kWLuUWnR",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/48"
+  },
+  {
+   "id": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "titre": "Blatten : un téléphérique garantit l'accès au village toute l'année",
+   "etat": "bloque",
+   "problemes": [
+    {
+     "gravite": "bloquant",
+     "scene": 1,
+     "constat": "La durée « 5 minutes de cabine » (hook, bigFigure de la scène 1, voix) ne figure dans aucune entrée de `faits`. Le seul chiffre de trajet sourcé est la longueur (1,5 km). Un chiffre prononcé ou affiché doit être sourcé.",
+     "correction_demandee": "Ajoute à `faits` la durée du trajet avec sa source exacte (Le Temps, 24 heures ou 20 minutes). Sinon, remplace par « 1,5 km » ou retire le chiffre du hook et de la bigFigure, en gardant « Un trajet en téléphérique, et Blatten reste accessible, même en hiver »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Le ton « Salut, c'est Lucie » et les [warm] d'ouverture et de clôture restent légers pour un sujet qui touche à l'éboulement de 2025. La photo ronde de l'éboulement doit rester une vraie photo, sans reconstitution.",
+     "correction_demandee": "Garde un ton posé sur la partie consacrée à l'éboulement, et vérifie que la photo choisie est une vraie photo de l'événement."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 13,
+     "constat": "Le titre « Trop exposée l'hiver » est une phrase elliptique et peu naturelle.",
+     "correction_demandee": "Propose « Trop *exposée* en hiver »."
+    }
+   ]
   }
  ]
 }

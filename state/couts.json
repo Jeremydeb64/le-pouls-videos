@@ -5049,6 +5049,76 @@
    "unite": "tokens",
    "usd": 0.0049,
    "execution": "édition jour 2026-12-20"
+  },
+  {
+   "date": "2026-12-21T13:05:29.535Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 91449,
+   "unite": "tokens",
+   "usd": 0.0103,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:07:48.291Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 64562,
+   "unite": "tokens",
+   "usd": 0.3016,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:07:48.291Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:08:22.880Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39188,
+   "unite": "tokens",
+   "usd": 0.1161,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:08:22.880Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:09:25.737Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 35291,
+   "unite": "tokens",
+   "usd": 0.1595,
+   "execution": "édition jour 2026-12-21"
+  },
+  {
+   "date": "2026-12-21T13:09:40.496Z",
+   "contexte": "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 16227,
+   "unite": "tokens",
+   "usd": 0.003,
+   "execution": "édition jour 2026-12-21"
   }
  ],
  "executions": [
@@ -5551,6 +5621,11 @@
    "date": "2026-12-20T23:46:54.020Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-21T13:09:40.503Z",
+   "etiquette": "édition jour 2026-12-21",
+   "usd": 0.6105
   }
  ],
  "par_jour": {
@@ -5781,6 +5856,12 @@
    "elevenlabs": 0.0264,
    "higgsfield": 0,
    "total": 0.7767
+  },
+  "2026-12-21": {
+   "anthropic": 0.6105,
+   "elevenlabs": 0,
+   "higgsfield": 0,
+   "total": 0.6105
   }
  },
  "par_mois": {
@@ -5791,10 +5872,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 16.0677,
+   "anthropic": 16.6782,
    "elevenlabs": 0.6416,
    "higgsfield": 0,
-   "total": 16.7093
+   "total": 17.3198
   }
  },
  "par_video": {
@@ -5847,22 +5928,23 @@
   "2026-12-17-jour-lac-des-toules-le-solaire-flottant-s-arrete": 1.0108,
   "2026-12-18-jour-blatten-jusqu-a-66-millions-de-la-confederation": 0.541,
   "2026-12-19-jour-lex-weber-19-000-residences-secondaires-en-plus-de": 0.8005,
-  "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais": 0.7655
+  "2026-12-20-jour-cyberattaque-des-milliers-de-fonctionnaires-valais": 0.7655,
+  "2026-12-21-jour-blatten-un-telepherique-garantit-l-acces-au-villag": 0.6002
  },
  "soldes": {
-  "date": "2026-12-20T23:46:54.100Z",
+  "date": "2026-12-21T13:09:40.544Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 28222,
+   "credits_utilises": 28626,
    "credits_mois": 37472,
-   "credits_restants": 9250,
+   "credits_restants": 8846,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -19.6066,
+   "credit_estime_restant_usd": -20.2171,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-20T23:46:54.706Z"
+ "maj": "2026-12-21T13:09:40.925Z"
 }
