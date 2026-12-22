@@ -1,118 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 9898 crédits restants ce mois-ci.",
-   "t": "2026-12-19T13:05:11.299Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-19T13:05:11.303Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "233 articles lus, je regroupe par sujet.",
-   "t": "2026-12-19T13:05:19.558Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Lex Weber : 19 000 résidences secondaires en plus depuis 2016 ». Le chiffre est précis, il vient d'une analyse de la Confédération, et il touche directement le logement dans les stations valaisannes.",
-   "t": "2026-12-19T13:05:35.458Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-12-19T13:05:35.466Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-19T13:07:46.335Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Bon sujet, clair et équilibré, et le ton est sobre. Sept points à reprendre. 1) « Dix ans plus tard » suit le vote de 2012, ce qui est faux : dis « dix ans après son entrée en vigueur ». 2) Le label des 20 % ne doit pas laisser croire que toutes les communes sont plafonnées : c'est un seuil au-delà duquel on ne construit plus de nouvelles résidences secondaires. 3) Sources à ajouter dans `faits` pour « Valais en première ligne » et pour Anniviers, Nendaz et Val de Bagnes. 4) Kicker de la vacance : « communes touristiques », pas « en station » en général. 5) Sources à ajouter pour « les jeunes et les familles partent » et « transformer une location rapporte bien plus », sinon reformule. 6) Le statement du Conseil fédéral dure plus de 6 s : coupe-le en deux, et cite les logements d'utilité publique dans les faits. 7) Option : la photoRonde « Se loger devient difficile » dure environ 15 s, tu peux la couper en deux.",
-   "t": "2026-12-19T13:08:25.765Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-19T13:08:25.769Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-19T13:09:44.890Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites (chronologie, Valais retiré de la carte, sources des affirmations sur les ménages et les loyers, statement découpé avec la photo Berne, mention des logements d'utilité publique dans les faits). Il reste trois retouches mineures facultatives : le label du seuil de 20 %, la nuance « en net » et le kicker de la scène 9.",
-   "t": "2026-12-19T13:10:04.947Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-19T13:10:04.950Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 25 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-19T13:10:33.218Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:33.367Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:33.685Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:33.762Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:34.013Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:34.138Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-19T13:10:34.201Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-19T13:10:34.205Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-19T13:11:57.874Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Quatre statements dépassent 6 s (La Lex Weber, Les anciens logements, Berne temporise) : tu raccourcis ou tu découpes ? Le sous-titre de la première scène répète le titre, et celui du recap répète l'item 1 avec un « ; » en trop. Vérifie aussi que les grands chiffres des trois bigFigure sont bien lisibles à leur instant d'apparition.",
-   "t": "2026-12-19T13:12:23.600Z"
-  },
   {
    "agent": "systeme",
    "texte": "Coût de cette édition : 0.81 $ (Claude + ElevenLabs).",
@@ -407,83 +302,115 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-12-21T21:45:10.601Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 8519 crédits restants ce mois-ci.",
+   "t": "2026-12-22T13:05:10.920Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-22T13:05:10.924Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "256 articles lus, je regroupe par sujet.",
+   "t": "2026-12-22T13:05:19.204Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Urgences en Valais : ne pas les engorger pendant les fêtes ». Chacun peut se retrouver aux urgences pendant les fêtes, et l'appel du canton précise quelles alternatives existent pour les cas non vitaux.",
+   "t": "2026-12-22T13:05:31.913Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-22T13:05:31.919Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-22T13:06:53.878Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits principaux sont bons : 144, 0848 200 300 en service 24 h sur 24, Maison de la garde à Sion de 18 h à 22 h, horaires élargis à Sierre, Martigny et Monthey. À corriger : 1) remplace « saturées » dans le titre de la scène 1 par un mot qui colle aux sources (« sollicitées »). 2) Source la phrase « perte de connaissance, difficulté à respirer » ou généralise-la. 3) Mets Keystone-ATS dans les sources affichées et dans la description, et retire Le Nouvelliste s'il ne sert à aucun fait. 4) Cale mieux les scènes « Médecin absent ? » et « 144 » sur ce que dit la voix.",
+   "t": "2026-12-22T13:07:30.651Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-22T13:07:30.655Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-22T13:08:14.047Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites et les faits vérifiés sont cohérents avec les sources. Aucun point bloquant : la vidéo peut passer en phase image.",
+   "t": "2026-12-22T13:08:24.285Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-22T13:08:24.287Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-22T13:08:53.980Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-22T13:08:55.429Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-22T13:08:55.598Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Jules Verne Times Two / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-22T13:08:56.648Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Skitterphoto / Wikimedia Commons, CC0.",
+   "t": "2026-12-22T13:08:57.152Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-22T13:08:57.155Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-22T13:10:34.468Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Il reste surtout des problèmes de zone de sécurité (x ≈ 50 sur plusieurs scènes, dont le logo VALAIS partout), trois statements à plus de 6 s (« Urgences très sollicitées », « Le numéro »), et des sous-titres absents sur le bigFigure 144 et le recap. Peux-tu corriger ces points ? Le numéro 0848 200 300 doit tenir sur une ligne, et le « Sion » répété doit disparaître.",
+   "t": "2026-12-22T13:11:08.024Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.74 $ (Claude + ElevenLabs).",
+   "t": "2026-12-22T13:11:08.702Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-22T13:11:08.705Z"
   }
  ],
- "maj": "2026-12-21T21:45:18.871Z",
+ "maj": "2026-12-22T13:11:48.836Z",
  "episodes": [
-  {
-   "id": "2026-12-05-jour-jo-2038-200-millions-sans-vote",
-   "titre": "JO 2038 : 200 millions sans vote",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 8,
-     "constat": "Carte versus « Les critiques » : le point « Pression regrettée par un élu vert » reste présenté comme un argument général alors qu'il vient d'un seul élu (Fabien Fivaz). La correction demandée n'a pas été appliquée.",
-     "correction_demandee": "Remplacer par « Pression ressentie par des sénateurs », ou supprimer le point si la place manque."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "La phrase « Au Parlement, on a jugé le calendrier trop serré » ne précise plus que le calendrier concerne le référendum. Le rapporteur a bien été retiré, donc pas d'erreur de genre ni de lieu.",
-     "correction_demandee": "Optionnel : écrire « trop serré pour un référendum » pour lever toute ambiguïté."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Scène versus (« Deux regards sur le projet ») : sur l'image prélevée, la carte « Les critiques » est entièrement vide (ni titre ni points) alors que la carte « Les partisans » est remplie. Si c'est un décalage d'animation (point contre à 6,78 s), l'image reste incohérente avec la donnée.",
-     "correction_demandee": "Vérifier que la carte « Les critiques » et ses deux points apparaissent bien à l'animation. Si l'image prélevée est bien prise à ce moment, corriger le timing ou l'animation d'entrée."
-    },
-    {
-     "gravite": "important",
-     "scene": 5,
-     "constat": "Scène carte : le titre « Crans-Montana » est répété à l'identique par le sous-titre situé juste en dessous.",
-     "correction_demandee": "Remplacer le sous-titre par une information complémentaire courte (par exemple « Ski alpin et ski de fond » si c'est exact, ou « Station valaisanne » avec la source), ou supprimer le sous-titre."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "Scène barres : la valeur « 2195 millions de francs » ne correspond pas à la donnée (2200) ; sur l'image, le libellé se coupe en « 2195 millions de / francs », « francs » restant seul sur la deuxième ligne. Il s'agit probablement d'un comptage en cours, mais la valeur finale devra être 2200 et le libellé doit tenir proprement.",
-     "correction_demandee": "Vérifier que le compteur s'arrête bien sur 2200. Élargir la zone du libellé ou raccourcir le texte pour éviter le mot orphelin « francs »."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "Scène frise : sur l'image prélevée au début de la scène, aucun item n'est visible (« D'ici le printemps » à 3,7 s, « Printemps 2027 » à 5,6 s). Probablement une animation d'entrée, mais l'image ne permet pas de contrôler le calendrier.",
-     "correction_demandee": "Vérifier sur une image prélevée après 5,6 s que les deux items sont bien affichés et lisibles."
-    }
-   ],
-   "description_tiktok": "200 millions de la Confédération pour les JO d'hiver 2038, sans vote populaire. Ce qui est prévu en Valais, et les arguments des deux côtés.\nSources : RTS, Rhône FM, Blick, Le Temps\n#Valais #CransMontana #JO2038 #Suisse",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "Le Parlement soutient l'organisation des Jeux olympiques 2038 en Suisse sans passer par les urnes",
-     "url": "https://www.rts.ch/info/suisse/2026/article/jo-2038-le-parlement-soutient-la-candidature-suisse-sans-vote-29435170.html"
-    },
-    {
-     "media": "Rhône FM",
-     "titre": "Référendum demandé pour la candidature aux Jeux olympiques",
-     "url": "https://www.rhonefm.ch/suisse/referendum-demande-pour-la-candidature-aux-jeux-olympiques-1461208"
-    },
-    {
-     "media": "Blick",
-     "titre": "Ce qu'il faut savoir sur les Jeux d'hiver 2038 en Suisse",
-     "url": "https://www.blick.ch/fr/sport/jeux-olympiques/ce-quil-faut-savoir-sur-les-jeux-dhiver-2038-en-suisse/w2cr3fs"
-    },
-    {
-     "media": "Le Temps",
-     "titre": "La gauche et l'UDC demandent que la candidature de la Suisse aux Jeux olympiques 2038 soit soumise au référendum",
-     "url": "https://www.letemps.ch/sport/la-gauche-et-l-udc-demandent-que-la-candidature-de-la-suisse-aux-jeux-olympiques-2038-soit-soumise-au-referendum"
-    }
-   ],
-   "mp4": "out/jo-2038-200-millions-de-la-confederation-sans-vote/2026-12-05-jour-jo-2038-200-millions-sans-vote.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.8046,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-05-jour-jo-2038-200-millions-sans-vote/LePouls_2026-12-05-jour-jo-2038-200-millions-sans-vote.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1L1fKvPMYDbipPfpHhrPDwa2eU_NnBgz2",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/33"
-  },
   {
    "id": "2026-12-06-jour-franchise-maladie-300-a-400-francs",
    "titre": "Franchise maladie : 300 à 400 francs ?",
@@ -2068,6 +1995,114 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-21-jour-blatten-un-telepherique-ouvert-toute-l-annee/LePouls_2026-12-21-jour-blatten-un-telepherique-ouvert-toute-l-annee.mp4",
    "lien_drive": null,
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/49"
+  },
+  {
+   "id": "2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete",
+   "titre": "Urgences en Valais : les bons réflexes pour les fêtes",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Les cinq corrections demandées ont été faites : titre « Un rhume : les *urgences* ? » sans « saturées » ; fait sourcé ajouté pour « perte de connaissance » et « suffocation » ; sources de l'écran de fin et de la description alignées sur Keystone-ATS, État du Valais, Hôpital du Valais ; statement « Médecin absent ? » démarre au seg 25 ; bigFigure « 144 » démarre au seg 13.",
+     "correction_demandee": "Aucune correction bloquante. Vérifier à l'étape image que la photo « Smartphone » (scène 7) reste lisible et sobre, sans marque ni interface identifiable."
+    },
+    {
+     "gravite": "important",
+     "scene": 0,
+     "constat": "Le nom « HÔPITAL DE SION » et la pastille « VALAIS » commencent à x ≈ 42-50, hors zone de sécurité TikTok (x = 100 à 900). Le bandeau sombre touche le bord gauche.",
+     "correction_demandee": "Décaler le bloc « HÔPITAL DE SION » et la pastille « VALAIS » à x ≥ 100, ou réduire le bandeau pour qu'il ne touche pas le bord."
+    },
+    {
+     "gravite": "important",
+     "scene": 0,
+     "constat": "Sur l'image prélevée au début de la scène, le titre « URGENCES ? » est masqué par le bandeau (texte coupé pendant l'apparition).",
+     "correction_demandee": "Vérifier que l'animation du titre est terminée avant 0,5 s ; sinon décaler l'apparition du bandeau ou raccourcir la hauteur du dégradé."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Statement « Urgences très sollicitées » : durée de 10,04 s (9,84 s à 19,88 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Découper en deux scènes ou raccourcir la durée à 6 s maximum (ajouter une image si besoin)."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "bigFigure « 144 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les pastilles et le libellé commencent à x ≈ 65, hors zone de sécurité.",
+     "correction_demandee": "Ajouter les sous-titres de la phrase prononcée sur cette scène, dans la zone 100-900, et replacer la pastille « VIE EN DANGER » et le libellé à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Statement « Le numéro : 0848 200 300 » : durée de 6,12 s (38,2 s à 44,32 s), au-delà de la limite de 6 s. Le numéro est coupé sur trois lignes (« 0848 200 / 300 »), ce qui le rend difficile à lire.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum et réduire la taille du numéro pour qu'il tienne sur une seule ligne (« 0848 200 300 »)."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Carte « Sion » : le nom « Sion » est répété en titre et en sous-libellé. La pastille, le titre et la carte commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Supprimer le sous-libellé répété (ou le remplacer par une information utile) et replacer le bloc à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Carte « Trois sites » : la pastille « HORAIRES ÉLARGIS PENDANT LES FÊTES », la carte, le titre « Sierre, Martigny, Monthey » et le sous-titre « élargissent aussi leurs horaires » commencent à x ≈ 50 à 83, hors zone de sécurité. Le titre passe sur deux lignes avec « Monthey » isolé.",
+     "correction_demandee": "Replacer tous les éléments à x ≥ 100 (réduire la largeur de la carte si besoin) et reformuler le titre pour éviter le mot isolé en fin de ligne."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Ajouter les sous-titres correspondant à la voix sur cette scène et replacer la liste à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Replacer le bloc de logo et la ligne « Sources » à x ≥ 100."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "Photo ronde « Médecin traitant, pharmacie » : l'enseigne visible porte le mot « APOTHEKE » (allemand) sur une photo de lieu en Valais francophone.",
+     "correction_demandee": "Choisir une photo de pharmacie sans enseigne en allemand ; sinon tolérable car il s'agit d'un détail de lieu."
+    }
+   ],
+   "description_tiktok": "Un rhume, une petite blessure pendant les fêtes ? Voici les bons réflexes pour ne pas engorger les urgences valaisannes.\nSources : Keystone-ATS, État du Valais, Hôpital du Valais\n#Valais #Urgences #Santé #Fêtes",
+   "sources": [
+    {
+     "media": "Keystone-ATS (LFM)",
+     "titre": "Valais : un appel à ne pas engorger les urgences",
+     "url": "https://www.lfm.ch/actualite/suisse/romandie/valais-un-appel-a-ne-pas-engorger-les-urgences/"
+    },
+    {
+     "media": "Keystone-ATS (Bluewin)",
+     "titre": "Valais : un appel à ne pas engorger les urgences",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/valais-un-appel-ne-pas-engorger-les-urgences-li.3725222"
+    },
+    {
+     "media": "État du Valais",
+     "titre": "Urgences non vitales : renforcement du dispositif sanitaire pour les fêtes de fin d'année",
+     "url": "https://www.vs.ch/web/communication/w/urgences-non-vitales-renforcement-du-dispositif-sanitaire-pour-les-f%C3%AAtes-de-fin-d-ann%C3%A9e"
+    },
+    {
+     "media": "Hôpital du Valais",
+     "titre": "Urgences",
+     "url": "https://hopitalduvalais.ch/fr/disciplines-medicales/disciplines-de-a-a-z/urgences.html?no_cache=1"
+    },
+    {
+     "media": "Hôpital du Valais",
+     "titre": "Dispositif de garde pour les urgences non vitales à l'hôpital de Sion",
+     "url": "https://www.hopitalduvalais.ch/lhopital-du-valais/actualites/en-detail/2026/8/28/dispositif-de-garde-pour-les-urgences-non-vitales-a-lhopital-de-sion"
+    }
+   ],
+   "mp4": "out/urgences-en-valais-ne-pas-les-engorger-pendant-les/2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.7286,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete/LePouls_2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1RqvXr6Hk3kGcoTlDx68P08-sKgyX58vJ",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/50"
   }
  ]
 }

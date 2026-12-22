@@ -1,0 +1,474 @@
+{
+ "id": "2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete",
+ "rubrique": "VALAIS",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete.mp3",
+ "duration": 79.84,
+ "captions": [
+  [
+   0.12,
+   1.46,
+   "Un gros rhume pendant les fêtes :"
+  ],
+  [
+   1.68,
+   2.7,
+   "direction les urgences ?"
+  ],
+  [
+   3.14,
+   3.74,
+   "Pas forcément."
+  ],
+  [
+   4.62,
+   5.42,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.62,
+   7.2,
+   "et aujourd'hui, comment ne pas"
+  ],
+  [
+   7.26,
+   8.7,
+   "engorger les urgences en Valais."
+  ],
+  [
+   9.94,
+   10.94,
+   "Chaque hiver, elles sont"
+  ],
+  [
+   11,
+   11.78,
+   "très sollicitées."
+  ],
+  [
+   12.2,
+   13.32,
+   "Les touristes affluent,"
+  ],
+  [
+   13.36,
+   14.72,
+   "et les accidents de ski aussi."
+  ],
+  [
+   15.24,
+   17.22,
+   "Résultat : un risque de surcharge."
+  ],
+  [
+   17.74,
+   18.6,
+   "Le canton rappelle donc"
+  ],
+  [
+   18.64,
+   19.46,
+   "une règle simple."
+  ],
+  [
+   19.98,
+   21.02,
+   "Si une vie est en danger,"
+  ],
+  [
+   21.26,
+   21.82,
+   "tu appelles le 144."
+  ],
+  [
+   23.74,
+   24.8,
+   "Perte de connaissance,"
+  ],
+  [
+   25.1,
+   25.78,
+   "suffocation :"
+  ],
+  [
+   26.18,
+   27.34,
+   "là, pas d'hésitation."
+  ],
+  [
+   27.88,
+   28.72,
+   "Mais pour tout le reste ?"
+  ],
+  [
+   29.1,
+   30.76,
+   "Il existe d'autres portes d'entrée."
+  ],
+  [
+   31.36,
+   32.74,
+   "D'abord, ton médecin traitant."
+  ],
+  [
+   33.16,
+   33.94,
+   "Il peut te soigner,"
+  ],
+  [
+   34.16,
+   34.88,
+   "ou t'orienter."
+  ],
+  [
+   35.44,
+   36.68,
+   "Ensuite, ta pharmacie,"
+  ],
+  [
+   36.86,
+   37.9,
+   "pour un premier conseil."
+  ],
+  [
+   38.3,
+   39.38,
+   "Et si ton médecin n'est pas là,"
+  ],
+  [
+   39.72,
+   40.62,
+   "retiens ce numéro :"
+  ],
+  [
+   40.62,
+   44.42,
+   "0848"
+  ],
+  [
+   40.62,
+   44.42,
+   "200 300."
+  ],
+  [
+   44.42,
+   45.46,
+   "Il répond jour et nuit."
+  ],
+  [
+   45.94,
+   47.54,
+   "Tu peux avoir une consultation en ligne"
+  ],
+  [
+   47.6,
+   48.24,
+   "avec un médecin,"
+  ],
+  [
+   48.42,
+   49.54,
+   "qui t'oriente si besoin."
+  ],
+  [
+   50.36,
+   51.92,
+   "À Sion, la Maison de la garde"
+  ],
+  [
+   51.94,
+   53.26,
+   "est ouverte tous les jours,"
+  ],
+  [
+   53.32,
+   54.68,
+   "de 18 h à 22 h."
+  ],
+  [
+   55.2,
+   56.16,
+   "Un médecin généraliste"
+  ],
+  [
+   56.18,
+   56.88,
+   "y prend en charge"
+  ],
+  [
+   56.9,
+   57.78,
+   "les cas non vitaux."
+  ],
+  [
+   58.5,
+   60.12,
+   "Sierre, Martigny et Monthey"
+  ],
+  [
+   60.54,
+   61.76,
+   "élargissent aussi leurs horaires"
+  ],
+  [
+   61.78,
+   62.52,
+   "pendant les fêtes."
+  ],
+  [
+   63.2,
+   63.86,
+   "À retenir :"
+  ],
+  [
+   64.32,
+   65.5,
+   "1, vie en danger,"
+  ],
+  [
+   65.86,
+   66,
+   "le 144."
+  ],
+  [
+   67.56,
+   69.14,
+   "2, sinon, ton médecin"
+  ],
+  [
+   69.58,
+   69.82,
+   "ou le 0848."
+  ],
+  [
+   71.92,
+   73.42,
+   "3, le soir à Sion,"
+  ],
+  [
+   73.72,
+   74.7,
+   "la Maison de la garde."
+  ],
+  [
+   75.58,
+   76.6,
+   "C'était Lucie, pour Le Pouls."
+  ],
+  [
+   77.26,
+   78.04,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "recherche": "Hôpital de Sion",
+    "kicker": "Fêtes de fin d'année",
+    "title": "Un rhume : les *urgences* ?",
+    "nom": "Hôpital de Sion",
+    "role": "Service des urgences",
+    "src": "photo-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete-0.jpg",
+    "credit": "Photo : Christian David / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 9.84
+  },
+  {
+   "type": "statement",
+   "from": 9.84,
+   "theme": "green",
+   "props": {
+    "text": "Urgences très *sollicitées*"
+   },
+   "to": 19.88
+  },
+  {
+   "type": "bigFigure",
+   "from": 19.88,
+   "theme": "green",
+   "props": {
+    "kicker": "Vie en danger",
+    "value": 144,
+    "label": "le numéro à appeler",
+    "at": 0.1
+   },
+   "to": 27.78
+  },
+  {
+   "type": "statement",
+   "from": 27.78,
+   "theme": "green",
+   "props": {
+    "kicker": "Cas non vitaux",
+    "text": "Pour le reste, d'autres *portes*"
+   },
+   "to": 31.26
+  },
+  {
+   "type": "photoRonde",
+   "from": 31.26,
+   "theme": "green",
+   "props": {
+    "recherche": "Pharmacy Switzerland",
+    "kicker": "Premiers réflexes",
+    "title": "Médecin traitant, *pharmacie*",
+    "legende": "pour un avis ou une orientation",
+    "src": "photo-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete-4.jpg",
+    "credit": "Photo : Jules Verne Times Two / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 38.2
+  },
+  {
+   "type": "statement",
+   "from": 38.2,
+   "theme": "green",
+   "props": {
+    "kicker": "Médecin absent ?",
+    "text": "Le numéro : *0848 200 300*"
+   },
+   "to": 44.32
+  },
+  {
+   "type": "photoRonde",
+   "from": 44.32,
+   "theme": "green",
+   "props": {
+    "recherche": "Smartphone",
+    "kicker": "24 heures sur 24",
+    "title": "Un médecin *en ligne*",
+    "legende": "il t'oriente si besoin",
+    "src": "photo-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete-6.jpg",
+    "credit": "Photo : Skitterphoto / Wikimedia Commons, CC0"
+   },
+   "to": 50.26
+  },
+  {
+   "type": "carte",
+   "from": 50.26,
+   "theme": "green",
+   "props": {
+    "kicker": "Maison de la garde, de 18 h à 22 h",
+    "communes": [
+     "Sion"
+    ],
+    "titre": "Sion"
+   },
+   "to": 58.4
+  },
+  {
+   "type": "carte",
+   "from": 58.4,
+   "theme": "green",
+   "props": {
+    "kicker": "Horaires élargis pendant les fêtes",
+    "communes": [
+     "Sierre",
+     "Martigny",
+     "Monthey"
+    ],
+    "titre": "Trois sites"
+   },
+   "to": 63.1
+  },
+  {
+   "type": "recap",
+   "from": 63.1,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Vie en danger : le 144",
+      "at": 1.22
+     },
+     {
+      "n": 2,
+      "label": "Sinon : 0848 200 300",
+      "at": 4.46
+     },
+     {
+      "n": 3,
+      "label": "Maison de la garde, Sion",
+      "at": 8.82
+     }
+    ]
+   },
+   "to": 75.48
+  },
+  {
+   "type": "outro",
+   "from": 75.48,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Keystone-ATS, État du Valais, Hôpital du Valais"
+   },
+   "to": 79.84
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Keystone-ATS (LFM)",
+    "titre": "Valais : un appel à ne pas engorger les urgences",
+    "url": "https://www.lfm.ch/actualite/suisse/romandie/valais-un-appel-a-ne-pas-engorger-les-urgences/"
+   },
+   {
+    "media": "Keystone-ATS (Bluewin)",
+    "titre": "Valais : un appel à ne pas engorger les urgences",
+    "url": "https://www.bluewin.ch/fr/infos/suisse/valais-un-appel-ne-pas-engorger-les-urgences-li.3725222"
+   },
+   {
+    "media": "État du Valais",
+    "titre": "Urgences non vitales : renforcement du dispositif sanitaire pour les fêtes de fin d'année",
+    "url": "https://www.vs.ch/web/communication/w/urgences-non-vitales-renforcement-du-dispositif-sanitaire-pour-les-f%C3%AAtes-de-fin-d-ann%C3%A9e"
+   },
+   {
+    "media": "Hôpital du Valais",
+    "titre": "Urgences",
+    "url": "https://hopitalduvalais.ch/fr/disciplines-medicales/disciplines-de-a-a-z/urgences.html?no_cache=1"
+   },
+   {
+    "media": "Hôpital du Valais",
+    "titre": "Dispositif de garde pour les urgences non vitales à l'hôpital de Sion",
+    "url": "https://www.hopitalduvalais.ch/lhopital-du-valais/actualites/en-detail/2026/8/28/dispositif-de-garde-pour-les-urgences-non-vitales-a-lhopital-de-sion"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "En cas de vie en danger, le numéro à composer est le 144.",
+    "source": "https://www.hopitalduvalais.ch/fr/disciplines-medicales/disciplines-de-a-a-z/urgences/"
+   },
+   {
+    "fait": "L'Hôpital du Valais cite la perte de connaissance et la suffocation comme exemples d'urgence vitale nécessitant d'appeler le 144.",
+    "source": "https://hopitalduvalais.ch/fr/disciplines-medicales/disciplines-de-a-a-z/urgences.html?no_cache=1"
+   },
+   {
+    "fait": "En hiver, les urgences valaisannes sont particulièrement sollicitées à cause de l'afflux touristique et des accidents liés aux sports d'hiver ; un concept existe pour les urgences non vitales.",
+    "source": "https://www.bluewin.ch/fr/infos/suisse/valais-un-appel-ne-pas-engorger-les-urgences-li.3725222"
+   },
+   {
+    "fait": "Le 0848 200 300 est le numéro cantonal pour les urgences non vitales, accessible 24 h sur 24, 7 jours sur 7, avec consultation en ligne avec un médecin de Medgate.",
+    "source": "https://www.vs.ch/web/communication/w/urgences-non-vitales-renforcement-du-dispositif-sanitaire-pour-les-f%C3%AAtes-de-fin-d-ann%C3%A9e"
+   },
+   {
+    "fait": "La Maison de la garde à Sion est ouverte tous les jours, week-ends et jours fériés compris, de 18 h à 22 h, et permet une prise en charge par un médecin généraliste.",
+    "source": "https://www.hopitalduvalais.ch/lhopital-du-valais/actualites/en-detail/2026/8/28/dispositif-de-garde-pour-les-urgences-non-vitales-a-lhopital-de-sion"
+   },
+   {
+    "fait": "La permanence de Sierre, les urgences de Martigny et la permanence du Chablais à Monthey proposent des horaires élargis et une ouverture quotidienne durant les Fêtes.",
+    "source": "https://www.lfm.ch/actualite/suisse/romandie/valais-un-appel-a-ne-pas-engorger-les-urgences/"
+   },
+   {
+    "fait": "Pour un problème non vital, il faut d'abord contacter son médecin traitant ; les pharmacies sont un point de contact de proximité.",
+    "source": "https://www.bluewin.ch/fr/infos/suisse/valais-un-appel-ne-pas-engorger-les-urgences-li.3725222"
+   }
+  ],
+  "sensible": false
+ }
+}

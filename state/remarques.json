@@ -1,58 +1,5 @@
 [
  {
-  "date": "samedi, 12 décembre 2026",
-  "gravite": "important",
-  "constat": "Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la"
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "La photo « Les communes inspectent » montre un tableau d'alarme incendie avec du texte anglais (« 1440 Church Street, Washington D.C. ») et des plans de bâtiment américains. Pour un sujet valaisan, elle est trompeuse."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Le titre « LA SÉCURITÉ INCENDIE » est répété à l'identique par le sous-titre « la sécurité incendie. ». Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas… »)."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "« NEUCHÂTELOIS » dans le titre est répété par le sous-titre « de Neuchâtel. »."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Le nom « Crans-Montana » apparaît deux fois : en grand titre et en ligne sous le titre. De plus, le kicker, le titre et la carte commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900)."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "La photo ne montre pas de détecteur mais un récipient jaune avec pictogramme de danger posé sur du gravier : elle est ambiguë pour « Plus de surveillance ». Le sous-titre « la surveillance. » répète le titre « PLUS DE SURVEILLANCE »."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "L'image est une gravure en noir et blanc (balance de justice dessinée), avec un haut d'écran blanc qui rompt le fond vert de la charte. La pastille « POLITIQUE » se superpose au fléau de la balance et perd en lisibilité."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Sur l'image prélevée, seul l'item 1 « Plus de contrôle cantonal » est visible ; les items 2 (4,44 s) et 3 (7,26 s) n'apparaissent pas à cet instant. Le sous-titre « du canton. » répète l'item 1."
- },
- {
-  "date": "dimanche, 13 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Sur l'image prélevée de la frise, seul l'item « Novembre 2025 » est visible ; « Mars 2026 – Deux experts mandatés » n'apparaît pas encore (4,24 s). Les textes de la frise commencent à x ≈ 50, hors zone de sécurité."
- },
- {
   "date": "lundi, 14 décembre 2026",
   "gravite": "important",
   "type": "carte",
@@ -351,6 +298,60 @@
  },
  {
   "date": "lundi, 21 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Le nom « HÔPITAL DE SION » et la pastille « VALAIS » commencent à x ≈ 42-50, hors zone de sécurité TikTok (x = 100 à 900). Le bandeau sombre touche le bord gauche."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Sur l'image prélevée au début de la scène, le titre « URGENCES ? » est masqué par le bandeau (texte coupé pendant l'apparition)."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Urgences très sollicitées » : durée de 10,04 s (9,84 s à 19,88 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "bigFigure « 144 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les pastilles et le libellé commencent à x ≈ 65, hors zone de sécurité."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Le numéro : 0848 200 300 » : durée de 6,12 s (38,2 s à 44,32 s), au-delà de la limite de 6 s. Le numéro est coupé sur trois lignes (« 0848 200 / 300 »), ce qui le rend difficile à lire."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Carte « Sion » : le nom « Sion » est répété en titre et en sous-libellé. La pastille, le titre et la carte commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Carte « Trois sites » : la pastille « HORAIRES ÉLARGIS PENDANT LES FÊTES », la carte, le titre « Sierre, Martigny, Monthey » et le sous-titre « élargissent aussi leurs horaires » commencent à x ≈ 50 à 83, hors zone de sécurité. Le titre passe sur deux lignes avec « Monthey » isolé."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mardi, 22 décembre 2026",
   "gravite": "important",
   "type": "outro",
   "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
