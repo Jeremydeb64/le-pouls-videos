@@ -5751,6 +5751,11 @@
    "date": "2026-12-21T21:45:10.039Z",
    "etiquette": "édition jour 2026-12-21",
    "usd": 0.6796
+  },
+  {
+   "date": "2026-12-22T02:19:48.209Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6058,7 +6063,7 @@
   "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible": 0.6687
  },
  "soldes": {
-  "date": "2026-12-21T21:45:10.064Z",
+  "date": "2026-12-22T02:19:48.252Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 28953,
@@ -6072,5 +6077,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-21T21:45:10.589Z"
+ "maj": "2026-12-22T02:19:48.949Z"
 }
