@@ -1,82 +1,5 @@
 [
  {
-  "date": "lundi, 14 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "La scène statement « UNE DIGUE POURRAIT CÉDER » dure 6,1 s (51,98 s à 58,08 s), au-delà de la limite de 6 s pour un statement."
- },
- {
-  "date": "lundi, 14 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "La carte « Fully » affiche le nom en titre puis le même mot « Fully » en dessous : redondance visuelle."
- },
- {
-  "date": "lundi, 14 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Scène recap « À retenir » : à l'instant de l'image, l'item 1 est lisible mais l'item 2 est coupé net par le bas (texte tronqué à mi-hauteur). Les items 2 et 3 ne sont pas tous visibles."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Sur l'image prélevée à 31 loups (bigFigure, scène 1), aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Le nom « Simplon » est répété à l'identique : en grand titre puis en petit sous le titre."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "La carte et son titre commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900)."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Le sous-titre « qu'il juge illégaux. » répète le titre « DES TIRS JUGÉS ILLÉGAUX »."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "La frise commence à x ≈ 50 (repères de la timeline) et à x ≈ 85 (dates et libellés), hors de la zone de sécurité."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Le sous-titre « le canton à l'ordre ; » répète l'item 2 « Berne rappelle le canton ». Sur l'image prélevée, les numéros et l'item 3 « Simplon : réponse attendue » ne sont pas visibles, et les items commencent à x ≈ 50."
- },
- {
-  "date": "mardi, 15 décembre 2026",
-  "gravite": "important",
-  "constat": "Le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors de la zone de sécurité."
- },
- {
-  "date": "mercredi, 16 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "La photo « Le Parlement dit non » montre une femme identifiable dans un couloir ou une salle indéterminée. Rien ne permet de reconnaître une séance du Grand Conseil, et l'image peut laisser croire qu'elle est liée au vote."
- },
- {
-  "date": "mercredi, 16 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Le sous-titre « Le Grand Conseil a refusé » répète le titre « Le Parlement dit non » et la pastille « Le Grand Conseil »."
- },
- {
-  "date": "mercredi, 16 décembre 2026",
-  "gravite": "important",
-  "type": "stats",
-  "constat": "Le sous-titre affiche « 91 voix » alors que les libellés des chiffres sont « députés contre » et « députés pour ». Sur l'image prélevée, le grand chiffre est encore en cours d'animation (« 8 » grisé) et le libellé est estompé."
- },
- {
   "date": "mercredi, 16 décembre 2026",
   "gravite": "important",
   "type": "bigFigure",
@@ -354,6 +277,83 @@
   "date": "mardi, 22 décembre 2026",
   "gravite": "important",
   "type": "outro",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Le logo circulaire et la pastille « POLITIQUE » commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Statement « Le Conseil des États » dure 6,8 s (4,56 s à 11,36 s), au-delà de la limite de 6 s. Le titre « LE CONSEIL » commence à x ≈ 75, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "ballot",
+  "constat": "Frise « Deux annonces en deux mois » : la pastille « DEUX ANNONCES EN DEUX MOIS », le repère et les dates/libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Scène ballot : la date « 24 OCTOBRE 2027», la question et la pastille « ÉLECTIONS FÉDÉRALES » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Carte « Lötschental » : la pastille « BEAT RIEDER, NATIF DE LA VALLÉE », la carte, le titre des communes et le libellé « Lötschental » commencent à x ≈ 50, hors zone de sécurité. La pastille dépasse 30 caractères."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "bigFigure « 2 » : le libellé « SIÈGES, TOUJOURS AU CENTRE » commence à x ≈ 74, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Statement « Qui prend la relève ? » dure 7,2 s (38,82 s à 46,02 s), au-delà de la limite de 6 s. Le titre « QUI PREND » commence à x ≈ 72, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Photo « Deux noms en lice » : le bandeau « DARBELLAY OU MELLY-BASILI » et la pastille « LE CENTRE DU VALAIS ROMAND » commencent à x ≈ 42-50, et le bandeau sombre touche le bord gauche. Le titre « DEUX NOMS EN LICE » commence à x ≈ 55."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Carte « Conthey » : le nom « Conthey » est répété en titre et en sous-libellé. La pastille, la carte et les textes commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Statement « Haut-Valais : réponse attendue » dure 6,12 s (56,68 s à 62,8 s), au-delà de la limite de 6 s. Le titre commence à x ≈ 75, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Frise « Le calendrier 2027 » : la pastille, le repère et la date/libellé « 24 OCTOBRE / Élections fédérales » commencent à x ≈ 50 et 85, hors zone de sécurité."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Recap « À retenir » : les puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, les items 2 et 3 ne sont pas encore visibles alors que la voix est présente."
+ },
+ {
+  "date": "mercredi, 23 décembre 2026",
+  "gravite": "important",
   "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
  }
 ]

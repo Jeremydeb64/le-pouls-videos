@@ -1,0 +1,37 @@
+LE POULS
+Conseil des États : deux sièges valaisans à repourvoir
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Après Marianne Maret, Beat Rieder ne se représente pas : les deux sièges valaisans au Conseil des États sont à repourvoir en 2027.
+Sources : RTS, Canal9, Blick, ch.ch
+#Valais #ConseilDesÉtats #Élections2027 #Politique
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS Valais : Beat Rieder ne briguera pas de nouveau mandat au Conseil des Etats en 2027 (https://www.rts.ch/info/regions/valais/2026/article/conseil-des-etats-beat-rieder-ne-se-representera-pas-en-2027-29457255.html)
+- Canal9 : Beat Rieder ne brigue pas de nouveau mandat (https://canal9.ch/fr/beat-rieder-ne-brigue-pas-de-nouveau-mandat/)
+- Blick : Le sénateur Beat Rieder ne briguera pas de nouveau mandat (https://www.blick.ch/fr/suisse/valais-le-senateur-beat-rieder-ne-briguera-pas-de-nouveau-mandat/cky3zjs)
+- ch.ch : Calendrier des votations et des élections (https://www.ch.ch/fr/votations-et-elections/calendrier-des-votations-et-des-elections/)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 9) : La photo ronde « Palais du Gouvernement Sion » accompagne « Qui prend la relève ? ». L'image est neutre et ne suggère aucun candidat, mais elle évoque le gouvernement cantonal, ce qui peut prêter à confusion avec les élus au Conseil d'État.
+- mineur (scène 4) : La frise affiche « Hier soir » pour l'annonce de Rieder, sans la date du 22 décembre. La formule est juste le jour de publication (23 décembre), mais la date exacte n'apparaît à aucun endroit de l'épisode.
+- important (scène 1) : Le logo circulaire et la pastille « POLITIQUE » commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes.
+- important (scène 2) : Statement « Le Conseil des États » dure 6,8 s (4,56 s à 11,36 s), au-delà de la limite de 6 s. Le titre « LE CONSEIL » commence à x ≈ 75, hors zone de sécurité.
+- important (scène 3) : Frise « Deux annonces en deux mois » : la pastille « DEUX ANNONCES EN DEUX MOIS », le repère et les dates/libellés commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 4) : Scène ballot : la date « 24 OCTOBRE 2027», la question et la pastille « ÉLECTIONS FÉDÉRALES » commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 5) : Carte « Lötschental » : la pastille « BEAT RIEDER, NATIF DE LA VALLÉE », la carte, le titre des communes et le libellé « Lötschental » commencent à x ≈ 50, hors zone de sécurité. La pastille dépasse 30 caractères.
+- important (scène 6) : bigFigure « 2 » : le libellé « SIÈGES, TOUJOURS AU CENTRE » commence à x ≈ 74, hors zone de sécurité.
+- important (scène 7) : Statement « Qui prend la relève ? » dure 7,2 s (38,82 s à 46,02 s), au-delà de la limite de 6 s. Le titre « QUI PREND » commence à x ≈ 72, hors zone de sécurité.
+- important (scène 8) : Photo « Deux noms en lice » : le bandeau « DARBELLAY OU MELLY-BASILI » et la pastille « LE CENTRE DU VALAIS ROMAND » commencent à x ≈ 42-50, et le bandeau sombre touche le bord gauche. Le titre « DEUX NOMS EN LICE » commence à x ≈ 55.
+- important (scène 9) : Carte « Conthey » : le nom « Conthey » est répété en titre et en sous-libellé. La pastille, la carte et les textes commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 10) : Statement « Haut-Valais : réponse attendue » dure 6,12 s (56,68 s à 62,8 s), au-delà de la limite de 6 s. Le titre commence à x ≈ 75, hors zone de sécurité.
+- important (scène 11) : Frise « Le calendrier 2027 » : la pastille, le repère et la date/libellé « 24 OCTOBRE / Élections fédérales » commencent à x ≈ 50 et 85, hors zone de sécurité.
+- important (scène 12) : Recap « À retenir » : les puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, les items 2 et 3 ne sont pas encore visibles alors que la voix est présente.
+- important (scène 13) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.

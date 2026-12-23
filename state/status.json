@@ -9,106 +9,6 @@
  },
  "messages": [
   {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.81 $ (Claude + ElevenLabs).",
-   "t": "2026-12-19T13:12:24.183Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-19T13:12:24.187Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 9540 crédits restants ce mois-ci.",
-   "t": "2026-12-20T13:05:09.036Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-20T13:05:09.038Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "232 articles lus, je regroupe par sujet.",
-   "t": "2026-12-20T13:05:17.460Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Cyberattaque : des milliers de fonctionnaires valaisans voient leurs données dérobées ». Des données personnelles d'agents de l'État sont volées : c'est un enjeu direct pour des milliers de Valaisans, confirmé par plusieurs médias. Le nombre exact de personnes touchées et la réponse officielle restent à vérifier.",
-   "t": "2026-12-20T13:05:40.374Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Temps.",
-   "t": "2026-12-20T13:05:40.380Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-20T13:07:09.637Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux points à reprendre. 1) Le chiffre des 600 policiers vient du pirate : dis-le à l'écran (« Selon le pirate ») et dans la voix. 2) La frise ne colle pas à la voix : le kicker dit « Ce que l'on sait » alors que la voix parle de ce qu'on ignore, et les dates 19 et 20 décembre ne sont ni dites ni dans les faits. Remplace-la par un statement « Le nombre de victimes reste *inconnu* ». Corrige aussi le calage du 20000 (segment 1) et ajoute le fait sur Liddes (« activité non touchée ») dans `faits`.",
-   "t": "2026-12-20T13:07:44.400Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-20T13:07:44.403Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-20T13:09:36.964Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : attribution « Selon le pirate » et « Non confirmé » pour les 600 policiers, frise remplacée par le statement « Le nombre de victimes reste inconnu », fait Liddes ajouté aux faits, phrase du tunnel complétée, bigFigure 20000 calé sur le segment 1 et photo neutre pour le prestataire. Aucun nouveau point bloquant.",
-   "t": "2026-12-20T13:09:49.739Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-20T13:09:49.741Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 10 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-20T13:10:10.029Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Original:  Chensiyuan\nDerivative work:  Aristeas / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-20T13:10:10.861Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-20T13:10:10.957Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Lysippos / Wikimedia Commons, CC BY-SA 3.0.",
-   "t": "2026-12-20T13:10:11.442Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Jerónimo  Roure / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-20T13:10:11.738Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-20T13:10:11.741Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-20T13:11:12.275Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Trois scènes à reprendre : le statement « Un prestataire informatique » dépasse 6 s, et les recaps et stats n'affichent pas de sous-titre sur l'image prélevée. Il faut aussi décaler vers l'intérieur de x = 100 les bandeaux de photo, le logo VALAIS, les puces et la fin de vidéo. Tu peux raccourcir la voix du statement et vérifier le sous-titre sur les scènes stats et recap ?",
    "t": "2026-12-20T13:11:45.635Z"
@@ -407,95 +307,110 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-22T13:11:08.705Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 7591 crédits restants ce mois-ci.",
+   "t": "2026-12-23T13:05:08.165Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-23T13:05:08.170Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "234 articles lus, je regroupe par sujet.",
+   "t": "2026-12-23T13:05:16.319Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Conseil des Etats : Beat Rieder ne se représente pas, deux sièges valaisans à repourvoir ». Deux sièges valaisans au Conseil des Etats se libèrent : le canton devra les repourvoir lors des élections fédérales de l'automne 2027.",
+   "t": "2026-12-23T13:05:33.726Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Valais.",
+   "t": "2026-12-23T13:05:33.732Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-23T13:07:45.922Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les faits principaux sont bons : annonce de Rieder à Rarogne mardi soir (« hier soir » est juste pour aujourd'hui), départ de Maret le 20 octobre, élections le 24 octobre 2027, congrès du Centre le 24 mars à Conthey, Delaloye, Pfammatter. Quatre points à corriger. 1) Frise : cale la date du 20 octobre sur le segment 14 et clarifie l'item Rieder. 2) Carte Conthey : démarre-la au segment 35. 3) Précise « UDC du Valais romand » dans la voix et dans les sous-titres. 4) Source la mention de Wiler et du Lötschental, ou reformule en « originaire de Wiler ».",
+   "t": "2026-12-23T13:08:28.830Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-23T13:08:28.835Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-23T13:11:20.161Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les corrections demandées sont faites : frise recalée sur « Le 20 octobre » et « Hier soir », carte Conthey au moment où le congrès est annoncé, formulation « UDC du Valais romand », « natif du Lötschental » sourcé, « il compte », et « éliront leurs 2 nouveaux représentants ». Aucun point bloquant. Deux remarques mineures facultatives ci-dessus.",
+   "t": "2026-12-23T13:11:36.189Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-23T13:11:36.192Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 19 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-23T13:12:09.177Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-23T13:12:09.370Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-23T13:12:09.611Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Norbert Aepli, Switzerland (User:Noebu) / Wikimedia Commons, CC BY 2.5.",
+   "t": "2026-12-23T13:12:10.301Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-23T13:12:10.306Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-23T13:13:41.993Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Visuel presque prêt : les éléments sont trop à gauche (x ≈ 50 à 75) presque partout, et trois statements dépassent 6 s (Conseil des États, Qui prend la relève, Haut-Valais). Recale tout dans la zone 100-900 et raccourcis ces trois statements ; corrige aussi la répétition « Conthey » et le nom du bandeau photo.",
+   "t": "2026-12-23T13:14:10.112Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.94 $ (Claude + ElevenLabs).",
+   "t": "2026-12-23T13:14:10.590Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-23T13:14:10.594Z"
   }
  ],
- "maj": "2026-12-22T13:11:48.836Z",
+ "maj": "2026-12-23T13:14:27.356Z",
  "episodes": [
-  {
-   "id": "2026-12-06-jour-franchise-maladie-300-a-400-francs",
-   "titre": "Franchise maladie : 300 à 400 francs ?",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "La scène statement « 100 francs de plus » couvre les seg 0 à 2 (environ 14 mots). Sa durée réelle ne se vérifie qu'en phase vidéo. Le kicker « Franchise de base » précise le sens, ce qui est suffisant.",
-     "correction_demandee": "En phase vidéo, vérifier que la scène reste sous 6 secondes. Sinon, la couper en deux."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "Scène avantApres : la flèche pointe vers le bas alors que le texte annonce « +33 % » et que la valeur passe de 300 à 400 francs. Le visuel contredit la donnée.",
-     "correction_demandee": "Remplacer la flèche descendante par une flèche montante (↑) pour l'écart 300 → 400."
-    },
-    {
-     "gravite": "important",
-     "scene": 2,
-     "constat": "Photo de la scène photoRonde « Un projet pour le Parlement » : la légende affiche « Palais fédéral, Berne », mais l'image montre la vieille ville de Berne avec sa tour (cathédrale), pas le Palais fédéral. La légende est trompeuse.",
-     "correction_demandee": "Remplacer la photo par une vue du Palais fédéral, ou changer la légende en « Vieille ville, Berne » (et ajuster le mot-clé de recherche « Bundeshaus Bern »)."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Scène bigFigure « Qui est concerné ? » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier l'affichage des sous-titres sur toute la durée de la scène (0 à 7,56 s)."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Seul l'item 1 apparaît ; les items 2 (3,64 s) et 3 (6,20 s) ne sont pas visibles à cet instant.",
-     "correction_demandee": "Vérifier l'animation des items 2 et 3 et l'affichage des sous-titres pendant la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Scène versus « Deux regards sur le projet » : sur l'image prélevée, la carte « Les critiques / PS Suisse » est entièrement vide alors que la carte « Conseil fédéral » est remplie. Si c'est un décalage d'animation (point contre à 5 s), l'image reste incohérente avec la donnée.",
-     "correction_demandee": "Vérifier que les deux cartes sont remplies à la fin de l'animation, puis reprélever une image après 5 s."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Scène frise « Part payée par les assurés » : seul l'item 1 « La franchise monte » est visible sur l'image prélevée ; l'item 2 « Part trop haute / La franchise baisse » (prévu à 3,56 s) n'apparaît pas. Le sous-titre « Si elle devient trop haute, » est très estompé.",
-     "correction_demandee": "Vérifier l'apparition de l'item 2 et la fin du fondu du sous-titre, puis reprélever une image."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Pastille « CE N'EST PAS TOUT » : apostrophe droite, alors que les autres pastilles utilisent l'apostrophe typographique (C'EST, D'ABORD).",
-     "correction_demandee": "Remplacer l'apostrophe droite par l'apostrophe typographique ’ pour homogénéiser la typographie."
-    }
-   ],
-   "description_tiktok": "La franchise minimale pourrait passer de 300 à 400 francs. Ce que ça change, et ce qu'en disent le Conseil fédéral et le PS Suisse.\nSources : Le Temps, admin.ch, Medinside, PS Suisse\n#Suisse #Valais #AssuranceMaladie #Franchise #Primes",
-   "sources": [
-    {
-     "media": "Le Temps",
-     "titre": "Assurance maladie: la franchise minimale devrait être augmentée à 400 francs, une première depuis 2004",
-     "url": "https://www.letemps.ch/suisse/assurance-maladie-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-une-premiere-depuis-2004"
-    },
-    {
-     "media": "admin.ch (Confédération)",
-     "titre": "Assurance-maladie: le Conseil fédéral propose un mécanisme d'adaptation de la franchise minimale",
-     "url": "https://www.admin.ch/fr/newnsb/W1xCVeRHX8ZR"
-    },
-    {
-     "media": "Medinside",
-     "titre": "Après 22 ans: le Conseil fédéral veut porter la franchise minimale à 400 francs",
-     "url": "https://www.medinside.ch/fr/apres-22-ans-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-20261204"
-    },
-    {
-     "media": "PS Suisse",
-     "titre": "Une franchise minimale plus élevée touche justement les plus malades",
-     "url": "https://www.sp-ps.ch/fr/artikel/une-franchise-minimale-plus-elevee-touche-justement-les-plus-malades/"
-    }
-   ],
-   "mp4": "out/franchise-maladie-300-a-400-francs/2026-12-06-jour-franchise-maladie-300-a-400-francs.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.5362,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-06-jour-franchise-maladie-300-a-400-francs/LePouls_2026-12-06-jour-franchise-maladie-300-a-400-francs.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1aqYgFcMHPprotT-MmIjBgtBX-o7bS3Zq",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/34"
-  },
   {
    "id": "2026-12-07-jour-chomage-en-valais-3-6-en-novembre",
    "titre": "Chômage en Valais : 3,6 % en novembre",
@@ -2103,6 +2018,133 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete/LePouls_2026-12-22-jour-urgences-en-valais-les-bons-reflexes-pour-les-fete.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1RqvXr6Hk3kGcoTlDx68P08-sKgyX58vJ",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/50"
+  },
+  {
+   "id": "2026-12-23-jour-conseil-des-etats-deux-sieges-valaisans-a-repourvo",
+   "titre": "Conseil des États : deux sièges valaisans à repourvoir",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "La photo ronde « Palais du Gouvernement Sion » accompagne « Qui prend la relève ? ». L'image est neutre et ne suggère aucun candidat, mais elle évoque le gouvernement cantonal, ce qui peut prêter à confusion avec les élus au Conseil d'État.",
+     "correction_demandee": "Optionnel : garder la photo, ou préférer une vue générale de Sion ou du Palais fédéral si elle est disponible, pour éviter toute association avec l'exécutif cantonal."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "La frise affiche « Hier soir » pour l'annonce de Rieder, sans la date du 22 décembre. La formule est juste le jour de publication (23 décembre), mais la date exacte n'apparaît à aucun endroit de l'épisode.",
+     "correction_demandee": "Optionnel : ajouter « 22 déc. » sous « Hier soir » dans le libellé de l'item, si la place le permet."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Le logo circulaire et la pastille « POLITIQUE » commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes.",
+     "correction_demandee": "Décaler le logo et la pastille « POLITIQUE » à x ≥ 100 sur toutes les scènes, ou réduire la marge du gabarit."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Statement « Le Conseil des États » dure 6,8 s (4,56 s à 11,36 s), au-delà de la limite de 6 s. Le titre « LE CONSEIL » commence à x ≈ 75, hors zone de sécurité.",
+     "correction_demandee": "Raccourcir à 6 s maximum (ou découper en deux scènes) et recentrer le titre dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Frise « Deux annonces en deux mois » : la pastille « DEUX ANNONCES EN DEUX MOIS », le repère et les dates/libellés commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Décaler l'ensemble de la frise à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 4,
+     "constat": "Scène ballot : la date « 24 OCTOBRE 2027», la question et la pastille « ÉLECTIONS FÉDÉRALES » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Recentrer le bloc texte dans x = 100 à 900 (le ballot peut être centré comme les statements)."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Carte « Lötschental » : la pastille « BEAT RIEDER, NATIF DE LA VALLÉE », la carte, le titre des communes et le libellé « Lötschental » commencent à x ≈ 50, hors zone de sécurité. La pastille dépasse 30 caractères.",
+     "correction_demandee": "Déplacer la carte et les textes à x ≥ 100. Raccourcir la pastille (30 caractères max) ; la précision « natif de la vallée » peut passer dans la voix."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "bigFigure « 2 » : le libellé « SIÈGES, TOUJOURS AU CENTRE » commence à x ≈ 74, hors zone de sécurité.",
+     "correction_demandee": "Réduire le libellé ou le passer sur deux lignes pour qu'il tienne dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Statement « Qui prend la relève ? » dure 7,2 s (38,82 s à 46,02 s), au-delà de la limite de 6 s. Le titre « QUI PREND » commence à x ≈ 72, hors zone de sécurité.",
+     "correction_demandee": "Ramener la durée à 6 s maximum (ou découper en deux scènes) et recentrer le titre."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Photo « Deux noms en lice » : le bandeau « DARBELLAY OU MELLY-BASILI » et la pastille « LE CENTRE DU VALAIS ROMAND » commencent à x ≈ 42-50, et le bandeau sombre touche le bord gauche. Le titre « DEUX NOMS EN LICE » commence à x ≈ 55.",
+     "correction_demandee": "Rentrer tous les éléments dans x = 100 à 900. Raccourcir le nom du bandeau (« Darbellay ou Melly-Basili » sur deux lignes propres)."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Carte « Conthey » : le nom « Conthey » est répété en titre et en sous-libellé. La pastille, la carte et les textes commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Supprimer la répétition (titre court « Conthey », sous-libellé différent ou supprimé) et décaler la scène à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Statement « Haut-Valais : réponse attendue » dure 6,12 s (56,68 s à 62,8 s), au-delà de la limite de 6 s. Le titre commence à x ≈ 75, hors zone de sécurité.",
+     "correction_demandee": "Raccourcir à 6 s maximum et recentrer le titre dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Frise « Le calendrier 2027 » : la pastille, le repère et la date/libellé « 24 OCTOBRE / Élections fédérales » commencent à x ≈ 50 et 85, hors zone de sécurité.",
+     "correction_demandee": "Décaler la frise à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Recap « À retenir » : les puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, les items 2 et 3 ne sont pas encore visibles alors que la voix est présente.",
+     "correction_demandee": "Décaler les puces et libellés à x ≥ 100. Vérifier l'apparition des items à l'écran pendant la voix."
+    },
+    {
+     "gravite": "important",
+     "scene": 13,
+     "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Décaler l'ensemble du bloc à x ≥ 100."
+    }
+   ],
+   "description_tiktok": "Après Marianne Maret, Beat Rieder ne se représente pas : les deux sièges valaisans au Conseil des États sont à repourvoir en 2027.\nSources : RTS, Canal9, Blick, ch.ch\n#Valais #ConseilDesÉtats #Élections2027 #Politique",
+   "sources": [
+    {
+     "media": "RTS Valais",
+     "titre": "Beat Rieder ne briguera pas de nouveau mandat au Conseil des Etats en 2027",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/conseil-des-etats-beat-rieder-ne-se-representera-pas-en-2027-29457255.html"
+    },
+    {
+     "media": "Canal9",
+     "titre": "Beat Rieder ne brigue pas de nouveau mandat",
+     "url": "https://canal9.ch/fr/beat-rieder-ne-brigue-pas-de-nouveau-mandat/"
+    },
+    {
+     "media": "Blick",
+     "titre": "Le sénateur Beat Rieder ne briguera pas de nouveau mandat",
+     "url": "https://www.blick.ch/fr/suisse/valais-le-senateur-beat-rieder-ne-briguera-pas-de-nouveau-mandat/cky3zjs"
+    },
+    {
+     "media": "ch.ch",
+     "titre": "Calendrier des votations et des élections",
+     "url": "https://www.ch.ch/fr/votations-et-elections/calendrier-des-votations-et-des-elections/"
+    }
+   ],
+   "mp4": "out/conseil-des-etats-beat-rieder-ne-se-represente-pas/2026-12-23-jour-conseil-des-etats-deux-sieges-valaisans-a-repourvo.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.9254,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-23-jour-conseil-des-etats-deux-sieges-valaisans-a-repourvo/LePouls_2026-12-23-jour-conseil-des-etats-deux-sieges-valaisans-a-repourvo.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1VxnYLZwi4kLqBkE8kGb50mPj4Xufidb3",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/51"
   }
  ]
 }
