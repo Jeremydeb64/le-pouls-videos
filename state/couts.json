@@ -5991,6 +5991,11 @@
    "date": "2026-12-23T13:14:10.121Z",
    "etiquette": "édition jour 2026-12-23",
    "usd": 0.9364
+  },
+  {
+   "date": "2026-12-24T00:40:30.344Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6312,7 +6317,7 @@
   "2026-12-23-jour-conseil-des-etats-beat-rieder-ne-se-represente-pas": 0.9254
  },
  "soldes": {
-  "date": "2026-12-23T13:14:10.150Z",
+  "date": "2026-12-24T00:40:30.402Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 30231,
@@ -6326,5 +6331,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-23T13:14:10.584Z"
+ "maj": "2026-12-24T00:40:30.984Z"
 }
