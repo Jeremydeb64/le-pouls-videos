@@ -1,58 +1,5 @@
 [
  {
-  "date": "mercredi, 16 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "La scène bigFigure « Ce que 0,8 % aurait coûté » ne montre ni « près de » ni « 18 » sur l'image prélevée ; seul le sous-titre « à l'équilibre. » apparaît."
- },
- {
-  "date": "mercredi, 16 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Le sous-titre « Près de 18 millions » répète l'item 2 « Environ 18 millions économisés ». Les deux formulations diffèrent (« près de » / « environ »). Sur l'image prélevée, l'item 3 « Rattrapage promis plus tard » n'est pas encore visible."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Carte « Bourg-Saint-Pierre » : le kicker « ENVIRONNEMENT », le titre « Bourg-Saint-Pierre » et « Lac des Toules » commencent à x ≈ 50, hors de la zone de sécurité TikTok (x = 100 à 900). Le sous-titre « près de Bourg-Saint-Pierre. » répète le titre."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Statement « Une météo extrême » dure 8,08 s (16,5 s à 24,58 s), au-delà de la limite de 6 s."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Frise « Un pilote, pas un parc » : les repères de la timeline commencent à x ≈ 50 et les dates/libellés à x ≈ 85, hors zone de sécurité."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Statement « Un vrai potentiel » dure 7,06 s (37,68 s à 44,74 s), au-delà de la limite de 6 s."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "photoRonde",
-  "constat": "Carte « Gondo-Zwischbergen » : le kicker, le titre et le nom « Gondo » commencent à x ≈ 50, hors zone de sécurité. Le nom « Gondo » est répété en sous-titre de la carte et le libellé « Gondo » apparaît sous le titre."
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Scène recap « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les repères, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Sur l'image prélevée, seul l'item 1 « Entretien trop cher » est visible ; les items "
- },
- {
-  "date": "jeudi, 17 décembre 2026",
-  "gravite": "important",
-  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
- },
- {
   "date": "vendredi, 18 décembre 2026",
   "gravite": "important",
   "type": "carte",
@@ -355,5 +302,59 @@
   "date": "mercredi, 23 décembre 2026",
   "gravite": "important",
   "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « Des analyses génétiques » : durée de 6,78 s (39,12 s à 45,9 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "versus",
+  "constat": "Versus « Les périmètres de tir » : la carte « Groupe Loup Suisse » est vide sur l'image prélevée (aucun titre ni point), alors que la voix parle déjà du canton. Le contenu de la carte « contre » arrive 7,7 s après celui de la carte « pour » (0,1 s vs 7,84 s), ce qui crée un déséquilibre de traitemen"
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Recap « À retenir » : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Deux demandes en attente » (apparition à 4,46 s) n'apparaît pas encore alors que la voix est présente. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Frise « Comment ça marche » : la pastille « COMMENT ÇA MARCHE », les repères (x ≈ 62) et les libellés « ÉTAPE 1 / ÉTAPE 2 » (x ≈ 85) commencent hors zone de sécurité (x = 100 à 900)."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "barres",
+  "constat": "Barres « Nanz et Augstbord » : la pastille, le libellé « Loups tirés », la barre (x ≈ 50) et la note « Selon 24 heures » commencent hors zone de sécurité. Vérifier aussi que « Dans les meutes » (item 2) est bien affiché en fin de scène."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "versus",
+  "constat": "Versus : la pastille « LES PÉRIMÈTRES DE TIR », les cartes (x ≈ 50) et la note « Faits rapportés par la presse » commencent hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "frise",
+  "constat": "Frise « Deux demandes en attente » : la pastille « DEUX DEMANDES EN ATTENTE », le repère et la date « 11 DÉCEMBRE / Simplon » commencent à x ≈ 50 à 85, hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "jeudi, 24 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Logo circulaire « ENVIRONNEMENT » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes."
  }
 ]

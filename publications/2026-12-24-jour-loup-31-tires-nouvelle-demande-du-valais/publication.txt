@@ -1,0 +1,34 @@
+LE POULS
+Loup : 31 tirés, nouvelle demande du Valais
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+31 loups tirés depuis septembre, un rappel à l'ordre de Berne et deux demandes de tir en attente : le point sur la régulation du loup en Valais.
+Sources : Le Nouvelliste, 24 heures, Rhône FM, Nau.ch
+#Valais #Loup #Alpages #Montagne
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Régulation du loup en Valais: 31 prédateurs ont été tirés, une nouvelle demande de prélèvement déposée (https://www.lenouvelliste.ch/valais/regulation-du-loup-en-valais-31-predateurs-ont-ete-tires-une-nouvelle-demande-de-prelevement-deposee-1526757)
+- 24 heures : Épinglé pour avoir abattu trop de loups, l'État du Valais en redemande (https://www.24heures.ch/valais-le-canton-epingle-pour-avoir-abattu-trop-de-loups-130750516761)
+- Rhône FM : La meute du Simplon est à son tour dans le viseur de l'État du Valais (https://www.rhonefm.ch/valais/la-meute-du-simplon-est-a-son-tour-dans-le-viseur-de-letat-du-valais-1911789)
+- Nau.ch : Wallis beantragt Abschuss von Wölfen des Teggiolo-Rudels (https://www.nau.ch/politik/bundeshaus/wallis-beantragt-abschuss-von-wolfen-des-teggiolo-rudels-67219157)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 6) : La scène « Des analyses génétiques » n'est plus un statement mais une photoRonde (segments 38 à 43). La demande de découpe en deux scènes de 6 s maximum est donc remplacée par une autre forme. Le fond est correct : l'autorisation limitée aux meutes visées figure dans la légende, et les analyses génétiques sont dans la voix.
+- mineur (scène 8) : Le point « Moins de 5 % de la surface » est bien présent, mais la demande visait « Extensions : moins de 5 % de la surface ». Le mot « extensions » manque donc pour lier le chiffre à l'action du canton.
+- important (scène 8) : Statement « Des analyses génétiques » : durée de 6,78 s (39,12 s à 45,9 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 7) : Versus « Les périmètres de tir » : la carte « Groupe Loup Suisse » est vide sur l'image prélevée (aucun titre ni point), alors que la voix parle déjà du canton. Le contenu de la carte « contre » arrive 7,7 s après celui de la carte « pour » (0,1 s vs 7,84 s), ce qui crée un déséquilibre de traitement.
+- important (scène 10) : Recap « À retenir » : sur l'image prélevée, seuls les items 1 et 2 sont visibles ; l'item 3 « Deux demandes en attente » (apparition à 4,46 s) n'apparaît pas encore alors que la voix est présente. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 2) : Frise « Comment ça marche » : la pastille « COMMENT ÇA MARCHE », les repères (x ≈ 62) et les libellés « ÉTAPE 1 / ÉTAPE 2 » (x ≈ 85) commencent hors zone de sécurité (x = 100 à 900).
+- important (scène 6) : Barres « Nanz et Augstbord » : la pastille, le libellé « Loups tirés », la barre (x ≈ 50) et la note « Selon 24 heures » commencent hors zone de sécurité. Vérifier aussi que « Dans les meutes » (item 2) est bien affiché en fin de scène.
+- important (scène 7) : Versus : la pastille « LES PÉRIMÈTRES DE TIR », les cartes (x ≈ 50) et la note « Faits rapportés par la presse » commencent hors zone de sécurité.
+- important (scène 9) : Frise « Deux demandes en attente » : la pastille « DEUX DEMANDES EN ATTENTE », le repère et la date « 11 DÉCEMBRE / Simplon » commencent à x ≈ 50 à 85, hors zone de sécurité.
+- important (scène 11) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 1) : Logo circulaire « ENVIRONNEMENT » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes.
+- mineur (scène 0) : bigFigure « 24 / 31 loups tirés » : la pastille « RÉGULATION DU LOUP » est bien dans la zone, mais le sous-titre « 31 loups » apparaît au même endroit que le libellé de la scène à 0,04 s : le compteur part de 24 au lieu de 0, ce qui est un choix d'animation acceptable.
