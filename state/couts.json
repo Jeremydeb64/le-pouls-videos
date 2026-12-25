@@ -6111,6 +6111,11 @@
    "date": "2026-12-24T13:12:04.319Z",
    "etiquette": "édition jour 2026-12-24",
    "usd": 1.0839
+  },
+  {
+   "date": "2026-12-25T00:35:28.642Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6439,7 +6444,7 @@
   "2026-12-24-jour-loup-31-predateurs-tires-nouvelle-demande-du-valai": 1.0729
  },
  "soldes": {
-  "date": "2026-12-24T13:12:04.344Z",
+  "date": "2026-12-25T00:35:28.709Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 31727,
@@ -6453,5 +6458,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-24T13:12:04.780Z"
+ "maj": "2026-12-25T00:35:29.367Z"
 }
