@@ -1,0 +1,29 @@
+LE POULS
+Saas-Fee : troisième baisse d'impôts
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Saas-Fee baisse ses impôts pour la 3e fois de suite. Et les communes voisines ?
+Sources : Canal9, gmeind.ch, taxrep.ch, 3906.ch
+#Valais #HautValais #SaasFee #Impôts
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Canal9 : Bescherung fürs Gletscherdorf : Saas-Fee profitiert zum dritten Mal in Folge von einer Steuersenkung (https://canal9.ch/de/bescherung-furs-gletscherdorf-die-bevolkerung-von-saas-fee-profitiert-zum-dritten-mal-in-folge-von-einer-steuersenkung-wir-ordnen-ein-und-vergleichen-mit-anderen-oberwalliser-gemeinden/)
+- gmeind.ch : Bitsch (VS) : Steuerfuss & Einwohner (https://gmeind.ch/gemeinde/bitsch)
+- taxrep.ch : Einkommenssteuer Wallis (https://taxrep.ch/fachwissen/kantone/wallis/einkommenssteuer/)
+- 3906.ch : Saas-Fee - Finanzen / Steuern (https://www.3906.ch/aemter/5984)
+
+=== CONTRÔLE ===
+Décision : BLOQUE
+- mineur (scène 11) : La source haus-forum.ch, qui donne le coefficient de Grächen (1,4), n'apparaît ni dans `sources` ni dans l'outro. Les faits la citent pourtant.
+- mineur (scène 0) : La phrase « Et le village fait déjà partie des communes avantageuses du canton » ne reprend pas la formule de Canal9 (« communes plus avantageuses »). L'attribution « Selon Canal9 » figure dans la phrase précédente seulement.
+- bloquant (scène 4) : Scène barres « Coefficient en Valais » : le maximum s'affiche « 1,3 » alors que la donnée est 1,5 (et que la récapitulation annonce « Coefficient 1 à 1,5 »). La barre du maximum est presque pleine, ce qui ne correspond pas non plus à 1,3 sur une échelle de 1,5.
+- important (scène 10) : Scène « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les items 2 et 3 n'apparaissent pas encore sur cette image.
+- important (scène 6) : Scène barres « Coefficient communal » : la barre de Grächen (1,4) est à 100 % et celle de Bitsch (1) à environ 71 %, ce qui est cohérent. En revanche, la scène précédente (1,5 maximum) a une échelle différente : les deux scènes de barres ne sont pas sur la même échelle visuelle.
+- mineur (scène 8) : Chiffre « 3600 » affiché sans séparateur de milliers, et « AN » seul sur la deuxième ligne du libellé « FRANCS D'ÉCART PAR AN » (mot orphelin).
+- mineur (scène 5) : Photo ronde « Bitsch » : un bus porte une publicité visible (Hess, Kanzlmann). Mineur selon la charte, mais à surveiller.

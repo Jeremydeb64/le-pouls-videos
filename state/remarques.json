@@ -1,23 +1,5 @@
 [
  {
-  "date": "vendredi, 18 décembre 2026",
-  "gravite": "important",
-  "type": "carte",
-  "constat": "Carte « Blatten » : le sous-titre « une grande partie de Blatten. » répète le titre « Blatten »."
- },
- {
-  "date": "vendredi, 18 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Scène recap « À retenir » : le sous-titre « 65 % » répète l'item 2 « 65 % des coûts non couverts ». Sur l'image prélevée, l'item 3 « 1500 francs par habitant » n'est pas encore visible."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Statement « La Lex Weber » : durée de 6,54 s (4,66 s à 11,2 s), au-delà de la limite de 6 s pour un statement."
- },
- {
   "date": "samedi, 19 décembre 2026",
   "gravite": "important",
   "type": "statement",
@@ -356,5 +338,23 @@
   "gravite": "important",
   "type": "statement",
   "constat": "Logo circulaire « ENVIRONNEMENT » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes."
+ },
+ {
+  "date": "vendredi, 25 décembre 2026",
+  "gravite": "bloquant",
+  "type": "photoRonde",
+  "constat": "Scène barres « Coefficient en Valais » : le maximum s'affiche « 1,3 » alors que la donnée est 1,5 (et que la récapitulation annonce « Coefficient 1 à 1,5 »). La barre du maximum est presque pleine, ce qui ne correspond pas non plus à 1,3 sur une échelle de 1,5."
+ },
+ {
+  "date": "vendredi, 25 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Scène « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les items 2 et 3 n'apparaissent pas encore sur cette image."
+ },
+ {
+  "date": "vendredi, 25 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Scène barres « Coefficient communal » : la barre de Grächen (1,4) est à 100 % et celle de Bitsch (1) à environ 71 %, ce qui est cohérent. En revanche, la scène précédente (1,5 maximum) a une échelle différente : les deux scènes de barres ne sont pas sur la même échelle visuelle."
  }
 ]

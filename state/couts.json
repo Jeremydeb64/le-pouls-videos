@@ -5569,6 +5569,136 @@
    "unite": "tokens",
    "usd": 0.0042,
    "execution": "édition jour 2026-12-24"
+  },
+  {
+   "date": "2026-12-25T13:05:27.096Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 78137,
+   "unite": "tokens",
+   "usd": 0.0092,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:07:03.252Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 195447,
+   "unite": "tokens",
+   "usd": 0.5054,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:07:03.252Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 6,
+   "unite": "recherches",
+   "usd": 0.06,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:07:46.406Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 89648,
+   "unite": "tokens",
+   "usd": 0.2251,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:07:46.406Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:09:01.056Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 126201,
+   "unite": "tokens",
+   "usd": 0.3492,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:09:01.056Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:09:13.943Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14452,
+   "unite": "tokens",
+   "usd": 0.0025,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:09:31.583Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 256,
+   "unite": "crédits",
+   "usd": 0.0205,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:09:35.259Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 52,
+   "unite": "secondes",
+   "usd": 0.0032,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:11:00.617Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 21988,
+   "unite": "tokens",
+   "usd": 0.0049,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:11:10.772Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 13954,
+   "unite": "tokens",
+   "usd": 0.0394,
+   "execution": "édition jour 2026-12-25"
+  },
+  {
+   "date": "2026-12-25T13:12:19.340Z",
+   "contexte": "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 19752,
+   "unite": "tokens",
+   "usd": 0.0038,
+   "execution": "édition jour 2026-12-25"
   }
  ],
  "executions": [
@@ -6116,6 +6246,11 @@
    "date": "2026-12-25T00:35:28.642Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-25T13:12:19.346Z",
+   "etiquette": "édition jour 2026-12-25",
+   "usd": 1.2832
   }
  ],
  "par_jour": {
@@ -6370,6 +6505,12 @@
    "elevenlabs": 0.0255,
    "higgsfield": 0,
    "total": 1.0839
+  },
+  "2026-12-25": {
+   "anthropic": 1.2595,
+   "elevenlabs": 0.0237,
+   "higgsfield": 0,
+   "total": 1.2832
   }
  },
  "par_mois": {
@@ -6380,10 +6521,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 20.0017,
-   "elevenlabs": 0.7574,
+   "anthropic": 21.2612,
+   "elevenlabs": 0.7811,
    "higgsfield": 0,
-   "total": 20.7591
+   "total": 22.0423
   }
  },
  "par_video": {
@@ -6441,22 +6582,23 @@
   "2026-12-21-jour-blatten-un-telepherique-rend-le-village-accessible": 0.6687,
   "2026-12-22-jour-urgences-en-valais-ne-pas-les-engorger-pendant-les": 0.7286,
   "2026-12-23-jour-conseil-des-etats-beat-rieder-ne-se-represente-pas": 0.9254,
-  "2026-12-24-jour-loup-31-predateurs-tires-nouvelle-demande-du-valai": 1.0729
+  "2026-12-24-jour-loup-31-predateurs-tires-nouvelle-demande-du-valai": 1.0729,
+  "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee": 1.274
  },
  "soldes": {
-  "date": "2026-12-25T00:35:28.709Z",
+  "date": "2026-12-25T13:12:19.365Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 31727,
+   "credits_utilises": 31991,
    "credits_mois": 37472,
-   "credits_restants": 5745,
+   "credits_restants": 5481,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -23.5406,
+   "credit_estime_restant_usd": -24.8001,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-25T00:35:29.367Z"
+ "maj": "2026-12-25T13:12:19.829Z"
 }

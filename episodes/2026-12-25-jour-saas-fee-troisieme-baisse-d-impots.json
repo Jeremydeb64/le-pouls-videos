@@ -1,0 +1,505 @@
+{
+ "id": "2026-12-25-jour-saas-fee-troisieme-baisse-d-impots",
+ "rubrique": "ÉCONOMIE",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-25-jour-saas-fee-troisieme-baisse-d-impots.mp3",
+ "duration": 53.72,
+ "captions": [
+  [
+   0.1,
+   1.04,
+   "3 baisses d'impôts de suite :"
+  ],
+  [
+   1.22,
+   2.22,
+   "voilà le cadeau de Noël"
+  ],
+  [
+   2.26,
+   2.72,
+   "de Saas-Fee."
+  ],
+  [
+   2.98,
+   3.64,
+   "Salut, c'est Arthur,"
+  ],
+  [
+   3.74,
+   4.68,
+   "et aujourd'hui, on compare"
+  ],
+  [
+   4.74,
+   5.86,
+   "avec le reste du Haut-Valais."
+  ],
+  [
+   6.08,
+   7.42,
+   "Selon Canal9, les habitants"
+  ],
+  [
+   7.46,
+   8.2,
+   "paient moins d'impôts"
+  ],
+  [
+   8.24,
+   9.34,
+   "pour la 3e fois de suite."
+  ],
+  [
+   9.64,
+   10.6,
+   "Et le village fait déjà"
+  ],
+  [
+   10.64,
+   11.88,
+   "partie des communes avantageuses"
+  ],
+  [
+   11.92,
+   12.28,
+   "du canton."
+  ],
+  [
+   12.56,
+   13.32,
+   "Mais de quel impôt"
+  ],
+  [
+   13.36,
+   13.68,
+   "parle-t-on ?"
+  ],
+  [
+   13.94,
+   14.82,
+   "Chaque commune valaisanne"
+  ],
+  [
+   14.88,
+   15.84,
+   "fixe un coefficient."
+  ],
+  [
+   16.1,
+   17.06,
+   "C'est un multiplicateur"
+  ],
+  [
+   17.12,
+   17.94,
+   "de l'impôt communal."
+  ],
+  [
+   18.24,
+   18.7,
+   "Il va de 1"
+  ],
+  [
+   19.02,
+   19.06,
+   "à 1,5."
+  ],
+  [
+   19.96,
+   20.48,
+   "Plus il est bas,"
+  ],
+  [
+   20.7,
+   21,
+   "moins tu paies,"
+  ],
+  [
+   21.4,
+   22.04,
+   "à revenu égal."
+  ],
+  [
+   22.24,
+   23.04,
+   "Et là, surprise :"
+  ],
+  [
+   23.24,
+   24.2,
+   "à Bitsch, près de Brigue,"
+  ],
+  [
+   24.34,
+   25.04,
+   "il est au minimum"
+  ],
+  [
+   25.1,
+   26.08,
+   "depuis de nombreuses années."
+  ],
+  [
+   26.42,
+   26.96,
+   "À Grächen,"
+  ],
+  [
+   27.1,
+   27.6,
+   "il monte à 1,4."
+  ],
+  [
+   28.54,
+   29.06,
+   "Et concrètement,"
+  ],
+  [
+   29.2,
+   29.64,
+   "ça change quoi ?"
+  ],
+  [
+   30.02,
+   31.7,
+   "Selon gmeind.ch, Grächen est"
+  ],
+  [
+   31.74,
+   32.64,
+   "la commune la plus chère"
+  ],
+  [
+   32.68,
+   33.04,
+   "du canton."
+  ],
+  [
+   33.36,
+   34.14,
+   "Pour un célibataire"
+  ],
+  [
+   34.22,
+   35.04,
+   "à 100’000 francs brut,"
+  ],
+  [
+   35.22,
+   36.08,
+   "l'écart avec Bitsch"
+  ],
+  [
+   36.14,
+   36.64,
+   "atteint environ"
+  ],
+  [
+   37.38,
+   37.5,
+   "3600 francs"
+  ],
+  [
+   37.56,
+   37.8,
+   "par an."
+  ],
+  [
+   38.12,
+   38.94,
+   "C'est le total des impôts :"
+  ],
+  [
+   39.24,
+   40,
+   "commune, canton"
+  ],
+  [
+   40.14,
+   40.84,
+   "et Confédération."
+  ],
+  [
+   41.08,
+   41.58,
+   "À retenir :"
+  ],
+  [
+   41.78,
+   42.68,
+   "1 : Saas-Fee baisse"
+  ],
+  [
+   42.72,
+   43.74,
+   "ses impôts pour la 3e"
+  ],
+  [
+   43.78,
+   44.18,
+   "fois de suite."
+  ],
+  [
+   44.64,
+   46,
+   "2 : le coefficient communal"
+  ],
+  [
+   46.06,
+   46.76,
+   "va de 1 à 1,5."
+  ],
+  [
+   47.72,
+   48.64,
+   "3 : Bitsch est"
+  ],
+  [
+   48.66,
+   49.92,
+   "au minimum depuis des années."
+  ],
+  [
+   50.16,
+   50.66,
+   "C'était Arthur,"
+  ],
+  [
+   50.74,
+   51.16,
+   "pour Le Pouls."
+  ],
+  [
+   51.32,
+   51.92,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "recherche": "Saas-Fee winter",
+    "kicker": "Saas-Fee",
+    "title": "Trois *baisses*",
+    "nom": "Saas-Fee",
+    "role": "Village des glaciers",
+    "src": "photo-2026-12-25-jour-saas-fee-troisieme-baisse-d-impots-0.jpg",
+    "credit": "Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 5.98
+  },
+  {
+   "type": "carte",
+   "from": 5.98,
+   "theme": "green",
+   "props": {
+    "kicker": "Troisième baisse de suite",
+    "communes": [
+     "Saas-Fee"
+    ],
+    "titre": "Haut-Valais"
+   },
+   "to": 12.46
+  },
+  {
+   "type": "statement",
+   "from": 12.46,
+   "theme": "green",
+   "props": {
+    "kicker": "Quel impôt ?",
+    "text": "Le *coefficient* communal"
+   },
+   "to": 16
+  },
+  {
+   "type": "barres",
+   "from": 16,
+   "theme": "green",
+   "props": {
+    "kicker": "Coefficient en Valais",
+    "items": [
+     {
+      "label": "Minimum",
+      "value": 1,
+      "at": 2.24
+     },
+     {
+      "label": "Maximum",
+      "value": 1.5,
+      "at": 3.02
+     }
+    ],
+    "note": "Selon taxrep.ch"
+   },
+   "to": 22.14
+  },
+  {
+   "type": "photoRonde",
+   "from": 22.14,
+   "theme": "green",
+   "props": {
+    "recherche": "Bitsch Brig",
+    "kicker": "Le coefficient le plus bas",
+    "title": "*Bitsch*",
+    "legende": "Au minimum depuis des années",
+    "src": "photo-2026-12-25-jour-saas-fee-troisieme-baisse-d-impots-4.jpg",
+    "credit": "Photo : JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 26.32
+  },
+  {
+   "type": "barres",
+   "from": 26.32,
+   "theme": "green",
+   "props": {
+    "kicker": "Coefficient communal",
+    "items": [
+     {
+      "label": "Bitsch",
+      "value": 1,
+      "at": 0.1
+     },
+     {
+      "label": "Grächen",
+      "value": 1.4,
+      "at": 0.78
+     }
+    ],
+    "note": "Selon Canal9 et gmeind.ch"
+   },
+   "to": 29.92
+  },
+  {
+   "type": "carte",
+   "from": 29.92,
+   "theme": "green",
+   "props": {
+    "kicker": "Communes comparées",
+    "communes": [
+     "Bitsch",
+     "Grächen"
+    ],
+    "titre": "Haut-Valais"
+   },
+   "to": 33.26
+  },
+  {
+   "type": "bigFigure",
+   "from": 33.26,
+   "theme": "green",
+   "props": {
+    "kicker": "Selon gmeind.ch",
+    "prefix": "environ",
+    "value": 3600,
+    "label": "francs d'écart par an",
+    "at": 1.2
+   },
+   "to": 38.02
+  },
+  {
+   "type": "statement",
+   "from": 38.02,
+   "theme": "green",
+   "props": {
+    "kicker": "Commune, canton, Confédération",
+    "text": "Le *total* des impôts"
+   },
+   "to": 40.98
+  },
+  {
+   "type": "recap",
+   "from": 40.98,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "3e baisse de suite",
+      "at": 0.8
+     },
+     {
+      "n": 2,
+      "label": "Coefficient 1 à 1,5",
+      "at": 3.66
+     },
+     {
+      "n": 3,
+      "label": "Bitsch au minimum",
+      "at": 6.74
+     }
+    ]
+   },
+   "to": 50.06
+  },
+  {
+   "type": "outro",
+   "from": 50.06,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Canal9, gmeind.ch, taxrep.ch, 3906.ch"
+   },
+   "to": 53.72
+  }
+ ],
+ "meta": {
+  "presentateur": "arthur",
+  "sources": [
+   {
+    "media": "Canal9",
+    "titre": "Bescherung fürs Gletscherdorf : Saas-Fee profitiert zum dritten Mal in Folge von einer Steuersenkung",
+    "url": "https://canal9.ch/de/bescherung-furs-gletscherdorf-die-bevolkerung-von-saas-fee-profitiert-zum-dritten-mal-in-folge-von-einer-steuersenkung-wir-ordnen-ein-und-vergleichen-mit-anderen-oberwalliser-gemeinden/"
+   },
+   {
+    "media": "gmeind.ch",
+    "titre": "Bitsch (VS) : Steuerfuss & Einwohner",
+    "url": "https://gmeind.ch/gemeinde/bitsch"
+   },
+   {
+    "media": "taxrep.ch",
+    "titre": "Einkommenssteuer Wallis",
+    "url": "https://taxrep.ch/fachwissen/kantone/wallis/einkommenssteuer/"
+   },
+   {
+    "media": "3906.ch",
+    "titre": "Saas-Fee - Finanzen / Steuern",
+    "url": "https://www.3906.ch/aemter/5984"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Les habitants de Saas-Fee bénéficient d'une baisse d'impôts pour la troisième fois de suite",
+    "source": "https://canal9.ch/de/bescherung-furs-gletscherdorf-die-bevolkerung-von-saas-fee-profitiert-zum-dritten-mal-in-folge-von-einer-steuersenkung-wir-ordnen-ein-und-vergleichen-mit-anderen-oberwalliser-gemeinden/"
+   },
+   {
+    "fait": "Bitsch applique depuis de nombreuses années le coefficient le plus bas possible",
+    "source": "https://canal9.ch/de/bescherung-furs-gletscherdorf-die-bevolkerung-von-saas-fee-profitiert-zum-dritten-mal-in-folge-von-einer-steuersenkung-wir-ordnen-ein-und-vergleichen-mit-anderen-oberwalliser-gemeinden/"
+   },
+   {
+    "fait": "Le coefficient communal valaisan va de 1,0 à 1,5 et multiplie l'impôt communal",
+    "source": "https://taxrep.ch/fachwissen/kantone/wallis/einkommenssteuer/"
+   },
+   {
+    "fait": "Fourchette du coefficient : minimum 1,00, maximum 1,50",
+    "source": "https://www.3906.ch/aemter/5984"
+   },
+   {
+    "fait": "Grächen : coefficient de 1,4 (140 %)",
+    "source": "https://www.haus-forum.ch/lage-check/kanton/vs"
+   },
+   {
+    "fait": "Bitsch : coefficient de 100 % en 2026",
+    "source": "https://gmeind.ch/gemeinde/bitsch"
+   },
+   {
+    "fait": "Pour un célibataire à 100’000 francs brut, la charge fiscale totale (Confédération, canton, commune) est de 13’690 francs à Bitsch et de 17’302 francs à Grächen, la commune la plus chère du canton selon gmeind.ch, soit environ 3600 francs d'écart par an",
+    "source": "https://gmeind.ch/gemeinde/bitsch"
+   }
+  ],
+  "sensible": false
+ }
+}

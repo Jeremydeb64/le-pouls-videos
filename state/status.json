@@ -1,128 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
+  "scenariste": "travaille",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Valais.",
-   "t": "2026-12-21T21:37:50.599Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-21T21:39:14.206Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux points à corriger. 1) La phrase de Franz Ruppen est donnée comme une citation, mais ses mots exacts sont « installation touristique supplémentaire ». Passe en discours indirect ou cite-la exactement, puis aligne la légende de la photo ronde. 2) « Le chantier a duré neuf mois » est faux : c'est le délai entre la première séance de projet (mars) et la mise en service. Reformule. Le reste est bon : chiffres, dates, noms, 86 logements, 13 habitants et fin 2029 sont confirmés par les sources. Corrections mineures : « ont été compromis » au passé, source 20 minutes à ajouter, kicker de la photo ronde à changer.",
-   "t": "2026-12-21T21:39:54.160Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-21T21:39:54.164Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-21T21:41:17.028Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : citation de Ruppen passée en discours indirect et ajoutée aux faits, « neuf mois entre la première séance et la mise en service », « les accès ont été fortement touchés », date de mise en service dite à voix haute, formulation sans comparaison avec l'ascenseur, source RTS pour la route de secours, et « contre 9,3 millions prévus » dans la voix. Il reste deux remarques mineures facultatives.",
-   "t": "2026-12-21T21:41:28.319Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-21T21:41:28.322Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 19 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-21T21:41:51.601Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-21T21:41:51.995Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-21T21:41:52.378Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-21T21:41:52.382Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-21T21:43:04.101Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Carte « Coût final » : le chiffre affiché est 9,8 au lieu de 10,1 et le texte est coupé. Toutes les scènes ont des repères à x = 50 : à replacer dans la zone 100 à 900. Plusieurs scènes sans sous-titres alors que la voix est présente. Statement « Un outil du quotidien » à raccourcir à 6 s.",
-   "t": "2026-12-21T21:43:27.528Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-12-21T21:43:27.533Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "10 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-12-21T21:43:45.064Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-21T21:44:46.055Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Vidéo bloquée par la carte « Coût final » : « millions » coupé, valeur affichée 9,8 au lieu de 10,1 et flèche qui pointe vers le bas. Il faut aussi remettre tous les éléments (titres, pastilles, stats, frises, logo, écran de fin) dans la zone x = 100 à 900, raccourcir « Un outil quotidien » à 6 s et vérifier les sous-titres sur les scènes carte et recap.",
-   "t": "2026-12-21T21:45:10.033Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.68 $ (Claude + ElevenLabs).",
-   "t": "2026-12-21T21:45:10.594Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-12-21T21:45:10.601Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 8519 crédits restants ce mois-ci.",
-   "t": "2026-12-22T13:05:10.920Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-22T13:05:10.924Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "256 articles lus, je regroupe par sujet.",
-   "t": "2026-12-22T13:05:19.204Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Urgences en Valais : ne pas les engorger pendant les fêtes ». Chacun peut se retrouver aux urgences pendant les fêtes, et l'appel du canton précise quelles alternatives existent pour les cas non vitaux.",
-   "t": "2026-12-22T13:05:31.913Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Je lis l'article du Le Nouvelliste.",
@@ -407,100 +292,125 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-24T13:12:04.788Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 5745 crédits restants ce mois-ci.",
+   "t": "2026-12-25T13:05:02.075Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-25T13:05:02.077Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "181 articles lus, je regroupe par sujet.",
+   "t": "2026-12-25T13:05:10.062Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Saas-Fee : une troisième baisse d'impôts d'affilée ». Une commune valaisanne baisse ses impôts pour la troisième année, et l'on peut comparer ce taux avec ceux des communes voisines.",
+   "t": "2026-12-25T13:05:27.097Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Canal9.",
+   "t": "2026-12-25T13:05:27.101Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-25T13:07:03.255Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits solides pour Bitsch (1,0), Naters (1,1), Agarn (1,3), l'écart de 13 690 à 17 302 francs et le coefficient de 1 à 1,5. Trois points à corriger. 1) Remplace la conclusion « rapproche Saas-Fee des communes les moins chères » par ce que dit Canal9 : Saas-Fee est déjà parmi les communes avantageuses. 2) Bitsch est ex aequo avec Bister et Grächen est la plus chère selon gmeind.ch, donc attribue la source et précise que les 3600 francs sont la charge fiscale totale, impôt fédéral compris. 3) Allège les chiffres : enlève Agarn et raccourcis les deux statements de la scène 3, qui frôlent les 6 secondes. Ajoute taxrep.ch aux sources.",
+   "t": "2026-12-25T13:07:46.407Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-25T13:07:46.411Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-25T13:09:01.058Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Toutes les corrections demandées sont faites : déduction « Vers les communes les moins chères » supprimée, kicker « Moins chère et plus chère » retiré, lien coefficient/Saas-Fee retiré, Agarn supprimé, taxrep.ch ajouté aux sources, attributions gmeind.ch en place. Deux remarques mineures restent facultatives (source haus-forum.ch à citer, attribution Canal9 à rappeler). Vidéo validée, tu peux passer à la phase image.",
+   "t": "2026-12-25T13:09:13.944Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Arthur.",
+   "t": "2026-12-25T13:09:13.946Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 20 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-25T13:09:35.265Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-25T13:09:36.020Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-25T13:09:38.501Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-25T13:09:38.504Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-25T13:10:25.848Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Deux points à corriger en priorité : le maximum affiché doit être 1,5 (et non 1,3), et les sous-titres manquent sur la carte Saas-Fee et sur le recap. Pense aussi à décaler les éléments qui commencent à x ≈ 50 dans la zone de sécurité, et à supprimer les noms répétés en titre et sous-libellé.",
+   "t": "2026-12-25T13:11:00.618Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-12-25T13:11:00.622Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "5 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-12-25T13:11:10.773Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-25T13:11:51.638Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Le maximum affiché est 1,3 alors que la source et le récap disent 1,5 : corrige la valeur et recalcule les barres. Ajoute aussi les sous-titres sur la scène « À retenir ».",
+   "t": "2026-12-25T13:12:19.341Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 1.28 $ (Claude + ElevenLabs).",
+   "t": "2026-12-25T13:12:19.833Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-12-25T13:12:19.836Z"
   }
  ],
- "maj": "2026-12-24T13:12:22.065Z",
+ "maj": "2026-12-25T13:12:28.361Z",
  "episodes": [
-  {
-   "id": "2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand",
-   "titre": "Conseil fédéral : J-1, le ticket UDC sans Romand",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Les corrections demandées sont faites : [warm] remplacé par [serious] sur la présentation, « 2016 » et « ex-beau-frère » sont dans la voix, la frise a ses trois dates et « 20 nov. » est sourcé dans `faits`, la phrase « pas contre la Romandie » est complète dans le statement, et le fait sur la critique romande est ajouté.",
-     "correction_demandee": "Aucune correction bloquante. Facultatif : ajouter « ancienne » dans la voix (« Une vidéo ancienne de 2016… ») pour lever toute ambiguïté sur la date."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "La voix dit « Si l'un des deux candidats UDC est élu ». La formule reprend bien les candidats du ticket, mais elle ne précise pas « du ticket » comme demandé. L'affichage « Si un UDC du ticket est élu » est correct.",
-     "correction_demandee": "Facultatif : écrire « Si un des deux candidats du ticket UDC est élu » pour lever la nuance sur la non-obligation du Parlement."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 3,
-     "constat": "« dès huit heures » (et « dès 8 h » à l'écran) n'a pas de fait dédié dans `faits`. L'URL RTS suggère que l'heure figure dans l'article, mais la liste ne la contient pas.",
-     "correction_demandee": "Ajouter à `faits` l'heure de début de l'élection avec sa source RTS."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Plusieurs affirmations de la voix n'ont pas de fait dédié : « Guy Parmelin s'en va », « Son siège revient à l'UDC » et « Michael Graber, Haut-Valaisan ».",
-     "correction_demandee": "Ajouter ces trois faits à `faits` avec leur source, pour que la traçabilité soit complète."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Scène avantApres « Sièges romands au Conseil fédéral » : sur l'image prélevée, il n'y a que le bandeau de titre, sans les colonnes « Aujourd'hui 2 » et « Si un UDC du ticket est élu 1 ». Aucun sous-titre n'est visible alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier que les valeurs et la flèche apparaissent bien (animation d'entrée terminée avant la première image prélevée). Si l'animation est correcte, reprendre une image prélevée après l'apparition des colonnes. Ajouter un sous-titre visible sur toute la scène."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Bandeau kicker « SIÈGES ROMANDS AU CONSEIL FÉDÉRAL » : « FÉDÉRAL » passe seul à la deuxième ligne.",
-     "correction_demandee": "Raccourcir le kicker (« Sièges romands au Conseil fédéral » en une ligne, ou « Sièges romands à l'exécutif ») pour éviter le mot orphelin."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "Titre de la scène photo « LE PARLEMENT VOTE DEMAIN » : « DEMAIN » est seul sur la deuxième ligne (mot orphelin en fin de titre).",
-     "correction_demandee": "Reformuler ou ajuster la largeur du titre pour éviter le mot seul en fin de titre, par exemple « Le *Parlement* vote demain » sur une seule ligne si la place le permet, ou un retour à la ligne plus équilibré."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "Scène recap, item 1 « Élection demain dès 8 h » suivi du sous-titre « demain dès 8 h. » : la même information est affichée et dite deux fois, ce qui alourdit l'écran.",
-     "correction_demandee": "Remplacer le sous-titre par une phrase qui apporte autre chose (par exemple « Dès 8 h, les députés votent. ») ou reformuler l'item (« Élection dès 8 h demain »)."
-    }
-   ],
-   "description_tiktok": "Demain, le Parlement élit le successeur de Guy Parmelin. Michael Graber s'est retiré, Marco Chiesa le remplace : aucun Romand sur le ticket UDC.\nSources : Le Nouvelliste, RTS, 24 heures, 20 minutes, Blick\n#Valais #ConseilFédéral #UDC #Politique",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Conseil fédéral: en misant sur Marco Chiesa, l'UDC apaise les Romands et complique les plans des frondeurs",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmR4OTkwYlMtb0J6alIzSWFQVENYX3pqeVFWbzRNTi1ILXRsbjA3VVByVDBUZHlrc3JxMGl3cVdoUU9BbWNDQXpZUkFpNVlGT2V2R1p3QU5NTWtQMTRhb0lMSGs3ZUVhUktuNzVhbVBJRFhpOGY5My1SNm9OQ0FzVFJVaUpGSUJWOFVuZ0pEUU43ajlwc2piVHcyUzlaZGlWeTJQbVNSTWEtQlVOQ0Z1RlFyZmFGclA4MXBMczFrRlJfWGJhVDdaSGVrcTRHQ25IYjJZTGg4QkwtbDVyS2ZyZA?oc=5"
-    },
-    {
-     "media": "RTS",
-     "titre": "Marco Chiesa rejoint le ticket de l'UDC",
-     "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Conseil fédéral: le nouveau ticket UDC déçoit les Romands",
-     "url": "https://www.24heures.ch/conseil-federal-le-nouveau-ticket-udc-decoit-les-romands-650920266480"
-    },
-    {
-     "media": "20 minutes",
-     "titre": "UDC: Marco Chiesa choisi, Pierre Alain Schnegg écarté du ticket officiel",
-     "url": "https://www.20min.ch/fr/story/succession-de-parmelin-l-udc-choisit-le-tessinois-marco-chiesa-schnegg-ecarte-103676379"
-    },
-    {
-     "media": "Blick",
-     "titre": "Conseil fédéral: Chiesa écarte les Romands du ticket UDC",
-     "url": "https://www.blick.ch/fr/opinion/commentaire/conseil-federal-chiesa-ecarte-les-romands-du-ticket-udc/shnr9v4"
-    }
-   ],
-   "mp4": "out/election-au-conseil-federal-j-1-le-ticket-udc-apre/2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.6878,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand/LePouls_2026-12-08-jour-conseil-federal-j-1-le-ticket-udc-sans-romand.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/145VDDuzEVwEZyf6ttBFE5mh0v6RgxfZI",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/36"
-  },
   {
    "id": "2026-12-09-jour-election-au-conseil-federal-qui-succede-a-guy-parm",
    "titre": "Élection au Conseil fédéral : qui succède à Guy Parmelin ?",
@@ -2175,6 +2085,85 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-24-jour-loup-31-tires-nouvelle-demande-du-valais/LePouls_2026-12-24-jour-loup-31-tires-nouvelle-demande-du-valais.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1sEZ1KTsF7yeLW9IZKrQ4Zxc7FGOANsRp",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/52"
+  },
+  {
+   "id": "2026-12-25-jour-saas-fee-troisieme-baisse-d-impots",
+   "titre": "Saas-Fee : troisième baisse d'impôts",
+   "edition": "jour",
+   "decision": "BLOQUE",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "La source haus-forum.ch, qui donne le coefficient de Grächen (1,4), n'apparaît ni dans `sources` ni dans l'outro. Les faits la citent pourtant.",
+     "correction_demandee": "Ajoute haus-forum.ch à la liste `sources` et à l'outro, ou attribue explicitement le 1,4 de Grächen à la source qui le donne."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "La phrase « Et le village fait déjà partie des communes avantageuses du canton » ne reprend pas la formule de Canal9 (« communes plus avantageuses »). L'attribution « Selon Canal9 » figure dans la phrase précédente seulement.",
+     "correction_demandee": "Facultatif : rappelle « selon Canal9 » dans cette phrase, pour que l'attribution soit claire à l'oral."
+    },
+    {
+     "gravite": "bloquant",
+     "scene": 4,
+     "constat": "Scène barres « Coefficient en Valais » : le maximum s'affiche « 1,3 » alors que la donnée est 1,5 (et que la récapitulation annonce « Coefficient 1 à 1,5 »). La barre du maximum est presque pleine, ce qui ne correspond pas non plus à 1,3 sur une échelle de 1,5.",
+     "correction_demandee": "Afficher « 1,5 » et recalculer les barres proportionnellement : le maximum à 100 %, le minimum (1) à environ 67 %."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Scène « À retenir » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les items 2 et 3 n'apparaissent pas encore sur cette image.",
+     "correction_demandee": "Ajouter les sous-titres synchronisés sur toute la durée de la scène et vérifier que les trois items sont visibles avant la fin de la scène."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Scène barres « Coefficient communal » : la barre de Grächen (1,4) est à 100 % et celle de Bitsch (1) à environ 71 %, ce qui est cohérent. En revanche, la scène précédente (1,5 maximum) a une échelle différente : les deux scènes de barres ne sont pas sur la même échelle visuelle.",
+     "correction_demandee": "Harmoniser l'échelle des barres entre les deux scènes de coefficient (même base 1,5 ou 1,4 selon le cas, indiquée clairement)."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 8,
+     "constat": "Chiffre « 3600 » affiché sans séparateur de milliers, et « AN » seul sur la deuxième ligne du libellé « FRANCS D'ÉCART PAR AN » (mot orphelin).",
+     "correction_demandee": "Afficher « 3 600 » (espace fine insécable) si la mise en page le permet, et reformater le libellé pour éviter le mot orphelin."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 5,
+     "constat": "Photo ronde « Bitsch » : un bus porte une publicité visible (Hess, Kanzlmann). Mineur selon la charte, mais à surveiller.",
+     "correction_demandee": "Choisir si possible une photo sans publicité visible, ou conserver en l'état si aucune alternative n'est trouvée."
+    }
+   ],
+   "description_tiktok": "Saas-Fee baisse ses impôts pour la 3e fois de suite. Et les communes voisines ?\nSources : Canal9, gmeind.ch, taxrep.ch, 3906.ch\n#Valais #HautValais #SaasFee #Impôts",
+   "sources": [
+    {
+     "media": "Canal9",
+     "titre": "Bescherung fürs Gletscherdorf : Saas-Fee profitiert zum dritten Mal in Folge von einer Steuersenkung",
+     "url": "https://canal9.ch/de/bescherung-furs-gletscherdorf-die-bevolkerung-von-saas-fee-profitiert-zum-dritten-mal-in-folge-von-einer-steuersenkung-wir-ordnen-ein-und-vergleichen-mit-anderen-oberwalliser-gemeinden/"
+    },
+    {
+     "media": "gmeind.ch",
+     "titre": "Bitsch (VS) : Steuerfuss & Einwohner",
+     "url": "https://gmeind.ch/gemeinde/bitsch"
+    },
+    {
+     "media": "taxrep.ch",
+     "titre": "Einkommenssteuer Wallis",
+     "url": "https://taxrep.ch/fachwissen/kantone/wallis/einkommenssteuer/"
+    },
+    {
+     "media": "3906.ch",
+     "titre": "Saas-Fee - Finanzen / Steuern",
+     "url": "https://www.3906.ch/aemter/5984"
+    }
+   ],
+   "mp4": "out/saas-fee-une-troisieme-baisse-d-impots-d-affilee/2026-12-25-jour-saas-fee-troisieme-baisse-d-impots.mp4",
+   "etat": "bloque",
+   "cout_usd": 1.274,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-25-jour-saas-fee-troisieme-baisse-d-impots/LePouls_2026-12-25-jour-saas-fee-troisieme-baisse-d-impots.mp4",
+   "lien_drive": null,
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/53"
   }
  ]
 }
