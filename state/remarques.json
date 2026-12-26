@@ -1,47 +1,5 @@
 [
  {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Statement « Les anciens logements » : durée de 8,64 s (30,24 s à 38,88 s), au-delà de la limite de 6 s."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Statement « Berne temporise » : durée de 6,94 s (66,04 s à 72,98 s), au-delà de la limite de 6 s."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "chrono",
-  "constat": "Chrono : le sous-titre « continuent d'augmenter. » répète le titre « Et pourtant, les résidences secondaires augmentent. »."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "bigFigure « Plus de 20 % » : sur l'image prélevée au début de la scène, ni le grand chiffre ni « Plus de » ne sont visibles, seul le sous-titre apparaît."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "bigFigure « Plus de 19000 » : sur l'image prélevée, le grand chiffre et le libellé ne sont pas visibles, seul le sous-titre apparaît."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "bigFigure « Moins de 1 % » : sur l'image prélevée, aucun grand chiffre ni libellé visible, seul le sous-titre apparaît."
- },
- {
-  "date": "samedi, 19 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Recap « À retenir » : le sous-titre « résidences secondaires en 10 ans ; » répète l'item 1 « Des résidences en hausse » et comporte un point-virgule orphelin."
- },
- {
   "date": "dimanche, 20 décembre 2026",
   "gravite": "important",
   "type": "statement",
@@ -356,5 +314,46 @@
   "gravite": "important",
   "type": "carte",
   "constat": "Scène barres « Coefficient communal » : la barre de Grächen (1,4) est à 100 % et celle de Bitsch (1) à environ 71 %, ce qui est cohérent. En revanche, la scène précédente (1,5 maximum) a une échelle différente : les deux scènes de barres ne sont pas sur la même échelle visuelle."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Pastille « PERMIS DE CONDUIRE », logo circulaire « SOCIÉTÉ », carte « NOUVEL EXAMEN DANS » et titre « Le théorique change. » commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Ce défaut se répète sur toutes les scènes (logo circulaire et pastille de rubrique à x ≈ 50)."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "avantApres",
+  "constat": "Frise « L'ORDRE CHANGE » : sur l'image prélevée, aucun item n'est affiché (« Théorie, puis cours » apparaît à 13,4 s et « Cours, puis théorie » à 16,4 s, selon le timing du scénario). La voix est déjà présente. Pastille, repère et libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Scène « Questions à l'examen » : la flèche « ↓ +10 % » est incohérente avec le passage de 50 à 55 questions, qui est une hausse. Les cartes (x ≈ 50 à 450) et les libellés commencent hors zone de sécurité."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Statement « La théorie avant 2027 » dure 8,3 s (38,06 s à 46,36 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Carte « Trois centres » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée. Le libellé « Be… » (Brig) est coupé par le bord droit de la carte. La pastille « EXAMENS THÉORIQUES EN VALAIS », la carte et les titres commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Recap « À retenir » : sur l'image prélevée, seul l'item 1 est visible, alors que les items 2 (« 55 questions au lieu de 50 ») et 3 (« Tarifs inchangés ») sont annoncés à 61,0 s et 64,1 s. Aucun sous-titre n'apparaît sur cette image. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "samedi, 26 décembre 2026",
+  "gravite": "important",
+  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation, « SENTIR L'ACTUALITÉ » et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok."
  }
 ]

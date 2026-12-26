@@ -1,0 +1,30 @@
+LE POULS
+Permis de conduire : le théorique change le 1er janvier
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Dès le 1er janvier, le cours de sensibilisation passe avant l'examen théorique, qui compte 55 questions. Voilà pourquoi les centres d'examen sont pris d'assaut.
+Sources : RTS, 24 heures, État du Valais
+#Valais #Permis #Suisse
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Les élèves se pressent de passer l'examen théorique du permis de conduire avant le 1er janvier (https://www.rts.ch/info/suisse/2026/article/permis-de-conduire-ruee-sur-l-examen-avant-le-1er-janvier-29458854.html)
+- 24 heures : Permis de conduire: ce qui change en Suisse dès 2027 (https://www.24heures.ch/permis-de-conduire-ce-qui-change-en-suisse-des-2027-434239401851)
+- État du Valais : Demande de permis d'élève (https://www.vs.ch/web/scn/permis-de-conduire)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 8) : La carte « Sion, Saint-Maurice, Visp » est sourcée (centres d'examen valaisans), mais le kicker « Examens théoriques en Valais » ne reprend pas le nom officiel du service et aucun fait ne situe le siège à Sion.
+- important (scène 1) : Pastille « PERMIS DE CONDUIRE », logo circulaire « SOCIÉTÉ », carte « NOUVEL EXAMEN DANS » et titre « Le théorique change. » commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Ce défaut se répète sur toutes les scènes (logo circulaire et pastille de rubrique à x ≈ 50).
+- mineur (scène 2) : Le logo Volkswagen de la voiture photographiée est visible au premier plan. Ce n'est pas bloquant (photo d'habillage), mais la marque ressort.
+- important (scène 3) : Frise « L'ORDRE CHANGE » : sur l'image prélevée, aucun item n'est affiché (« Théorie, puis cours » apparaît à 13,4 s et « Cours, puis théorie » à 16,4 s, selon le timing du scénario). La voix est déjà présente. Pastille, repère et libellés commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 4) : Scène « Questions à l'examen » : la flèche « ↓ +10 % » est incohérente avec le passage de 50 à 55 questions, qui est une hausse. Les cartes (x ≈ 50 à 450) et les libellés commencent hors zone de sécurité.
+- important (scène 7) : Statement « La théorie avant 2027 » dure 8,3 s (38,06 s à 46,36 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 9) : Carte « Trois centres » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée. Le libellé « Be… » (Brig) est coupé par le bord droit de la carte. La pastille « EXAMENS THÉORIQUES EN VALAIS », la carte et les titres commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 11) : Recap « À retenir » : sur l'image prélevée, seul l'item 1 est visible, alors que les items 2 (« 55 questions au lieu de 50 ») et 3 (« Tarifs inchangés ») sont annoncés à 61,0 s et 64,1 s. Aucun sous-titre n'apparaît sur cette image. Les puces et libellés commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 12) : Écran de fin : le logo « /// », « LE POULS », la ligne de séparation, « SENTIR L'ACTUALITÉ » et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.
