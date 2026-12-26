@@ -6251,6 +6251,11 @@
    "date": "2026-12-25T13:12:19.346Z",
    "etiquette": "édition jour 2026-12-25",
    "usd": 1.2832
+  },
+  {
+   "date": "2026-12-26T00:26:55.791Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6586,7 +6591,7 @@
   "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee": 1.274
  },
  "soldes": {
-  "date": "2026-12-25T13:12:19.365Z",
+  "date": "2026-12-26T00:26:55.863Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 31991,
@@ -6600,5 +6605,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-25T13:12:19.829Z"
+ "maj": "2026-12-26T00:26:56.553Z"
 }
