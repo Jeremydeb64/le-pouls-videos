@@ -6371,6 +6371,11 @@
    "date": "2026-12-26T13:11:02.310Z",
    "etiquette": "édition jour 2026-12-26",
    "usd": 0.6847
+  },
+  {
+   "date": "2026-12-26T23:55:16.980Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6713,7 +6718,7 @@
   "2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv": 0.6748
  },
  "soldes": {
-  "date": "2026-12-26T13:11:02.343Z",
+  "date": "2026-12-26T23:55:17.050Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 32276,
@@ -6727,5 +6732,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-26T13:11:02.733Z"
+ "maj": "2026-12-26T23:55:17.584Z"
 }
