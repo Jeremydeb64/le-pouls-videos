@@ -1,0 +1,548 @@
+{
+ "id": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+ "rubrique": "VALAIS",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-27-jour-constellation-un-an-apres-ou-en-est-on.mp3",
+ "duration": 68.98,
+ "captions": [
+  [
+   0.08,
+   0.98,
+   "41 personnes"
+  ],
+  [
+   1.04,
+   2.06,
+   "sont mortes au Constellation."
+  ],
+  [
+   2.06,
+   3.18,
+   "115"
+  ],
+  [
+   3.18,
+   3.86,
+   "ont été blessées."
+  ],
+  [
+   4.6,
+   5.16,
+   "Un an après,"
+  ],
+  [
+   5.4,
+   6.4,
+   "où en est la justice ?"
+  ],
+  [
+   7,
+   7.9,
+   "Bonjour, c'est Lucie,"
+  ],
+  [
+   8.12,
+   8.68,
+   "et aujourd'hui,"
+  ],
+  [
+   8.94,
+   9.96,
+   "le point sur l'enquête."
+  ],
+  [
+   10.46,
+   11.42,
+   "Le premier anniversaire"
+  ],
+  [
+   11.46,
+   12.76,
+   "de l'incendie de Crans-Montana,"
+  ],
+  [
+   12.96,
+   13.8,
+   "c'est dans 5 jours."
+  ],
+  [
+   14.1,
+   14.94,
+   "Voici ce que l'on sait"
+  ],
+  [
+   14.98,
+   15.54,
+   "à ce stade."
+  ],
+  [
+   16.32,
+   17.28,
+   "Selon les premiers éléments"
+  ],
+  [
+   17.32,
+   17.82,
+   "de l'enquête,"
+  ],
+  [
+   18.02,
+   18.44,
+   "des bougies fontaine"
+  ],
+  [
+   19.04,
+   19.96,
+   "ont enflammé la mousse"
+  ],
+  [
+   20,
+   20.48,
+   "du plafond."
+  ],
+  [
+   21.44,
+   22.38,
+   "17 personnes sont prévenues,"
+  ],
+  [
+   22.54,
+   23.98,
+   "c'est-à-dire visées par l'enquête."
+  ],
+  [
+   24.36,
+   25.64,
+   "Il y a les exploitants du bar,"
+  ],
+  [
+   25.8,
+   27.52,
+   "des élus et des employés communaux,"
+  ],
+  [
+   27.72,
+   28.56,
+   "actuels ou anciens."
+  ],
+  [
+   28.9,
+   30.22,
+   "Elles sont présumées innocentes."
+  ],
+  [
+   31,
+   32.18,
+   "Mais une question centrale"
+  ],
+  [
+   32.26,
+   32.88,
+   "reste ouverte."
+  ],
+  [
+   33.22,
+   34.4,
+   "L'expertise sur l'incendie"
+  ],
+  [
+   34.46,
+   35.64,
+   "n'a toujours pas été remise"
+  ],
+  [
+   35.64,
+   36.8,
+   "aux procureures."
+  ],
+  [
+   36.8,
+   37.52,
+   "Elle est attendue"
+  ],
+  [
+   37.56,
+   38.84,
+   "au plus tôt fin janvier."
+  ],
+  [
+   39.24,
+   40.32,
+   "Pour l'instant, personne"
+  ],
+  [
+   40.34,
+   41.32,
+   "n'est mis en accusation,"
+  ],
+  [
+   41.5,
+   42.56,
+   "et aucune date de procès"
+  ],
+  [
+   42.6,
+   43.06,
+   "n'est fixée."
+  ],
+  [
+   43.6,
+   44.52,
+   "Et côté sécurité ?"
+  ],
+  [
+   45.12,
+   46.06,
+   "La commune a contrôlé"
+  ],
+  [
+   46.94,
+   47.5,
+   "96 lieux publics"
+  ],
+  [
+   47.56,
+   47.7,
+   "sur 98."
+  ],
+  [
+   49.06,
+   49.94,
+   "Les travaux exigés"
+  ],
+  [
+   50,
+   51.24,
+   "sont faits ou en cours."
+  ],
+  [
+   51.7,
+   51.84,
+   "Dès 2027,"
+  ],
+  [
+   53.28,
+   54.5,
+   "18 bars de nuit et cliniques"
+  ],
+  [
+   54.68,
+   55.94,
+   "seront contrôlés chaque année."
+  ],
+  [
+   56.56,
+   57.14,
+   "À retenir :"
+  ],
+  [
+   57.86,
+   58.28,
+   "17 prévenus,"
+  ],
+  [
+   58.58,
+   59.54,
+   "aucun procès fixé."
+  ],
+  [
+   59.9,
+   60.94,
+   "L'expertise est attendue"
+  ],
+  [
+   61.08,
+   61.64,
+   "fin janvier."
+  ],
+  [
+   62.1,
+   63.18,
+   "Et 96 lieux"
+  ],
+  [
+   63.24,
+   63.4,
+   "sur 98"
+  ],
+  [
+   64.42,
+   65.2,
+   "ont été contrôlés."
+  ],
+  [
+   65.92,
+   66.46,
+   "C'était Lucie,"
+  ],
+  [
+   66.76,
+   66.96,
+   "pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "statement",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Crans-Montana, 1er janvier 2026",
+    "text": "41 *morts*, 115 *blessés*"
+   },
+   "to": 4.5
+  },
+  {
+   "type": "photo",
+   "from": 4.5,
+   "theme": "green",
+   "props": {
+    "recherche": "Crans-Montana winter",
+    "kicker": "Crans-Montana",
+    "title": "Un an *après*",
+    "src": "photo-2026-12-27-jour-constellation-un-an-apres-ou-en-est-on-1.jpg",
+    "credit": "Photo : PhilippeA / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 10.36
+  },
+  {
+   "type": "carte",
+   "from": 10.36,
+   "theme": "green",
+   "props": {
+    "kicker": "Anniversaire dans 5 jours",
+    "communes": [
+     "Crans-Montana"
+    ],
+    "titre": "Le Haut-Plateau"
+   },
+   "to": 14
+  },
+  {
+   "type": "statement",
+   "from": 14,
+   "theme": "green",
+   "props": {
+    "kicker": "À ce stade",
+    "text": "Ce qu'on *sait*"
+   },
+   "to": 16.22
+  },
+  {
+   "type": "photoRonde",
+   "from": 16.22,
+   "theme": "green",
+   "props": {
+    "recherche": "Crans-Montana",
+    "kicker": "Selon l'enquête",
+    "title": "Premiers *éléments*",
+    "legende": "Origine présumée de l'incendie",
+    "src": "photo-2026-12-27-jour-constellation-un-an-apres-ou-en-est-on-4.jpg",
+    "credit": "Photo : Raph75014 / Wikimedia Commons, CC BY 4.0"
+   },
+   "to": 21.34
+  },
+  {
+   "type": "bigFigure",
+   "from": 21.34,
+   "theme": "green",
+   "props": {
+    "kicker": "Visés par l'enquête",
+    "value": 17,
+    "label": "prévenus",
+    "at": 0.1
+   },
+   "to": 24.26
+  },
+  {
+   "type": "stats",
+   "from": 24.26,
+   "theme": "green",
+   "props": {
+    "kicker": "Présumés innocents",
+    "items": [
+     {
+      "value": 2,
+      "label": "exploitants du bar",
+      "at": 0.1
+     },
+     {
+      "value": 8,
+      "label": "élus ou ex-élus",
+      "at": 1.54
+     },
+     {
+      "value": 7,
+      "label": "employés communaux",
+      "at": 3.46
+     }
+    ]
+   },
+   "to": 30.9
+  },
+  {
+   "type": "frise",
+   "from": 30.9,
+   "theme": "green",
+   "props": {
+    "kicker": "L'expertise sur l'incendie",
+    "items": [
+     {
+      "date": "AUJOURD'HUI",
+      "label": "Pas encore remise",
+      "at": 3.56
+     },
+     {
+      "date": "FIN JANVIER",
+      "label": "Au plus tôt",
+      "at": 6.66
+     }
+    ]
+   },
+   "to": 39.14
+  },
+  {
+   "type": "statement",
+   "from": 39.14,
+   "theme": "green",
+   "props": {
+    "text": "Pas d'*accusation*",
+    "kicker": "Pour l'instant"
+   },
+   "to": 43.5
+  },
+  {
+   "type": "barres",
+   "from": 43.5,
+   "theme": "green",
+   "props": {
+    "kicker": "Contrôles à Crans-Montana",
+    "items": [
+     {
+      "label": "Lieux contrôlés",
+      "value": 96,
+      "at": 3.44,
+      "accent": true
+     },
+     {
+      "label": "Lieux listés",
+      "value": 98,
+      "at": 4.06
+     }
+    ],
+    "unite": "lieux",
+    "note": "Selon la commune"
+   },
+   "to": 51.6
+  },
+  {
+   "type": "bigFigure",
+   "from": 51.6,
+   "theme": "green",
+   "props": {
+    "kicker": "Dès 2027",
+    "value": 18,
+    "label": "bars et cliniques, chaque année",
+    "at": 1.68
+   },
+   "to": 56.46
+  },
+  {
+   "type": "recap",
+   "from": 56.46,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "17 prévenus, aucun procès fixé",
+      "at": 1.4
+     },
+     {
+      "n": 2,
+      "label": "Expertise fin janvier",
+      "at": 3.44
+     },
+     {
+      "n": 3,
+      "label": "96 lieux sur 98 contrôlés",
+      "at": 5.64
+     }
+    ]
+   },
+   "to": 65.82
+  },
+  {
+   "type": "outro",
+   "from": 65.82,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : RTS, Blick, 24 heures, Yahoo"
+   },
+   "to": 68.98
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "RTS",
+    "titre": "Les 10 chiffres clés qui illustrent la procédure judiciaire autour de l'incendie de Crans-Montana",
+    "url": "https://www.rts.ch/info/regions/valais/2026/article/incendie-de-crans-montana-les-10-chiffres-de-la-procedure-29456618.html"
+   },
+   {
+    "media": "RTS",
+    "titre": "Crans-Montana : où en est l'enquête un an après le drame ?",
+    "url": "https://www.rts.ch/info/2026/article/crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame-29450936.html"
+   },
+   {
+    "media": "RTS",
+    "titre": "Drame du Constellation : 96 lieux contrôlés à Crans-Montana",
+    "url": "https://www.rts.ch/info/regions/valais/2026/article/drame-du-constellation-96-lieux-controles-a-crans-montana-29449546.html"
+   },
+   {
+    "media": "Blick",
+    "titre": "Crans-Montana: un an après, où en est l'enquête?",
+    "url": "https://www.blick.ch/fr/suisse/romande/crans-montana-un-an-apres-ou-en-est-lenquete/z07clzy"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Crans-Montana: 96 lieux publics contrôlés après l'incendie",
+    "url": "https://www.24heures.ch/crans-montana-96-lieux-publics-controles-apres-lincendie-310796896133"
+   },
+   {
+    "media": "Yahoo",
+    "titre": "Incendie de Crans-Montana : Où en est l'enquête presque un an après le drame ?",
+    "url": "https://fr.news.yahoo.com/sport/incendie-crans-montana-o%C3%B9-l-123505058.html"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "L'incendie du Constellation a fait 41 morts et 115 blessés le 1er janvier 2026",
+    "source": "https://www.rts.ch/info/2026/article/crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame-29450936.html"
+   },
+   {
+    "fait": "17 prévenus : 8 actuels ou anciens membres de l'exécutif, 7 employés communaux actuels ou anciens, plus les époux exploitants du bar. Ils sont présumés innocents.",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/incendie-de-crans-montana-les-10-chiffres-de-la-procedure-29456618.html"
+   },
+   {
+    "fait": "Les premiers éléments de l'enquête indiquent que des bougies fontaine ont enflammé une mousse insonorisante au plafond du sous-sol (cause à confirmer par l'enquête)",
+    "source": "https://fr.news.yahoo.com/sport/incendie-crans-montana-o%C3%B9-l-123505058.html"
+   },
+   {
+    "fait": "Une expertise déterminante n'a pas été remise aux magistrates, elle est attendue au plus tôt fin janvier 2027 ; aucune mise en accusation, procès encore lointain",
+    "source": "https://www.blick.ch/fr/suisse/romande/crans-montana-un-an-apres-ou-en-est-lenquete/z07clzy"
+   },
+   {
+    "fait": "96 des 98 lieux publics soumis à patente ont été contrôlés ; les travaux exigés sont réalisés ou en cours",
+    "source": "https://www.24heures.ch/crans-montana-96-lieux-publics-controles-apres-lincendie-310796896133"
+   },
+   {
+    "fait": "Dès 2027, 18 bars de nuit et cliniques contrôlés chaque année selon la nouvelle ordonnance cantonale",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/drame-du-constellation-96-lieux-controles-a-crans-montana-29449546.html"
+   }
+  ],
+  "sensible": true
+ }
+}

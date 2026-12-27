@@ -5809,6 +5809,136 @@
    "unite": "tokens",
    "usd": 0.0046,
    "execution": "édition jour 2026-12-26"
+  },
+  {
+   "date": "2026-12-27T13:05:34.448Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 95428,
+   "unite": "tokens",
+   "usd": 0.0115,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:07:12.267Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 72318,
+   "unite": "tokens",
+   "usd": 0.267,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:07:12.267Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:07:46.209Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 46780,
+   "unite": "tokens",
+   "usd": 0.1301,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:07:46.209Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:08:47.555Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 72637,
+   "unite": "tokens",
+   "usd": 0.2303,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:08:47.555Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:08:57.439Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14698,
+   "unite": "tokens",
+   "usd": 0.0024,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:09:17.361Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 285,
+   "unite": "crédits",
+   "usd": 0.0228,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:09:20.000Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 67,
+   "unite": "secondes",
+   "usd": 0.0041,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:10:58.880Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 24006,
+   "unite": "tokens",
+   "usd": 0.0052,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:11:09.831Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 15078,
+   "unite": "tokens",
+   "usd": 0.0434,
+   "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-27T13:12:37.011Z",
+   "contexte": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 23930,
+   "unite": "tokens",
+   "usd": 0.0052,
+   "execution": "édition jour 2026-12-27"
   }
  ],
  "executions": [
@@ -6376,6 +6506,11 @@
    "date": "2026-12-26T23:55:16.980Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-27T13:12:37.019Z",
+   "etiquette": "édition jour 2026-12-27",
+   "usd": 0.792
   }
  ],
  "par_jour": {
@@ -6642,6 +6777,12 @@
    "elevenlabs": 0.0261,
    "higgsfield": 0,
    "total": 0.6847
+  },
+  "2026-12-27": {
+   "anthropic": 0.7651,
+   "elevenlabs": 0.0269,
+   "higgsfield": 0,
+   "total": 0.792
   }
  },
  "par_mois": {
@@ -6652,10 +6793,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 21.9198,
-   "elevenlabs": 0.8072,
+   "anthropic": 22.6849,
+   "elevenlabs": 0.8341,
    "higgsfield": 0,
-   "total": 22.727
+   "total": 23.519
   }
  },
  "par_video": {
@@ -6715,22 +6856,23 @@
   "2026-12-23-jour-conseil-des-etats-beat-rieder-ne-se-represente-pas": 0.9254,
   "2026-12-24-jour-loup-31-predateurs-tires-nouvelle-demande-du-valai": 1.0729,
   "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee": 1.274,
-  "2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv": 0.6748
+  "2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv": 0.6748,
+  "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on": 0.7805
  },
  "soldes": {
-  "date": "2026-12-26T23:55:17.050Z",
+  "date": "2026-12-27T13:12:37.047Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 32276,
+   "credits_utilises": 32571,
    "credits_mois": 37472,
-   "credits_restants": 5196,
+   "credits_restants": 4901,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -25.4587,
+   "credit_estime_restant_usd": -26.2238,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-26T23:55:17.584Z"
+ "maj": "2026-12-27T13:12:37.539Z"
 }

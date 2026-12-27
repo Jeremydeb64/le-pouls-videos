@@ -1,133 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "scenariste",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "termine",
+  "scenariste": "travaille",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Conseil des Etats : Beat Rieder ne se représente pas, deux sièges valaisans à repourvoir ». Deux sièges valaisans au Conseil des Etats se libèrent : le canton devra les repourvoir lors des élections fédérales de l'automne 2027.",
-   "t": "2026-12-23T13:05:33.726Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Valais.",
-   "t": "2026-12-23T13:05:33.732Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-23T13:07:45.922Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les faits principaux sont bons : annonce de Rieder à Rarogne mardi soir (« hier soir » est juste pour aujourd'hui), départ de Maret le 20 octobre, élections le 24 octobre 2027, congrès du Centre le 24 mars à Conthey, Delaloye, Pfammatter. Quatre points à corriger. 1) Frise : cale la date du 20 octobre sur le segment 14 et clarifie l'item Rieder. 2) Carte Conthey : démarre-la au segment 35. 3) Précise « UDC du Valais romand » dans la voix et dans les sous-titres. 4) Source la mention de Wiler et du Lötschental, ou reformule en « originaire de Wiler ».",
-   "t": "2026-12-23T13:08:28.830Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-23T13:08:28.835Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-23T13:11:20.161Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les corrections demandées sont faites : frise recalée sur « Le 20 octobre » et « Hier soir », carte Conthey au moment où le congrès est annoncé, formulation « UDC du Valais romand », « natif du Lötschental » sourcé, « il compte », et « éliront leurs 2 nouveaux représentants ». Aucun point bloquant. Deux remarques mineures facultatives ci-dessus.",
-   "t": "2026-12-23T13:11:36.189Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-23T13:11:36.192Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 19 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-23T13:12:09.177Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-23T13:12:09.370Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-23T13:12:09.611Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Norbert Aepli, Switzerland (User:Noebu) / Wikimedia Commons, CC BY 2.5.",
-   "t": "2026-12-23T13:12:10.301Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-23T13:12:10.306Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-23T13:13:41.993Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Visuel presque prêt : les éléments sont trop à gauche (x ≈ 50 à 75) presque partout, et trois statements dépassent 6 s (Conseil des États, Qui prend la relève, Haut-Valais). Recale tout dans la zone 100-900 et raccourcis ces trois statements ; corrige aussi la répétition « Conthey » et le nom du bandeau photo.",
-   "t": "2026-12-23T13:14:10.112Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.94 $ (Claude + ElevenLabs).",
-   "t": "2026-12-23T13:14:10.590Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-23T13:14:10.594Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 6027 crédits restants ce mois-ci.",
-   "t": "2026-12-24T13:05:05.861Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-24T13:05:05.865Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "236 articles lus, je regroupe par sujet.",
-   "t": "2026-12-24T13:05:13.962Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Loup : 31 prédateurs tirés, nouvelle demande du Valais ». Chiffres clairs (31 loups tirés, une nouvelle demande pour une autre meute), sujet qui touche les alpages et la montagne valaisanne, et plusieurs médias concordent.",
-   "t": "2026-12-24T13:05:29.008Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du Le Nouvelliste.",
-   "t": "2026-12-24T13:05:29.014Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-24T13:07:09.886Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Le point « Autorisations de Berne » dans la scène versus contredit la source : le canton a étendu les périmètres sans nouvelle autorisation de Berne. Le « moins de 5 % » concerne la surface de chaque territoire, pas un agrandissement de 5 %. Corrige la voix et la scène avec des points factuels et symétriques. Découpe aussi le statement des analyses génétiques en deux scènes de 6 s au plus. Clarifie enfin si le Simplon est bien la « nouvelle meute » visée, ou s'il s'agit de deux meutes différentes.",
-   "t": "2026-12-24T13:07:52.870Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Je reprends le script avec les corrections du contrôle.",
@@ -407,113 +287,130 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-26T13:11:02.743Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 5196 crédits restants ce mois-ci.",
+   "t": "2026-12-27T13:05:05.170Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-27T13:05:05.191Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "255 articles lus, je regroupe par sujet.",
+   "t": "2026-12-27T13:05:13.246Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Constellation : un an après, où en est-on ? ». Anniversaire le 1er janvier, avec 10 chiffres clés déjà publiés par le Ministère public : le sujet le plus important du Valais cette semaine, et il n'a pas encore été traité.",
+   "t": "2026-12-27T13:05:34.449Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Valais.",
+   "t": "2026-12-27T13:05:34.455Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-27T13:07:12.271Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les chiffres sont bons (41 morts, 115 blessés, 17 prévenus, 40 000 pages, 96 lieux sur 98, 18 contrôles dès 2027, expertise attendue fin janvier). Trois points à corriger. 1) « Ce qui est établi » est trop affirmatif, car la cause du feu attend encore l'expertise. Passe à « Ce que l'on sait » et adoucis la légende « Le feu parti du plafond ». 2) Précise « annexes comprises » pour les 40 000 pages. 3) Dis « actuels ou anciens » pour les élus et employés, et allège le ton d'ouverture, car « Salut » et « avec sobriété » détonnent sur ce sujet. Mets aussi les sources affichées en accord avec les faits.",
+   "t": "2026-12-27T13:07:46.210Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-27T13:07:46.214Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-27T13:08:47.558Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les six corrections sont faites : statement « Ce que l'on sait », voix « Voici ce que l'on sait à ce stade », légende prudente « Hypothèse de l'enquête », formulation « actuels ou anciens » pour les élus et employés, ton d'ouverture allégé, et sources de l'écran de fin alignées sur les faits. Le chiffre des 40 000 pages a été retiré du script, ce qui règle le point. Seul point restant, mineur : le tag [warm] de la signature finale, à écouter au rendu.",
+   "t": "2026-12-27T13:08:57.439Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-27T13:08:57.442Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 16 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-27T13:09:20.006Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : PhilippeA / Wikimedia Commons, CC BY-SA 4.0.",
+   "t": "2026-12-27T13:09:20.990Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Raph75014 / Wikimedia Commons, CC BY 4.0.",
+   "t": "2026-12-27T13:09:21.377Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-27T13:09:21.634Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-27T13:09:21.638Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-27T13:10:24.360Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Vidéo à corriger avant rendu : (1) la photo ronde « ont enflammé la mousse » est trop légère pour un drame de 41 morts, à reformuler de façon sobre ; (2) le récap « À retenir » coupe l'item 2 et n'affiche pas l'item 3 sur l'image prélevée, à vérifier en état final ; (3) la carte d'ouverture de Crans-Montana n'a pas de sous-titre alors que la voix parle, et le nom est répété. Pour tout le reste, replace les pastilles, logos, titres et libellés à partir de x = 100 (ils commencent à x ≈ 50 sur la plupart des scènes), et vérifie que les barres, frises et stats affichent bien leurs valeurs finales (96/98, 7, items 1 à 3).",
+   "t": "2026-12-27T13:10:58.881Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
+   "t": "2026-12-27T13:10:58.886Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "6 correction(s) appliquée(s), je relance le montage.",
+   "t": "2026-12-27T13:11:09.832Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-27T13:12:03.540Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Vidéo à corriger, une seule passe. Priorité : la récap « À retenir » (scène 12) coupe l'item 2 et n'affiche pas l'item 3, à corriger en premier. Ensuite, décale tous les éléments qui commencent à x ≈ 50 (logo, pastilles, bandeaux, puces, écran de fin) dans la zone x = 100 à 900, recentre les sous-titres « ont enflammé la mousse », « visées par l'enquête » et « seront contrôlés », et ajoute les sous-titres manquants sur la carte (scène 3). Vérifie aussi que les frises (scène 8), les barres (scène 10) et les stats (scène 7) affichent bien leurs valeurs finales.",
+   "t": "2026-12-27T13:12:37.012Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.79 $ (Claude + ElevenLabs).",
+   "t": "2026-12-27T13:12:37.545Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Rien à publier pour cette édition.",
+   "t": "2026-12-27T13:12:37.550Z"
   }
  ],
- "maj": "2026-12-26T13:11:16.873Z",
+ "maj": "2026-12-27T13:12:46.316Z",
  "episodes": [
-  {
-   "id": "2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation",
-   "titre": "Mondiaux de ski : jusqu'à 38 millions si annulation",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 4,
-     "constat": "La nuance sur l'assurance annulation est partiellement reprise : la voix dit « Le comité a une assurance annulation » sans préciser qu'elle ne couvre pas tout. Le constat reste ouvert, mais le script n'affirme plus qu'aucune assurance n'existe.",
-     "correction_demandee": "Si possible, ajouter « mais elle ne couvre pas tout » après « assurance annulation », ou reformuler « Les communes paieraient ce que l'assurance ne couvre pas ». Pas bloquant."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 11,
-     "constat": "La source affichée « Commune de Crans-Montana » est désormais courte et correcte. La description TikTok ne cite plus le titre de l'article RTS.",
-     "correction_demandee": "Aucune. Remarque résolue."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Sur l'image prélevée du bigFigure, la valeur affiche « 21 » et le libellé « MILLIONS DE FRANCS » est coupé par le bas, alors que le sous-titre dit « Jusqu'à 38 millions de francs ». Si c'est une animation d'entrée, l'image reste à vérifier.",
-     "correction_demandee": "Vérifier l'image à la fin du compteur (38 visible, libellé entier). Si le libellé est rogné en fin d'animation, corriger la mise en page ou le délai."
-    },
-    {
-     "gravite": "important",
-     "scene": 3,
-     "constat": "Redondance : le titre « Du 1er au 14 février » est répété à l'identique par le sous-titre « du 1er au 14 février. ».",
-     "correction_demandee": "Remplacer le sous-titre par une information complémentaire, ou le supprimer pour cette scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Scène barres « Deux montants à distinguer » (12,96 s à 23,6 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Ajouter les sous-titres synchronisés sur toute la durée de la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Sur l'image prélevée de la scène barres « Qui paierait ? », aucune barre ni libellé (FIS, Communes maximum) n'est visible alors que la note « Plafond de la clause » apparaît seule. Si c'est une animation d'entrée (points à 3,84 s et 4,8 s), l'image reste à vérifier.",
-     "correction_demandee": "Vérifier l'état final de la scène : barre FIS à 0, barre Communes à 38 avec accent, libellés complets. Corriger le délai si l'état final est incohérent."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Redondance : le sous-titre « Seule une annulation joue » sous la photo répète la légende et le sous-titre au-dessus, et le caption « Seule une annulation » répète à nouveau la même phrase.",
-     "correction_demandee": "Garder une seule formulation à l'écran : supprimer le doublon entre le sous-titre de la photo et la légende, et varier le caption."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "La même photo (cette photo de piste au coucher du soleil) est réutilisée de la scène 3 à la scène 7.",
-     "correction_demandee": "Choisir une autre photo pour la scène 7 ou accepter la réutilisation en le justifiant."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Scène versus « Deux regards sur la clause » : sur l'image prélevée, le point de la carte « Selon les communes » est coupé en « Pas à mettre au » (la fin de la phrase n'est pas visible). Si c'est une animation (point à 2,58 s), l'image reste à vérifier.",
-     "correction_demandee": "Vérifier que « Pas à mettre au budget » est entièrement affiché à l'état final, sans coupure."
-    },
-    {
-     "gravite": "important",
-     "scene": 12,
-     "constat": "Scène recap « À retenir » : seuls les items 1 et 2 sont visibles sur l'image prélevée ; l'item 3 « Clause hors budget » (4,7 s) n'apparaît pas à cet instant. Le sous-titre « jusqu'à 38 millions en plus » reprend le contenu de l'item 2.",
-     "correction_demandee": "Vérifier l'apparition des trois items à leurs horaires. Reformuler le sous-titre pour ne pas répéter l'item 2."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 13,
-     "constat": "Dans la source « Commune de Crans-Montana », le nom coupé au trait d'union (« Crans- / Montana ») forme une coupure peu lisible.",
-     "correction_demandee": "Forcer le retour à la ligne avant « Commune » ou réduire la taille pour garder « Crans-Montana » sur une seule ligne."
-    }
-   ],
-   "description_tiktok": "Jusqu'à 38 millions de francs si les Mondiaux de ski étaient annulés : ce que révèle la RTS, et ce que répondent les communes.\nSources : RTS, 24 heures, Le Matin, Commune de Crans-Montana\n#Valais #CransMontana #Mondiaux2027 #Ski",
-   "sources": [
-    {
-     "media": "RTS",
-     "titre": "Crans-Montana assure les Mondiaux de ski à l'insu des citoyens",
-     "url": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html"
-    },
-    {
-     "media": "24 heures",
-     "titre": "Crans-Montana: une bisbille autour d'une somme de 38 millions pour les Mondiaux",
-     "url": "https://www.24heures.ch/crans-montana-une-assurance-secrete-de-38-millions-pour-les-mondiaux-917010180803"
-    },
-    {
-     "media": "Le Matin",
-     "titre": "Mondiaux de ski de Crans-Montana: 38 millions cachés aux citoyens",
-     "url": "https://www.lematin.ch/story/ski-alpin-mondiaux-de-crans-montana-38-millions-caches-aux-citoyens-103670001"
-    },
-    {
-     "media": "Commune de Crans-Montana",
-     "titre": "Communication officielle sur la clause de responsabilité liée aux CM27",
-     "url": "https://www.commune-cransmontana.ch/news/communication-officielle-sur-la-clause-de-responsabilite-liee-aux-cm27-7779"
-    }
-   ],
-   "mp4": "out/mondiaux-de-ski-2027-qui-paie-si-ca-coute-cher/2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.9303,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation/LePouls_2026-12-09-jour-mondiaux-de-ski-jusqu-a-38-millions-si-annulation.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1lgZBM3_QzuuIzLYnCAnQFV78t5dZZvGZ",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/37"
-  },
   {
    "id": "2026-12-10-jour-syngenta-a-monthey-une-quinzaine-de-postes-menaces",
    "titre": "Syngenta à Monthey : une quinzaine de postes menacés",
@@ -2213,6 +2110,131 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv/LePouls_2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/1hEeXEjhOXRMw46m5-lYLBwOQiLog0VsE",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/54"
+  },
+  {
+   "id": "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on",
+   "titre": "Constellation : un an après, où en est-on ?",
+   "edition": "jour",
+   "decision": "BLOQUE",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "Le tag [warm] de la signature finale (« C'était Lucie, pour Le Pouls ») reste sur un sujet de deuil. Ce n'est pas bloquant, mais c'est à surveiller.",
+     "correction_demandee": "Si le rendu sonore paraît trop chaleureux, passer à un ton neutre ou [serious] pour la signature."
+    },
+    {
+     "gravite": "bloquant",
+     "scene": 12,
+     "constat": "Recap « À retenir » : l'item 2 (« Expertise fin janvier ») est coupé horizontalement sous y ≈ 385 sur l'image prélevée, et l'item 3 (« 96 lieux sur 98 contrôlés ») n'est pas visible alors que la voix est présente. Texte coupé.",
+     "correction_demandee": "Vérifier l'image à la fin de la scène. Si le masque coupe le texte, supprimer le masque ou l'animation qui le découpe. Les 3 items doivent être entièrement lisibles et visibles avant la fin de la scène (dernier item à 5,64 s)."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Logo « VALAIS », pastille de rubrique et kicker « CRANS-MONTANA, 1ER JANVIER 2026 » commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Ce défaut se répète sur toutes les scènes.",
+     "correction_demandee": "Décaler le logo circulaire, la pastille de rubrique et les bandeaux à x ≥ 100 sur toutes les scènes."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Carte « Le Haut-Plateau » : aucun sous-titre visible sur l'image prélevée (10,36 s à 14 s) alors que la scène n'est pas exemptée et que la voix est présente. La pastille « ANNIVERSAIRE DANS 5 JOURS », la carte et le titre commencent à x ≈ 50.",
+     "correction_demandee": "Ajouter les sous-titres sur toute la durée de la scène, dans la zone x = 100 à 900. Décaler la pastille, la carte et le titre à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Sous-titre « ont enflammé la mousse » commence à x ≈ 70, hors zone de sécurité.",
+     "correction_demandee": "Recentrer le bloc de sous-titres dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 6,
+     "constat": "Sous-titre « c'est-à-dire visées par l'enquête. » : la première ligne commence à x ≈ 80, hors zone de sécurité. La pastille « VISÉS PAR L'ENQUÊTE » commence aussi hors zone.",
+     "correction_demandee": "Recentrer le sous-titre et la pastille dans x = 100 à 900, en gardant deux lignes au maximum."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Stats « Présumés innocents » : sur l'image prélevée, le troisième chiffre affiche « 1 » en cours d'animation au lieu de 7 (« employés communaux »), et le libellé est estompé. Les valeurs, pastille et libellés commencent à x ≈ 50, hors zone.",
+     "correction_demandee": "Vérifier l'image à la fin de la scène pour confirmer que le chiffre 7 est affiché et lisible. Décaler pastille, chiffres et libellés à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Frise « L'expertise sur l'incendie » : aucun item (« AUJOURD'HUI » à 3,56 s, « FIN JANVIER » à 6,66 s) n'est visible sur l'image prélevée alors que la voix est présente. La pastille, les repères et le sous-titre « L'expertise sur l'incendie » commencent à x ≈ 50 à 63, hors zone.",
+     "correction_demandee": "Vérifier que les deux items apparaissent avant la fin de la scène. Décaler pastille, repères et sous-titre dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Statement « PAS D'ACCUSATION » : le titre « D'ACCUSATION » commence à x ≈ 68, hors zone de sécurité. Le logo et la pastille commencent à x ≈ 50.",
+     "correction_demandee": "Réduire la taille du titre ou le recentrer pour qu'il tienne dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Barres « Contrôles à Crans-Montana » : une seule barre est visible sur l'image prélevée (« Lieux contrôlés », valeur en cours de comptage à 17), la barre « Lieux listés » (98) est absente alors que la voix est présente. La pastille, la barre (x ≈ 50) et la note « Selon la commune » commencent hors zone.",
+     "correction_demandee": "Vérifier que les deux barres et leurs valeurs finales (96 et 98) sont affichées en fin de scène. Décaler pastille, barres et note à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Sous-titre « seront contrôlés chaque année » : la première ligne commence à x ≈ 70, hors zone de sécurité. Le libellé « BARS ET CLINIQUES, CHAQUE ANNÉE » est trop proche du bord.",
+     "correction_demandee": "Recentrer le sous-titre et le libellé dans x = 100 à 900."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 12,
+     "constat": "Item 1 « 17 prévenus, aucun procès fixé » : le mot « fixé » est seul en fin de ligne (orphelin). Les puces et libellés commencent à x ≈ 50, hors zone.",
+     "correction_demandee": "Raccourcir le libellé ou élargir la zone de texte pour éviter le mot orphelin. Décaler puces et libellés à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 13,
+     "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation, « SENTIR L'ACTUALITÉ » et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.",
+     "correction_demandee": "Décaler l'ensemble du bloc de l'écran de fin à x ≥ 100 (en conservant la largeur du bloc dans x ≤ 900)."
+    }
+   ],
+   "description_tiktok": "Un an après l'incendie du Constellation, où en sont l'enquête et les contrôles de sécurité ? Le point, avec retenue. Les personnes prévenues sont présumées innocentes.\nSources : RTS, Blick, 24 heures, Yahoo\n#Valais #CransMontana #Constellation",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Les 10 chiffres clés qui illustrent la procédure judiciaire autour de l'incendie de Crans-Montana",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/incendie-de-crans-montana-les-10-chiffres-de-la-procedure-29456618.html"
+    },
+    {
+     "media": "RTS",
+     "titre": "Crans-Montana : où en est l'enquête un an après le drame ?",
+     "url": "https://www.rts.ch/info/2026/article/crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame-29450936.html"
+    },
+    {
+     "media": "RTS",
+     "titre": "Drame du Constellation : 96 lieux contrôlés à Crans-Montana",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/drame-du-constellation-96-lieux-controles-a-crans-montana-29449546.html"
+    },
+    {
+     "media": "Blick",
+     "titre": "Crans-Montana: un an après, où en est l'enquête?",
+     "url": "https://www.blick.ch/fr/suisse/romande/crans-montana-un-an-apres-ou-en-est-lenquete/z07clzy"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Crans-Montana: 96 lieux publics contrôlés après l'incendie",
+     "url": "https://www.24heures.ch/crans-montana-96-lieux-publics-controles-apres-lincendie-310796896133"
+    },
+    {
+     "media": "Yahoo",
+     "titre": "Incendie de Crans-Montana : Où en est l'enquête presque un an après le drame ?",
+     "url": "https://fr.news.yahoo.com/sport/incendie-crans-montana-o%C3%B9-l-123505058.html"
+    }
+   ],
+   "mp4": "out/constellation-un-an-apres-ou-en-est-on/2026-12-27-jour-constellation-un-an-apres-ou-en-est-on.mp4",
+   "etat": "bloque",
+   "cout_usd": 0.7805,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-27-jour-constellation-un-an-apres-ou-en-est-on/LePouls_2026-12-27-jour-constellation-un-an-apres-ou-en-est-on.mp4",
+   "lien_drive": null,
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/55"
   }
  ]
 }
