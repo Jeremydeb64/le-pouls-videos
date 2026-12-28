@@ -6511,6 +6511,11 @@
    "date": "2026-12-27T13:12:37.019Z",
    "etiquette": "édition jour 2026-12-27",
    "usd": 0.792
+  },
+  {
+   "date": "2026-12-28T00:09:43.927Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -6860,7 +6865,7 @@
   "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on": 0.7805
  },
  "soldes": {
-  "date": "2026-12-27T13:12:37.047Z",
+  "date": "2026-12-28T00:09:44.457Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 32571,
@@ -6874,5 +6879,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-27T13:12:37.539Z"
+ "maj": "2026-12-28T00:09:45.376Z"
 }
