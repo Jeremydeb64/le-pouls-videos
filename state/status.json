@@ -1,98 +1,13 @@
 {
  "edition": "jour",
- "etape": "scenariste",
+ "etape": "controleur",
  "agents": {
   "veilleur": "termine",
-  "scenariste": "travaille",
+  "scenariste": "termine",
   "controleur": "termine",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : Daniel Reust / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-25T13:09:36.020Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0.",
-   "t": "2026-12-25T13:09:38.501Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-25T13:09:38.504Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-25T13:10:25.848Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Deux points à corriger en priorité : le maximum affiché doit être 1,5 (et non 1,3), et les sous-titres manquent sur la carte Saas-Fee et sur le recap. Pense aussi à décaler les éléments qui commencent à x ≈ 50 dans la zone de sécurité, et à supprimer les noms répétés en titre et sous-libellé.",
-   "t": "2026-12-25T13:11:00.618Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Le Contrôleur a bloqué des images : je corrige et je refais le montage.",
-   "t": "2026-12-25T13:11:00.622Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "5 correction(s) appliquée(s), je relance le montage.",
-   "t": "2026-12-25T13:11:10.773Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-25T13:11:51.638Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Le maximum affiché est 1,3 alors que la source et le récap disent 1,5 : corrige la valeur et recalcule les barres. Ajoute aussi les sous-titres sur la scène « À retenir ».",
-   "t": "2026-12-25T13:12:19.341Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 1.28 $ (Claude + ElevenLabs).",
-   "t": "2026-12-25T13:12:19.833Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Rien à publier pour cette édition.",
-   "t": "2026-12-25T13:12:19.836Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 5481 crédits restants ce mois-ci.",
-   "t": "2026-12-26T13:05:08.186Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-26T13:05:08.191Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "194 articles lus, je regroupe par sujet.",
-   "t": "2026-12-26T13:05:16.602Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Permis de conduire : le théorique change le 1er janvier, pourquoi tout le monde se presse ». Une règle qui change dans six jours, qui touche directement les futurs conducteurs et leurs familles, avec deux médias romands concordants.",
-   "t": "2026-12-26T13:05:32.023Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-12-26T13:05:32.031Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-26T13:06:55.488Z"
-  },
   {
    "agent": "controleur",
    "texte": "Base solide, les chiffres principaux sont justes (6 jours, 50 → 55, presque 4 fois plus à Neuchâtel). Il reste trois corrections. 1) La légende de la photo Vaud cite Neuchâtel : change-la. 2) Retire « aides à la conduite », qui n'est pas appuyé par tes faits pour les questions. 3) Précise « permis d'élève » dans le passage « avoir déjà ton autorisation » et rends clair ce que le cours change pour ceux qui l'ont déjà. Nettoie aussi les sources (« SCAN », « 24 heures ») et simplifie un peu les chiffres.",
@@ -407,137 +322,95 @@
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-12-28T13:13:23.284Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4628 crédits restants ce mois-ci.",
+   "t": "2026-12-28T23:18:04.674Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-28T23:18:04.677Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "230 articles lus, je regroupe par sujet.",
+   "t": "2026-12-28T23:18:11.709Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Crans-Montana : un an après, où se recueillir ». Le 1er janvier 2027 est un moment que beaucoup de Valaisans vont vivre, et les infos pratiques (lieux, dates, cérémonie à Grône avec 500 invités) sont utiles et vérifiables sur plusieurs médias.",
+   "t": "2026-12-28T23:18:31.323Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du Le Nouvelliste.",
+   "t": "2026-12-28T23:18:31.328Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-28T23:20:35.920Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Faits, dates et jours vérifiés : jeudi 31 décembre et vendredi 1er janvier 2027, « dans trois jours » exact pour le 29 décembre. Chiffres cohérents avec les sources, nombre d'invités formulé en « plusieurs centaines » (estimations divergentes). Ton globalement sobre et aucun problème de droits. Remarques mineures uniquement : adoucir « Salut » et « Mais ce n'est pas tout », et soigner le choix des photos (Scandia, lac Grenon). Pas de renvoi nécessaire.",
+   "t": "2026-12-28T23:21:01.499Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-28T23:21:01.501Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Attention, 18 mots d'écart entre le texte et la voix.",
+   "t": "2026-12-28T23:21:22.156Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-28T23:21:22.317Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-28T23:21:22.595Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-28T23:21:22.654Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-28T23:21:22.657Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-28T23:22:21.116Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Trois points à corriger : la scène « Le lac Grenon illuminé » dure 9 s (6 s max pour un statement, à découper), le recap « À retenir » doit montrer ses 3 items en entier, et le compteur des blessés doit finir sur 115. Côté mise en page, tout le contenu commence à x ≈ 50 : décale-le à x ≥ 100.",
+   "t": "2026-12-28T23:22:41.290Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.45 $ (Claude + ElevenLabs).",
+   "t": "2026-12-28T23:22:41.715Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-28T23:22:41.717Z"
   }
  ],
- "maj": "2026-12-28T13:13:33.090Z",
+ "maj": "2026-12-28T23:22:55.543Z",
  "episodes": [
-  {
-   "id": "2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu",
-   "titre": "Salaires de l'État du Valais : 0,8 % en jeu",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 12,
-     "constat": "Les sources affichées incluent la FMEP, qui n'apparaît pas dans la liste `faits` (les faits viennent de La Télé, Rhône FM, Bulletin Valais et Le Nouvelliste). La correction demandée sur les médias est en grande partie faite, mais le lien avec la FMEP reste à vérifier.",
-     "correction_demandee": "Vérifier qu'un fait est bien attribué à la FMEP (page « Budget 2027 de l'État du Valais ») ou retirer FMEP de la liste affichée si aucun fait ne s'y appuie."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 9,
-     "constat": "La voix dit « Le PS et le Centre du Haut-Valais ont déposé des amendements ». Elle ne précise plus le contenu du texte du Centre, ce qui évite l'affirmation non vérifiée. La formulation est juste mais un peu vague sur ce qui est demandé.",
-     "correction_demandee": "Facultatif : ajouter « dont un pour un renchérissement » si la source complète permet de le confirmer."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "À 0 s, le fragment « 0,8 %: » (texte de la scène statement suivante) apparaît sous la photo pendant que le titre « DES SALAIRES EN JEU » est encore en animation et coupé par le bas.",
-     "correction_demandee": "Retirer le fragment de la scène suivante au début de la scène photo et vérifier que le titre est entièrement affiché une fois posé."
-    },
-    {
-     "gravite": "important",
-     "scene": 1,
-     "constat": "Le crédit photo est long et dupliqué (« Original: Chensiyuan Derivative work: Aristeas / Wikimedia Commons… »), il est peu lisible et placé au milieu de l'écran.",
-     "correction_demandee": "Demander au pipeline un crédit court sur une ligne (auteur + licence), sans doublon, sous les sous-titres."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "La photo « Garder le pouvoir d'achat » est une carte du monde avec des textes de devises (« Dominican Peso », « Swiss franc ») coupés en haut. Elle est hors sujet pour un pouvoir d'achat.",
-     "correction_demandee": "Choisir une photo de pièces ou billets de francs suisses, ou un visuel de photo plus neutre sans texte parasite."
-    },
-    {
-     "gravite": "important",
-     "scene": 6,
-     "constat": "Le sous-titre « ce n'est pas une vraie augmentation. » répète le sous-titre vert « Pas une vraie hausse, dit la FMEP ».",
-     "correction_demandee": "Supprimer la redondance : garder une seule formulation de la nuance."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "La flèche pointe vers le bas alors que la valeur passe de 5000 à 5040 francs. Le libellé « +1 % » ne correspond pas au « 0,8 % » affiché ailleurs (40 francs sur 5000 = +0,8 %).",
-     "correction_demandee": "Mettre une flèche vers le haut et afficher « +0,8 % » pour rester cohérent avec la donnée."
-    },
-    {
-     "gravite": "important",
-     "scene": 7,
-     "constat": "Aucun sous-titre n'est visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Afficher les sous-titres pendant toute la scène avantApres (25,98 s à 29,22 s)."
-    },
-    {
-     "gravite": "important",
-     "scene": 8,
-     "constat": "Le grand chiffre affiche « 48 » en gris, alors que les données donnent 180 millions. Seul « 180 millions » apparaît en bas.",
-     "correction_demandee": "Vérifier que c'est un compteur en cours d'animation. Si non, afficher « 180 » en valeur finale, mise en valeur."
-    },
-    {
-     "gravite": "important",
-     "scene": 9,
-     "constat": "Le titre « Moins de recettes pour le canton » est répété presque à l'identique par le sous-titre « rapporte moins au canton. ». La pastille « Baisse d'impôts » est répétée par la légende « Effet de la baisse d'impôts ».",
-     "correction_demandee": "Supprimer une des deux répétitions et raccourcir la légende ou le sous-titre."
-    },
-    {
-     "gravite": "important",
-     "scene": 10,
-     "constat": "La valeur « 10 » et le libellé « ans, comptes dans le vert » ne sont pas visibles sur l'image prélevée. Seuls « DEPUIS » et une jauge vide apparaissent.",
-     "correction_demandee": "Vérifier qu'il s'agit d'une animation d'entrée. Si non, afficher la valeur et le libellé dès le début de la scène."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Le titre de la carte « Sion » est répété à l'identique par le sous-titre « Sion » juste en dessous.",
-     "correction_demandee": "Remplacer le sous-titre par une information utile ou le supprimer."
-    },
-    {
-     "gravite": "important",
-     "scene": 13,
-     "constat": "L'item 2 « Pas de renchérissement en 2027 » est presque invisible (estompé) sur l'image prélevée. Le sous-titre « pas de renchérissement en 2027. » répète exactement cet item.",
-     "correction_demandee": "Vérifier l'animation d'entrée de l'item 2 et supprimer la redondance entre item et sous-titre."
-    },
-    {
-     "gravite": "important",
-     "scene": 14,
-     "constat": "Scène recap « À retenir » : seul l'item 1 est visible sur l'image prélevée. Le sous-titre « 0,8 %. » répète l'item 1.",
-     "correction_demandee": "Vérifier que les items 2 et 3 apparaissent dans les temps. Éviter de répéter l'item 1 dans le sous-titre."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 6,
-     "constat": "Le texte de la carte est coupé en haut de l'image (« e still in use »).",
-     "correction_demandee": "Recadrer la photo ou la remplacer (voir remarque précédente)."
-    }
-   ],
-   "description_tiktok": "Les employés de l'État du Valais réclament 0,8 % de renchérissement, le gouvernement propose d'y renoncer : le Grand Conseil tranche dès mardi.\nSources : Le Nouvelliste, Rhône FM, La Télé, FMEP\n#Valais #GrandConseil #Budget2027 #Salaires",
-   "sources": [
-    {
-     "media": "Le Nouvelliste",
-     "titre": "Etat du Valais: les fonctionnaires réclament 0,8% de renchérissement",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNE9hemtlQXQyYndtbjhXa1psdG5md25NcHVqT2MxWXRIQ0M4REFON1ZRYm95Q2RicTlHQ1lnUVkyNTlETktxZnhyaUdiSU5aWExiSDdQbnFEb3FqY1VTSHlLWC1zZnVnZFBNU1R0R2t2Q0dmcFlfeXlhVThTZlV5RXZtamNDb2xVWUs1cUJRaXB2bzl3c3ZSS3V5d1hHa0dNSzFUR0ZDTmJ4MnltLXc?oc=5"
-    },
-    {
-     "media": "Rhône FM",
-     "titre": "Valais : mobilisation en faveur d'un renchérissement de 0.8%",
-     "url": "https://www.rhonefm.ch/valais/valais--mobilisation-en-faveur-d-un-rencherissement-de-08-1903587"
-    },
-    {
-     "media": "La Télé",
-     "titre": "Valais : le personnel public réclame 0,8 % de compensation en 2027",
-     "url": "https://latele.ch/articles/valais-mobilisation-en-faveur-d-un-rencherissement-de-0-8"
-    },
-    {
-     "media": "FMEP",
-     "titre": "Budget 2027 de l'État du Valais",
-     "url": "https://www.fmep.ch/budget-2027-de-letat-du-valais/"
-    }
-   ],
-   "mp4": "out/personnel-de-l-etat-0-8-de-rencherissement-demande/2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.9922,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu/LePouls_2026-12-11-jour-salaires-de-l-etat-du-valais-0-8-en-jeu.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/1_BjAsjtTS5nrt6VNvm51H4hmjOmtBpcb",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/39"
-  },
   {
    "id": "2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais",
    "titre": "Avalanches : danger fort au nord du Valais",
@@ -2241,6 +2114,115 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-28-jour-pharmacies-et-lamal-ce-qui-change-le-1er-janvier/LePouls_2026-12-28-jour-pharmacies-et-lamal-ce-qui-change-le-1er-janvier.mp4",
    "lien_drive": null,
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/56"
+  },
+  {
+   "id": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "titre": "Crans-Montana : un an après, où se recueillir",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 9,
+     "constat": "La photo de recherche « Crans-Montana village » est générique. Avec le titre « Un lieu couvert » et la légende « Pour déposer un message », elle peut laisser croire qu'on voit la place du Scandia.",
+     "correction_demandee": "Si aucune photo de la place du Scandia n'est trouvée, garder une photo de station sobre et neutre. Pour éviter l'ambiguïté, la légende peut devenir « Place du Scandia, lieu couvert »."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "La photo « Lac Grenon winter » montrera probablement le lac sans illumination, alors que le titre dit « illuminé ».",
+     "correction_demandee": "Acceptable pour habiller. Le titre peut aussi se lire « Le lac *Grenon* de nuit » ou rester tel quel si la photo est de soirée."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "Sujet sensible, ambiance sobre : la formule « Salut, c'est Lucie » et le « [warm] » sont un peu familiers pour une commémoration. « Mais ce n'est pas tout » fait aussi accroche promotionnelle.",
+     "correction_demandee": "Remplacer par « Bonjour, c'est Lucie » avec un ton [serious]. Remplacer « Mais ce n'est pas tout » par « Ensuite, à 13 h » ou le supprimer. Cela ne bloque pas la sortie."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 7,
+     "constat": "La frise « Vendredi 1er janvier » affiche l'item « 10 h, Cérémonie à Grône » sur le segment 28 (« Mais ce n'est pas tout »). L'élément apparaît donc avant que la voix en parle. Rien de faux, mais le décalage est léger.",
+     "correction_demandee": "Si possible, déclencher l'item 10 h dès le début de la scène. C'est automatique si le segment de départ est conservé."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 11,
+     "constat": "La ligne Sources n'affiche que Le Nouvelliste, Rhône FM, 24 heures et RTS. Certains faits viennent d'autres médias (Blick, Watson, Le Matin, franceinfo) ou du site de la commune de Crans-Montana, par exemple les horaires du lac Grenon.",
+     "correction_demandee": "Ajouter « Commune de Crans-Montana » si la place le permet, sinon laisser tel quel."
+    },
+    {
+     "gravite": "important",
+     "scene": "toutes",
+     "constat": "Logo « VALAIS », pastilles de rubrique, kickers, titres et éléments de carte commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Le défaut se répète sur toutes les scènes.",
+     "correction_demandee": "Décaler tous les blocs de contenu à droite pour que leur bord gauche soit à x ≥ 100 (et vérifier que le bord droit reste ≤ 900)."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Sur l'image prélevée pendant la scène stats, le grand chiffre des blessés affiche « 77 » alors que la voix dit « et 115 blessés » et que la valeur de l'épisode est 115. Impossible de savoir si c'est un comptage en cours ou une valeur figée.",
+     "correction_demandee": "Vérifier que le compteur atteint 115 avant la fin de la scène (at 2,02 s) et que la valeur finale affichée est bien 115. Si le compteur reste bloqué, corriger l'animation."
+    },
+    {
+     "gravite": "important",
+     "scene": 3,
+     "constat": "Scène statement « Le lac Grenon illuminé » de 9,34 s (12,08 s à 21,42 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Découper en deux scènes (ex. statement + frise ou carte) ou raccourcir la scène à 6 s maximum."
+    },
+    {
+     "gravite": "important",
+     "scene": 11,
+     "constat": "Recap « À retenir » : seul l'item 1 (« Grône, 10 h ») est visible sur l'image prélevée. Les items 2 (« Constellation, 13 h », annoncé à 4,24 s) et 3 (« Public : Scandia », annoncé à 7,32 s) ne sont pas vérifiables sur cette image. Les puces et libellés commencent à x ≈ 50.",
+     "correction_demandee": "Vérifier sur des images prises à 66,4 s et 70,3 s que les items 2 et 3 sont entièrement visibles, non coupés, avec leurs libellés. Décaler les puces et libellés à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 12,
+     "constat": "Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.",
+     "correction_demandee": "Décaler l'ensemble du bloc à x ≥ 100, en gardant la ligne « Sources » dans la zone 100 à 900."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 1,
+     "constat": "La carte affiche « Crans-Montana » deux fois (titre et sous-titre identiques), ce qui alourdit l'écran.",
+     "correction_demandee": "Remplacer le sous-titre par une précision utile (ex. « Valais ») ou le supprimer."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 4,
+     "constat": "Les libellés d'heure utilisent « 2 H » en majuscule, alors que le reste de la vidéo écrit « 10 h », « 13 h ».",
+     "correction_demandee": "Harmoniser en « 2 h » (minuscule) comme ailleurs dans la vidéo."
+    }
+   ],
+   "description_tiktok": "Un an après le drame du Constellation, où et quand se recueillir à Crans-Montana et à Grône.\nSources : Le Nouvelliste, Rhône FM, 24 heures, RTS\n#Valais #CransMontana #Constellation",
+   "sources": [
+    {
+     "media": "Le Nouvelliste",
+     "titre": "Drame de Crans-Montana: où se recueillir le 31 décembre et le 1er janvier?",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcmNJTlJmYndZdkE0dkE1RkRla1VUWWJra1VOb3NqMWFxSU5qeEM5ZGs5eWJscVZRbjBUMW53NU1pNmR4aE5uVTZBZWZaQXNYek9lcFAycE0zZzVjc2R1R2wyWWpKc3k4WGhUX3R5ZzVDS3JwNlpLNm1hTEl5X0xYbWdfS2VRYjFIVTNBSHZ2eXNVMXN4bHotdVktalVmWEJEOTJiYWVEY0NldnhzZkRjTnJhNHhWNmdVbTZOdDMwVjlQR2daeG9MRDB1dkpxUG9VZ1djMlo1T2tySVA5Nkk0VWszb1czZ2I4WGF4d2pMTzg?oc=5"
+    },
+    {
+     "media": "Rhône FM",
+     "titre": "Crans-Montana: 500 personnes attendues à la cérémonie à Grône",
+     "url": "https://www.rhonefm.ch/valais/crans-montana-500-personnes-attendues-a-la-ceremonie-a-grone-1933650"
+    },
+    {
+     "media": "24 heures",
+     "titre": "Constellation: hommage officiel un an après le drame de Crans-Montana",
+     "url": "https://www.24heures.ch/constellation-hommage-officiel-un-an-apres-le-drame-de-crans-montana-150769532327"
+    },
+    {
+     "media": "RTS",
+     "titre": "Crans-Montana : le réveillon marqué par le drame du Constellation",
+     "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-reveillon-marque-par-le-drame-du-constellation-29459788.html"
+    }
+   ],
+   "mp4": "out/crans-montana-un-an-apres-ou-se-recueillir/2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.4375,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir/LePouls_2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/137W24xhe79Lgo5B_FaYYbGbp1C-JvD9I",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/57"
   }
  ]
 }

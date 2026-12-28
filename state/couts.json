@@ -6069,6 +6069,76 @@
    "unite": "tokens",
    "usd": 0.0039,
    "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:18:31.322Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 96570,
+   "unite": "tokens",
+   "usd": 0.0115,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:20:35.918Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 75937,
+   "unite": "tokens",
+   "usd": 0.3104,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:20:35.918Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 3,
+   "unite": "recherches",
+   "usd": 0.03,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:21:01.498Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 17776,
+   "unite": "tokens",
+   "usd": 0.0657,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:21:18.988Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 293,
+   "unite": "crédits",
+   "usd": 0.0234,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:21:22.149Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 74,
+   "unite": "secondes",
+   "usd": 0.0045,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T23:22:41.289Z",
+   "contexte": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20209,
+   "unite": "tokens",
+   "usd": 0.0035,
+   "execution": "édition jour 2026-12-28"
   }
  ],
  "executions": [
@@ -6651,6 +6721,11 @@
    "date": "2026-12-28T13:13:22.677Z",
    "etiquette": "édition jour 2026-12-28",
    "usd": 0.7364
+  },
+  {
+   "date": "2026-12-28T23:22:41.295Z",
+   "etiquette": "édition jour 2026-12-28",
+   "usd": 0.449
   }
  ],
  "par_jour": {
@@ -6929,6 +7004,12 @@
    "elevenlabs": 0.0251,
    "higgsfield": 0,
    "total": 0.7364
+  },
+  "2026-12-29": {
+   "anthropic": 0.4211,
+   "elevenlabs": 0.0279,
+   "higgsfield": 0,
+   "total": 0.449
   }
  },
  "par_mois": {
@@ -6939,10 +7020,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 23.3962,
-   "elevenlabs": 0.8592,
+   "anthropic": 23.8173,
+   "elevenlabs": 0.8871,
    "higgsfield": 0,
-   "total": 24.2554
+   "total": 24.7044
   }
  },
  "par_video": {
@@ -7004,22 +7085,23 @@
   "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee": 1.274,
   "2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv": 0.6748,
   "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on": 0.7805,
-  "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo": 0.7252
+  "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo": 0.7252,
+  "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir": 0.4375
  },
  "soldes": {
-  "date": "2026-12-28T13:13:22.710Z",
+  "date": "2026-12-28T23:22:41.316Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 32844,
+   "credits_utilises": 33148,
    "credits_mois": 37472,
-   "credits_restants": 4628,
+   "credits_restants": 4324,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -26.9351,
+   "credit_estime_restant_usd": -27.3562,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-28T13:13:23.273Z"
+ "maj": "2026-12-28T23:22:41.710Z"
 }

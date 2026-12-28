@@ -1,0 +1,34 @@
+LE POULS
+Crans-Montana : un an après, où se recueillir
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Un an après le drame du Constellation, où et quand se recueillir à Crans-Montana et à Grône.
+Sources : Le Nouvelliste, Rhône FM, 24 heures, RTS
+#Valais #CransMontana #Constellation
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- Le Nouvelliste : Drame de Crans-Montana: où se recueillir le 31 décembre et le 1er janvier? (https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcmNJTlJmYndZdkE0dkE1RkRla1VUWWJra1VOb3NqMWFxSU5qeEM5ZGs5eWJscVZRbjBUMW53NU1pNmR4aE5uVTZBZWZaQXNYek9lcFAycE0zZzVjc2R1R2wyWWpKc3k4WGhUX3R5ZzVDS3JwNlpLNm1hTEl5X0xYbWdfS2VRYjFIVTNBSHZ2eXNVMXN4bHotdVktalVmWEJEOTJiYWVEY0NldnhzZkRjTnJhNHhWNmdVbTZOdDMwVjlQR2daeG9MRDB1dkpxUG9VZ1djMlo1T2tySVA5Nkk0VWszb1czZ2I4WGF4d2pMTzg?oc=5)
+- Rhône FM : Crans-Montana: 500 personnes attendues à la cérémonie à Grône (https://www.rhonefm.ch/valais/crans-montana-500-personnes-attendues-a-la-ceremonie-a-grone-1933650)
+- 24 heures : Constellation: hommage officiel un an après le drame de Crans-Montana (https://www.24heures.ch/constellation-hommage-officiel-un-an-apres-le-drame-de-crans-montana-150769532327)
+- RTS : Crans-Montana : le réveillon marqué par le drame du Constellation (https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-reveillon-marque-par-le-drame-du-constellation-29459788.html)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 9) : La photo de recherche « Crans-Montana village » est générique. Avec le titre « Un lieu couvert » et la légende « Pour déposer un message », elle peut laisser croire qu'on voit la place du Scandia.
+- mineur (scène 4) : La photo « Lac Grenon winter » montrera probablement le lac sans illumination, alors que le titre dit « illuminé ».
+- mineur (scène 0) : Sujet sensible, ambiance sobre : la formule « Salut, c'est Lucie » et le « [warm] » sont un peu familiers pour une commémoration. « Mais ce n'est pas tout » fait aussi accroche promotionnelle.
+- mineur (scène 7) : La frise « Vendredi 1er janvier » affiche l'item « 10 h, Cérémonie à Grône » sur le segment 28 (« Mais ce n'est pas tout »). L'élément apparaît donc avant que la voix en parle. Rien de faux, mais le décalage est léger.
+- mineur (scène 11) : La ligne Sources n'affiche que Le Nouvelliste, Rhône FM, 24 heures et RTS. Certains faits viennent d'autres médias (Blick, Watson, Le Matin, franceinfo) ou du site de la commune de Crans-Montana, par exemple les horaires du lac Grenon.
+- important (scène toutes) : Logo « VALAIS », pastilles de rubrique, kickers, titres et éléments de carte commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Le défaut se répète sur toutes les scènes.
+- important (scène 2) : Sur l'image prélevée pendant la scène stats, le grand chiffre des blessés affiche « 77 » alors que la voix dit « et 115 blessés » et que la valeur de l'épisode est 115. Impossible de savoir si c'est un comptage en cours ou une valeur figée.
+- important (scène 3) : Scène statement « Le lac Grenon illuminé » de 9,34 s (12,08 s à 21,42 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 11) : Recap « À retenir » : seul l'item 1 (« Grône, 10 h ») est visible sur l'image prélevée. Les items 2 (« Constellation, 13 h », annoncé à 4,24 s) et 3 (« Public : Scandia », annoncé à 7,32 s) ne sont pas vérifiables sur cette image. Les puces et libellés commencent à x ≈ 50.
+- important (scène 12) : Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.
+- mineur (scène 1) : La carte affiche « Crans-Montana » deux fois (titre et sous-titre identiques), ce qui alourdit l'écran.
+- mineur (scène 4) : Les libellés d'heure utilisent « 2 H » en majuscule, alors que le reste de la vidéo écrit « 10 h », « 13 h ».

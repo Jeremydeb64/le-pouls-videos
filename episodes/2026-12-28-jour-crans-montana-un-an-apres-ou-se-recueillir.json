@@ -1,0 +1,533 @@
+{
+ "id": "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir",
+ "rubrique": "VALAIS",
+ "ambiance": "aucune",
+ "voice": "voix-2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir.mp3",
+ "duration": 75.88,
+ "captions": [
+  [
+   0.18,
+   0.88,
+   "Dans 3 jours,"
+  ],
+  [
+   1.04,
+   2.1,
+   "Crans-Montana marquera"
+  ],
+  [
+   2.24,
+   3.14,
+   "un an après le drame"
+  ],
+  [
+   3.18,
+   3.9,
+   "du Constellation."
+  ],
+  [
+   4.88,
+   5.72,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.92,
+   7.38,
+   "et aujourd'hui : où et quand"
+  ],
+  [
+   7.44,
+   8.16,
+   "se recueillir."
+  ],
+  [
+   8.86,
+   9.74,
+   "L'incendie avait fait"
+  ],
+  [
+   10.38,
+   10.72,
+   "41 morts"
+  ],
+  [
+   10.78,
+   11.88,
+   "et 115 blessés."
+  ],
+  [
+   12.18,
+   13.68,
+   "D'abord, la nuit du réveillon."
+  ],
+  [
+   14.12,
+   15.5,
+   "Jeudi soir, le lac Grenon"
+  ],
+  [
+   15.6,
+   17.64,
+   "sera illuminé, de 21 h"
+  ],
+  [
+   17.72,
+   18.62,
+   "à 2 h du matin."
+  ],
+  [
+   19.02,
+   20.18,
+   "Sans musique, juste"
+  ],
+  [
+   20.22,
+   21.2,
+   "des jeux de lumière."
+  ],
+  [
+   21.52,
+   22.56,
+   "La rue du Constellation"
+  ],
+  [
+   22.64,
+   23.94,
+   "sera fermée de minuit"
+  ],
+  [
+   24.02,
+   24.6,
+   "à 2 h,"
+  ],
+  [
+   24.74,
+   26.24,
+   "pour se recueillir au calme."
+  ],
+  [
+   26.96,
+   28.54,
+   "Vendredi matin, la cérémonie"
+  ],
+  [
+   28.6,
+   29.92,
+   "officielle a lieu à Grône,"
+  ],
+  [
+   30.12,
+   30.8,
+   "à 10 h."
+  ],
+  [
+   31.04,
+   33,
+   "Plusieurs centaines d'invités sont attendus,"
+  ],
+  [
+   33.24,
+   34.92,
+   "dont le président de la Confédération."
+  ],
+  [
+   35.2,
+   36.64,
+   "Elle sera diffusée en direct"
+  ],
+  [
+   36.7,
+   38.2,
+   "sur la RTS, et au centre"
+  ],
+  [
+   38.24,
+   40.3,
+   "de congrès Le Régent, à Crans-Montana."
+  ],
+  [
+   40.76,
+   41.46,
+   "Mais ce n'est pas tout."
+  ],
+  [
+   41.7,
+   43.34,
+   "À 13 h, les commémorations"
+  ],
+  [
+   43.4,
+   45.08,
+   "se poursuivent devant le Constellation,"
+  ],
+  [
+   45.22,
+   46.34,
+   "où l'accès est restreint."
+  ],
+  [
+   46.64,
+   47.7,
+   "Pour le public, il y a"
+  ],
+  [
+   47.76,
+   49.4,
+   "la place du Scandia, couverte,"
+  ],
+  [
+   49.58,
+   50.82,
+   "pour déposer un message."
+  ],
+  [
+   51.16,
+   52.18,
+   "Des messes ont aussi lieu :"
+  ],
+  [
+   52.46,
+   53.52,
+   "à 8 h à Grône,"
+  ],
+  [
+   53.76,
+   55.2,
+   "à 15 h à Aminona,"
+  ],
+  [
+   55.46,
+   57,
+   "à 18 h à Montana."
+  ],
+  [
+   57.78,
+   58.98,
+   "Certaines familles préféreront"
+  ],
+  [
+   59.04,
+   60.04,
+   "se recueillir en privé."
+  ],
+  [
+   60.4,
+   61.34,
+   "Chacun vit ce jour"
+  ],
+  [
+   61.5,
+   62.16,
+   "à sa façon."
+  ],
+  [
+   63.02,
+   63.62,
+   "À retenir :"
+  ],
+  [
+   63.88,
+   66.22,
+   "la cérémonie, vendredi à 10 h,"
+  ],
+  [
+   66.28,
+   66.78,
+   "à Grône."
+  ],
+  [
+   67.16,
+   68.74,
+   "Le recueillement, à 13 h,"
+  ],
+  [
+   68.92,
+   69.96,
+   "devant le Constellation."
+  ],
+  [
+   70.24,
+   71.94,
+   "Et le public, place du Scandia."
+  ],
+  [
+   72.74,
+   73.82,
+   "C'était Lucie, pour Le Pouls."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "statement",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "text": "Un an *après*"
+   },
+   "to": 4.78
+  },
+  {
+   "type": "carte",
+   "from": 4.78,
+   "theme": "green",
+   "props": {
+    "kicker": "Où se recueillir ?",
+    "communes": [
+     "Crans-Montana"
+    ],
+    "titre": "Crans-Montana"
+   },
+   "to": 8.76
+  },
+  {
+   "type": "stats",
+   "from": 8.76,
+   "theme": "green",
+   "props": {
+    "kicker": "L'incendie du 1er janvier 2026",
+    "items": [
+     {
+      "value": 41,
+      "label": "morts",
+      "at": 1.62
+     },
+     {
+      "value": 115,
+      "label": "blessés",
+      "at": 2.02
+     }
+    ]
+   },
+   "to": 12.08
+  },
+  {
+   "type": "statement",
+   "from": 12.08,
+   "theme": "green",
+   "props": {
+    "text": "Le lac *Grenon* illuminé"
+   },
+   "to": 21.42
+  },
+  {
+   "type": "frise",
+   "from": 21.42,
+   "theme": "green",
+   "props": {
+    "kicker": "Rue du Constellation",
+    "items": [
+     {
+      "date": "Minuit",
+      "label": "La rue est fermée",
+      "at": 1.22
+     },
+     {
+      "date": "2 h",
+      "label": "Fin de la fermeture",
+      "at": 2.6
+     }
+    ]
+   },
+   "to": 26.86
+  },
+  {
+   "type": "carte",
+   "from": 26.86,
+   "theme": "green",
+   "props": {
+    "kicker": "Cérémonie officielle, 10 h",
+    "communes": [
+     "Grône"
+    ],
+    "titre": "Grône"
+   },
+   "to": 35.1
+  },
+  {
+   "type": "carte",
+   "from": 35.1,
+   "theme": "green",
+   "props": {
+    "kicker": "Retransmission au Régent",
+    "communes": [
+     "Crans-Montana"
+    ],
+    "titre": "Crans-Montana"
+   },
+   "to": 40.66
+  },
+  {
+   "type": "frise",
+   "from": 40.66,
+   "theme": "green",
+   "props": {
+    "kicker": "Vendredi 1er janvier",
+    "items": [
+     {
+      "date": "10 h",
+      "label": "Cérémonie à Grône",
+      "at": 0.1
+     },
+     {
+      "date": "13 h",
+      "label": "Devant le Constellation",
+      "at": 1.04
+     }
+    ]
+   },
+   "to": 46.54
+  },
+  {
+   "type": "statement",
+   "from": 46.54,
+   "theme": "green",
+   "props": {
+    "text": "Un lieu *couvert*"
+   },
+   "to": 51.06
+  },
+  {
+   "type": "frise",
+   "from": 51.06,
+   "theme": "green",
+   "props": {
+    "kicker": "Les messes du 1er janvier",
+    "items": [
+     {
+      "date": "8 h",
+      "label": "Messe à Grône",
+      "at": 1.4
+     },
+     {
+      "date": "15 h",
+      "label": "Messe à Aminona",
+      "at": 2.7
+     },
+     {
+      "date": "18 h",
+      "label": "Messe à Montana",
+      "at": 4.4
+     }
+    ]
+   },
+   "to": 57.68
+  },
+  {
+   "type": "statement",
+   "from": 57.68,
+   "theme": "green",
+   "props": {
+    "kicker": "Chacun son rythme",
+    "text": "CHACUN VIT CE JOUR *À SA FAÇON*"
+   },
+   "to": 62.92
+  },
+  {
+   "type": "recap",
+   "from": 62.92,
+   "theme": "green",
+   "props": {
+    "kicker": "À retenir",
+    "items": [
+     {
+      "n": 1,
+      "label": "Grône, 10 h",
+      "at": 0.96
+     },
+     {
+      "n": 2,
+      "label": "Constellation, 13 h",
+      "at": 4.24
+     },
+     {
+      "n": 3,
+      "label": "Public : Scandia",
+      "at": 7.32
+     }
+    ]
+   },
+   "to": 72.64
+  },
+  {
+   "type": "outro",
+   "from": 72.64,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : Le Nouvelliste, Rhône FM, 24 heures, RTS"
+   },
+   "to": 75.88
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "Le Nouvelliste",
+    "titre": "Drame de Crans-Montana: où se recueillir le 31 décembre et le 1er janvier?",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcmNJTlJmYndZdkE0dkE1RkRla1VUWWJra1VOb3NqMWFxSU5qeEM5ZGs5eWJscVZRbjBUMW53NU1pNmR4aE5uVTZBZWZaQXNYek9lcFAycE0zZzVjc2R1R2wyWWpKc3k4WGhUX3R5ZzVDS3JwNlpLNm1hTEl5X0xYbWdfS2VRYjFIVTNBSHZ2eXNVMXN4bHotdVktalVmWEJEOTJiYWVEY0NldnhzZkRjTnJhNHhWNmdVbTZOdDMwVjlQR2daeG9MRDB1dkpxUG9VZ1djMlo1T2tySVA5Nkk0VWszb1czZ2I4WGF4d2pMTzg?oc=5"
+   },
+   {
+    "media": "Rhône FM",
+    "titre": "Crans-Montana: 500 personnes attendues à la cérémonie à Grône",
+    "url": "https://www.rhonefm.ch/valais/crans-montana-500-personnes-attendues-a-la-ceremonie-a-grone-1933650"
+   },
+   {
+    "media": "24 heures",
+    "titre": "Constellation: hommage officiel un an après le drame de Crans-Montana",
+    "url": "https://www.24heures.ch/constellation-hommage-officiel-un-an-apres-le-drame-de-crans-montana-150769532327"
+   },
+   {
+    "media": "RTS",
+    "titre": "Crans-Montana : le réveillon marqué par le drame du Constellation",
+    "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-reveillon-marque-par-le-drame-du-constellation-29459788.html"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Le drame du Constellation a fait 41 morts et 115 blessés.",
+    "source": "https://franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html"
+   },
+   {
+    "fait": "Cérémonie officielle le vendredi 1er janvier 2027 à 10 h à Grône, organisée par le Canton du Valais.",
+    "source": "https://www.commune-cransmontana.ch/news/crans-montana-prepare-deux-lieux-de-recueillement-et-les-hommages-du-1er-janvier-2027-7681"
+   },
+   {
+    "fait": "Le nombre d'invités varie selon les médias (environ 500 selon 24 heures et Rhône FM, près de 700 selon RTS, Blick et Bluewin) : formulé « plusieurs centaines » dans la vidéo.",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-reveillon-marque-par-le-drame-du-constellation-29459788.html"
+   },
+   {
+    "fait": "Le président de la Confédération Ignazio Cassis est présent à la cérémonie.",
+    "source": "https://www.24heures.ch/constellation-hommage-officiel-un-an-apres-le-drame-de-crans-montana-150769532327"
+   },
+   {
+    "fait": "Cérémonie retransmise en direct sur la RTS et au centre de congrès Le Régent à Crans-Montana.",
+    "source": "https://www.blick.ch/fr/suisse/romande/crans-montana-un-nouvel-an-marque-par-le-souvenir-du-drame/kl15w6k"
+   },
+   {
+    "fait": "Lac Grenon illuminé de 21 h à 2 h les nuits du 31 décembre et du 1er janvier, sans musique.",
+    "source": "https://www.commune-cransmontana.ch/news/crans-montana-prepare-deux-lieux-de-recueillement-et-les-hommages-du-1er-janvier-2027-7681"
+   },
+   {
+    "fait": "Rue du Constellation fermée entre minuit et 2 h pour un recueillement au calme.",
+    "source": "https://www.watson.ch/fr/suisse/conseil-d-etat/170653898-crans-montana-un-reveillon-pas-comme-les-autres"
+   },
+   {
+    "fait": "Commémorations devant le Constellation à 13 h le 1er janvier ; accès restreint devant le Constellation.",
+    "source": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-reveillon-marque-par-le-drame-du-constellation-29459788.html"
+   },
+   {
+    "fait": "Un second lieu de recueillement, couvert, est installé place du Scandia pour que le public dépose objets et messages.",
+    "source": "https://www.rhonefm.ch/valais/crans-montana-500-personnes-attendues-a-la-ceremonie-a-grone-1933650"
+   },
+   {
+    "fait": "Messes le 1er janvier : 8 h à Grône, 15 h à Aminona, 18 h à Montana-Station.",
+    "source": "https://www.blick.ch/fr/suisse/romande/crans-montana-un-nouvel-an-marque-par-le-souvenir-du-drame/kl15w6k"
+   },
+   {
+    "fait": "Certaines familles de victimes préfèrent éviter les cérémonies officielles et se recueillir en privé.",
+    "source": "https://www.lematin.ch/story/drame-de-crans-montana-trop-douloureux-des-familles-eviteront-les-ceremonies-103691525"
+   }
+  ],
+  "sensible": true
+ }
+}
