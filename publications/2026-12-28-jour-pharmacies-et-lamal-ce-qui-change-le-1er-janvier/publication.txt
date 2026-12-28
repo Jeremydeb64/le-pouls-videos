@@ -1,0 +1,35 @@
+LE POULS
+Pharmacies et LAMal : ce qui change le 1er janvier
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Dès le 1er janvier, la pharmacie entre dans l'assurance de base : ce qui change pour les vaccins.
+Sources : RTS, OFSP, pharmaSuisse
+#Valais #Suisse #LAMal #Pharmacie #Santé
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Dès le 1er janvier, les pharmacies pourront facturer certaines prestations à la LAMal (https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html)
+- OFSP : Commentaire des modifications de l'OPAS pour le 1.7.2026 et le 1.1.2027 (https://www.bag.admin.ch/dam/fr/sd-web/hB7uwEMylr2J/Commentaire%20des%20modifications%20de%20l'OPAS%20pour%20le%201.7.2026%20et%201.1.2027.pdf)
+- Conseil fédéral : Secteur de la santé : nouvelles règles à partir du 1er janvier 2027 (https://www.admin.ch/fr/newnsb/s9YnGAWYCA0X)
+- pharmaSuisse : Le Parlement renforce le rôle des pharmacies avec une révision clé de la LAMal (https://pharmasuisse.org/fr/communiques-de-presse/le-parlement-renforce-le-role-des-pharmacies-avec-une-revision-cle-de-la)
+
+=== CONTRÔLE ===
+Décision : BLOQUE
+- mineur (scène 5) : La voix dit « contre la grippe ou les tiques ». Les sources parlent de l'encéphalite à tiques (FSME), pas de toutes les maladies transmises par les tiques.
+- bloquant (scène 4) : Titre « REMBOURSEMENT » coupé par le bord droit : le T de la fin est tronqué sur l'image.
+- important (scène 5) : Scène « Les prestations » : seule la pastille « LES PRESTATIONS » et le sous-titre sont visibles sur l'image prélevée. Le grand chiffre « Dès 16 ans » et « Ta caisse paie » n'apparaissent pas alors que la voix est présente.
+- important (scène 4) : Scène statement « Le remboursement » de 7,56 s (11,56 s à 19,12 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 8) : Statement « Des rôles clairs » de 6,36 s (38,44 s à 44,8 s), au-delà de la limite de 6 s.
+- important (scène 1) : Logo circulaire « SOCIÉTÉ » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes.
+- important (scène 3) : Pastille « PHARMACIES ET LAMAL », carte « ENTRÉE EN VIGUEUR DANS », grand chiffre « 4 jours » et titre « La pharmacie entre dans l'assurance de base. » commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 6) : Titre « UN ACCÈS PLUS FACILE AUX SOINS » : « PLUS FACILE » commence à x ≈ 60, hors zone de sécurité.
+- important (scène 7) : Titre « UNE DEMANDE », pastille « FÉDÉRATION DES MÉDECINS » et logo commencent hors zone (x ≈ 50 à 80).
+- important (scène 8) : Titre « DES RÔLES CLAIRS » commence à x ≈ 80, hors zone de sécurité.
+- important (scène 9) : Carte « Sion / Valais », pastille « LA POSITION DES MÉDECINS » et la carte elle-même commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 10) : Recap « CHAQUE CANTON, SES RÈGLES » : pastille, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Items 2 et 3 non vérifiables sur l'image prélevée.
+- important (scène 11) : Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.

@@ -1,77 +1,5 @@
 [
  {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Frise « Après l'éboulement » : la pastille, le repère et les dates/libellés commencent à x ≈ 50 et 85, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "stats",
-  "constat": "Stats « En bref » : les grands chiffres « 2 » et « 8 », la pastille et le logo commencent à x ≈ 50, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Statement « Un outil quotidien » dure 6,74 s (32,74 s à 39,48 s), au-delà de la limite de 6 s. « QUOTIDIEN » commence à x ≈ 85, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Frise « Un chantier express » : la pastille et la date commencent à x ≈ 50 et 85. Le sous-titre « entre la première séance » commence à x ≈ 67, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "stats",
-  "constat": "Stats « Pour les habitants » : le chiffre « 86 » et le libellé « logements ouverts » commencent à x ≈ 50, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "frise",
-  "constat": "Frise « Service provisoire » : la pastille, le repère et les libellés commencent à x ≈ 50 et 85, hors zone de sécurité."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "recap",
-  "constat": "Recap « À retenir » : les puces et libellés commencent à x ≈ 50, hors zone de sécurité. Aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente."
- },
- {
-  "date": "lundi, 21 décembre 2026",
-  "gravite": "important",
-  "type": "outro",
-  "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité."
- },
- {
-  "date": "mardi, 22 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Le nom « HÔPITAL DE SION » et la pastille « VALAIS » commencent à x ≈ 42-50, hors zone de sécurité TikTok (x = 100 à 900). Le bandeau sombre touche le bord gauche."
- },
- {
-  "date": "mardi, 22 décembre 2026",
-  "gravite": "important",
-  "type": "photo",
-  "constat": "Sur l'image prélevée au début de la scène, le titre « URGENCES ? » est masqué par le bandeau (texte coupé pendant l'apparition)."
- },
- {
-  "date": "mardi, 22 décembre 2026",
-  "gravite": "important",
-  "type": "statement",
-  "constat": "Statement « Urgences très sollicitées » : durée de 10,04 s (9,84 s à 19,88 s), au-delà de la limite de 6 s pour un statement."
- },
- {
-  "date": "mardi, 22 décembre 2026",
-  "gravite": "important",
-  "type": "bigFigure",
-  "constat": "bigFigure « 144 » : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente. Les pastilles et le libellé commencent à x ≈ 65, hors zone de sécurité."
- },
- {
   "date": "mardi, 22 décembre 2026",
   "gravite": "important",
   "type": "statement",
@@ -355,5 +283,76 @@
   "date": "dimanche, 27 décembre 2026",
   "gravite": "important",
   "constat": "Écran de fin : le logo « /// », « LE POULS », la ligne de séparation, « SENTIR L'ACTUALITÉ » et la ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "bloquant",
+  "type": "bigFigure",
+  "constat": "Titre « REMBOURSEMENT » coupé par le bord droit : le T de la fin est tronqué sur l'image."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Scène « Les prestations » : seule la pastille « LES PRESTATIONS » et le sous-titre sont visibles sur l'image prélevée. Le grand chiffre « Dès 16 ans » et « Ta caisse paie » n'apparaissent pas alors que la voix est présente."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "bigFigure",
+  "constat": "Scène statement « Le remboursement » de 7,56 s (11,56 s à 19,12 s), au-delà de la limite de 6 s pour un statement."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Statement « Des rôles clairs » de 6,36 s (38,44 s à 44,8 s), au-delà de la limite de 6 s."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Logo circulaire « SOCIÉTÉ » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok. Ce défaut se répète sur toutes les scènes."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Pastille « PHARMACIES ET LAMAL », carte « ENTRÉE EN VIGUEUR DANS », grand chiffre « 4 jours » et titre « La pharmacie entre dans l'assurance de base. » commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "photo",
+  "constat": "Titre « UN ACCÈS PLUS FACILE AUX SOINS » : « PLUS FACILE » commence à x ≈ 60, hors zone de sécurité."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "statement",
+  "constat": "Titre « UNE DEMANDE », pastille « FÉDÉRATION DES MÉDECINS » et logo commencent hors zone (x ≈ 50 à 80)."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "carte",
+  "constat": "Titre « DES RÔLES CLAIRS » commence à x ≈ 80, hors zone de sécurité."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "recap",
+  "constat": "Carte « Sion / Valais », pastille « LA POSITION DES MÉDECINS » et la carte elle-même commencent à x ≈ 50, hors zone de sécurité."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "type": "outro",
+  "constat": "Recap « CHAQUE CANTON, SES RÈGLES » : pastille, puces et libellés commencent à x ≈ 50, hors zone de sécurité. Items 2 et 3 non vérifiables sur l'image prélevée."
+ },
+ {
+  "date": "lundi, 28 décembre 2026",
+  "gravite": "important",
+  "constat": "Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok."
  }
 ]

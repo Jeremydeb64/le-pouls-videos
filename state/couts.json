@@ -5939,6 +5939,136 @@
    "unite": "tokens",
    "usd": 0.0052,
    "execution": "édition jour 2026-12-27"
+  },
+  {
+   "date": "2026-12-28T13:05:32.463Z",
+   "contexte": "veille",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 97797,
+   "unite": "tokens",
+   "usd": 0.0112,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:07:51.848Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 67655,
+   "unite": "tokens",
+   "usd": 0.301,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:07:51.848Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 2,
+   "unite": "recherches",
+   "usd": 0.02,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:08:24.655Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 39482,
+   "unite": "tokens",
+   "usd": 0.1139,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:08:24.655Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:09:19.628Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 60754,
+   "unite": "tokens",
+   "usd": 0.1969,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:09:19.628Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "recherche web",
+   "quantite": 1,
+   "unite": "recherches",
+   "usd": 0.01,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:09:31.176Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 14779,
+   "unite": "tokens",
+   "usd": 0.0026,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:09:54.657Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "elevenlabs",
+   "operation": "voix",
+   "quantite": 263,
+   "unite": "crédits",
+   "usd": 0.021,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:09:57.423Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "elevenlabs",
+   "operation": "transcription",
+   "quantite": 66,
+   "unite": "secondes",
+   "usd": 0.0041,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:11:43.245Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20802,
+   "unite": "tokens",
+   "usd": 0.0043,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:11:52.853Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-sonnet-5-5",
+   "quantite": 13518,
+   "unite": "tokens",
+   "usd": 0.0375,
+   "execution": "édition jour 2026-12-28"
+  },
+  {
+   "date": "2026-12-28T13:13:22.667Z",
+   "contexte": "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo",
+   "service": "anthropic",
+   "operation": "claude-haiku-5-5",
+   "quantite": 20134,
+   "unite": "tokens",
+   "usd": 0.0039,
+   "execution": "édition jour 2026-12-28"
   }
  ],
  "executions": [
@@ -6516,6 +6646,11 @@
    "date": "2026-12-28T00:09:43.927Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2026-12-28T13:13:22.677Z",
+   "etiquette": "édition jour 2026-12-28",
+   "usd": 0.7364
   }
  ],
  "par_jour": {
@@ -6788,6 +6923,12 @@
    "elevenlabs": 0.0269,
    "higgsfield": 0,
    "total": 0.792
+  },
+  "2026-12-28": {
+   "anthropic": 0.7113,
+   "elevenlabs": 0.0251,
+   "higgsfield": 0,
+   "total": 0.7364
   }
  },
  "par_mois": {
@@ -6798,10 +6939,10 @@
    "total": 19.9093
   },
   "2026-12": {
-   "anthropic": 22.6849,
-   "elevenlabs": 0.8341,
+   "anthropic": 23.3962,
+   "elevenlabs": 0.8592,
    "higgsfield": 0,
-   "total": 23.519
+   "total": 24.2554
   }
  },
  "par_video": {
@@ -6862,22 +7003,23 @@
   "2026-12-24-jour-loup-31-predateurs-tires-nouvelle-demande-du-valai": 1.0729,
   "2026-12-25-jour-saas-fee-une-troisieme-baisse-d-impots-d-affilee": 1.274,
   "2026-12-26-jour-permis-de-conduire-le-theorique-change-le-1er-janv": 0.6748,
-  "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on": 0.7805
+  "2026-12-27-jour-constellation-un-an-apres-ou-en-est-on": 0.7805,
+  "2026-12-28-jour-pharmacies-et-lamal-des-2027-ce-qui-change-pour-vo": 0.7252
  },
  "soldes": {
-  "date": "2026-12-28T00:09:44.457Z",
+  "date": "2026-12-28T13:13:22.710Z",
   "elevenlabs": {
    "plan": "payg",
-   "credits_utilises": 32571,
+   "credits_utilises": 32844,
    "credits_mois": 37472,
-   "credits_restants": 4901,
+   "credits_restants": 4628,
    "renouvellement": "2027-01-03T19:53:56.000Z"
   },
   "anthropic": {
-   "credit_estime_restant_usd": -26.2238,
+   "credit_estime_restant_usd": -26.9351,
    "depuis": "2026-11-04"
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-28T00:09:45.376Z"
+ "maj": "2026-12-28T13:13:23.273Z"
 }

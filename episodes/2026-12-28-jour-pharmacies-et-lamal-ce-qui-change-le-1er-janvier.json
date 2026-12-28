@@ -1,0 +1,483 @@
+{
+ "id": "2026-12-28-jour-pharmacies-et-lamal-ce-qui-change-le-1er-janvier",
+ "rubrique": "SOCIÉTÉ",
+ "ambiance": "neutre",
+ "voice": "voix-2026-12-28-jour-pharmacies-et-lamal-ce-qui-change-le-1er-janvier.mp3",
+ "duration": 68.08,
+ "captions": [
+  [
+   0.12,
+   0.88,
+   "Dans 4 jours,"
+  ],
+  [
+   1.04,
+   2.36,
+   "ton pharmacien pourra facturer"
+  ],
+  [
+   2.42,
+   2.6,
+   "à ta caisse-maladie."
+  ],
+  [
+   4.4,
+   5.28,
+   "Salut, c'est Lucie,"
+  ],
+  [
+   5.5,
+   6.5,
+   "et aujourd'hui, on parle"
+  ],
+  [
+   6.54,
+   7.26,
+   "de ta pharmacie."
+  ],
+  [
+   7.68,
+   8.52,
+   "Dès le 1er janvier,"
+  ],
+  [
+   8.78,
+   10.26,
+   "certaines prestations des pharmacies"
+  ],
+  [
+   10.32,
+   11.66,
+   "passent par l'assurance de base."
+  ],
+  [
+   11.66,
+   14.16,
+   "Vaccin, analyse, conseil :"
+  ],
+  [
+   14.16,
+   15.34,
+   "ces gestes existent déjà"
+  ],
+  [
+   15.38,
+   16.54,
+   "dans la plupart des pharmacies."
+  ],
+  [
+   17.12,
+   17.64,
+   "La nouveauté,"
+  ],
+  [
+   17.9,
+   18.78,
+   "c'est le remboursement."
+  ],
+  [
+   19.22,
+   20.28,
+   "Premier geste concerné :"
+  ],
+  [
+   20.62,
+   21.38,
+   "la vaccination,"
+  ],
+  [
+   21.58,
+   22.92,
+   "par exemple contre la grippe"
+  ],
+  [
+   22.94,
+   23.5,
+   "ou les tiques."
+  ],
+  [
+   23.94,
+   24.62,
+   "Pour les personnes"
+  ],
+  [
+   24.7,
+   25.22,
+   "dès 16 ans."
+  ],
+  [
+   25.54,
+   26.68,
+   "Une ordonnance reste parfois"
+  ],
+  [
+   26.72,
+   27.3,
+   "nécessaire."
+  ],
+  [
+   27.54,
+   29.7,
+   "L'idée : faciliter l'accès aux soins,"
+  ],
+  [
+   29.74,
+   31.04,
+   "et décharger les cabinets"
+  ],
+  [
+   31.08,
+   31.9,
+   "et les urgences."
+  ],
+  [
+   32.44,
+   32.96,
+   "Et les médecins ?"
+  ],
+  [
+   33.42,
+   34.96,
+   "Leur fédération, la FMH,"
+  ],
+  [
+   35.16,
+   36.32,
+   "se réjouit de la réforme."
+  ],
+  [
+   36.72,
+   37.32,
+   "Elle demande aussi"
+  ],
+  [
+   37.36,
+   38.16,
+   "des rôles clairs."
+  ],
+  [
+   38.54,
+   40.24,
+   "Vacciner, c'est d'abord vérifier"
+  ],
+  [
+   40.28,
+   41.22,
+   "les contre-indications."
+  ],
+  [
+   41.5,
+   41.98,
+   "Elle propose"
+  ],
+  [
+   42,
+   42.92,
+   "des accords cantonaux."
+  ],
+  [
+   43.3,
+   44.3,
+   "Vaud en a déjà un."
+  ],
+  [
+   44.9,
+   46.3,
+   "Concrètement, dès vendredi,"
+  ],
+  [
+   46.58,
+   47.56,
+   "le vaccin en pharmacie"
+  ],
+  [
+   47.6,
+   48.56,
+   "peut être remboursé,"
+  ],
+  [
+   48.84,
+   49.48,
+   "sous conditions."
+  ],
+  [
+   49.92,
+   51.34,
+   "Chaque canton, Valais compris,"
+  ],
+  [
+   51.76,
+   52.52,
+   "garde ses règles"
+  ],
+  [
+   52.58,
+   53.96,
+   "sur les pharmacies autorisées"
+  ],
+  [
+   54,
+   54.56,
+   "à vacciner."
+  ],
+  [
+   55.22,
+   55.84,
+   "À retenir :"
+  ],
+  [
+   56.16,
+   57.08,
+   "1. Les vaccins"
+  ],
+  [
+   57.12,
+   58.62,
+   "du plan suisse sont remboursés."
+  ],
+  [
+   59.16,
+   60.32,
+   "2. Dès 16 ans."
+  ],
+  [
+   60.7,
+   62.42,
+   "3. La FMH demande"
+  ],
+  [
+   62.46,
+   63.3,
+   "des rôles clairs."
+  ],
+  [
+   63.98,
+   64.52,
+   "C'était Lucie,"
+  ],
+  [
+   64.76,
+   64.96,
+   "pour Le Pouls."
+  ],
+  [
+   65.54,
+   66.28,
+   "On se retrouve demain."
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "statement",
+   "from": 0,
+   "theme": "green",
+   "props": {
+    "kicker": "Santé",
+    "text": "La *pharmacie* facture ta caisse-maladie"
+   },
+   "to": 4.3
+  },
+  {
+   "type": "statement",
+   "from": 4.3,
+   "theme": "green",
+   "props": {
+    "text": "La *pharmacie* et ta caisse"
+   },
+   "to": 7.58
+  },
+  {
+   "type": "chrono",
+   "from": 7.58,
+   "theme": "green",
+   "props": {
+    "kicker": "Pharmacies et LAMal",
+    "label": "Entrée en vigueur dans",
+    "value": 4,
+    "unit": "jours",
+    "headline": "La pharmacie entre dans l'assurance de base."
+   },
+   "to": 11.56
+  },
+  {
+   "type": "statement",
+   "from": 11.56,
+   "theme": "green",
+   "props": {
+    "text": "Le *remboursement*",
+    "kicker": "Pharmacies, LAMal",
+    "headline": "La pharmacie entre dans l'assurance de base"
+   },
+   "to": 19.12
+  },
+  {
+   "type": "bigFigure",
+   "from": 19.12,
+   "theme": "green",
+   "props": {
+    "kicker": "Les prestations",
+    "prefix": "Dès",
+    "value": 16,
+    "label": "ans",
+    "at": 5.58,
+    "text": "Ta caisse *paie*"
+   },
+   "to": 27.44
+  },
+  {
+   "type": "statement",
+   "from": 27.44,
+   "theme": "green",
+   "props": {
+    "kicker": "L'idée de la réforme",
+    "text": "Un accès *plus facile* aux soins"
+   },
+   "to": 32.34
+  },
+  {
+   "type": "photo",
+   "from": 32.34,
+   "theme": "green",
+   "props": {
+    "recherche": "Stethoscope",
+    "kicker": "Fédération des médecins",
+    "title": "Une *demande*",
+    "src": "photo-2026-12-28-jour-pharmacies-et-lamal-ce-qui-change-le-1er-janvier-6.jpg",
+    "credit": "Photo : Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0"
+   },
+   "to": 38.44
+  },
+  {
+   "type": "statement",
+   "from": 38.44,
+   "theme": "green",
+   "props": {
+    "text": "Des rôles *clairs*"
+   },
+   "to": 44.8
+  },
+  {
+   "type": "carte",
+   "from": 44.8,
+   "theme": "green",
+   "props": {
+    "kicker": "La position des médecins",
+    "communes": [
+     "Sion"
+    ],
+    "titre": "Valais",
+    "text": "Des rôles *clairs*"
+   },
+   "to": 55.12
+  },
+  {
+   "type": "recap",
+   "from": 55.12,
+   "theme": "green",
+   "props": {
+    "kicker": "Chaque canton, ses règles",
+    "items": [
+     {
+      "n": 1,
+      "label": "Vaccins du plan suisse",
+      "at": 1.04
+     },
+     {
+      "n": 2,
+      "label": "Dès 16 ans",
+      "at": 4.04
+     },
+     {
+      "n": 3,
+      "label": "FMH : rôles clairs",
+      "at": 5.58
+     }
+    ],
+    "titre": "Valais"
+   },
+   "to": 63.88
+  },
+  {
+   "type": "outro",
+   "from": 63.88,
+   "theme": "green",
+   "props": {
+    "sources": "Sources : RTS, OFSP, pharmaSuisse",
+    "items": [
+     {
+      "n": 1,
+      "label": "Vaccins du plan suisse",
+      "at": 1.04
+     },
+     {
+      "n": 2,
+      "label": "Dès 16 ans",
+      "at": 4.04
+     },
+     {
+      "n": 3,
+      "label": "Rôles clairs",
+      "at": 5.58
+     }
+    ]
+   },
+   "to": 68.08
+  }
+ ],
+ "meta": {
+  "presentateur": "lucie",
+  "sources": [
+   {
+    "media": "RTS",
+    "titre": "Dès le 1er janvier, les pharmacies pourront facturer certaines prestations à la LAMal",
+    "url": "https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html"
+   },
+   {
+    "media": "OFSP",
+    "titre": "Commentaire des modifications de l'OPAS pour le 1.7.2026 et le 1.1.2027",
+    "url": "https://www.bag.admin.ch/dam/fr/sd-web/hB7uwEMylr2J/Commentaire%20des%20modifications%20de%20l'OPAS%20pour%20le%201.7.2026%20et%201.1.2027.pdf"
+   },
+   {
+    "media": "Conseil fédéral",
+    "titre": "Secteur de la santé : nouvelles règles à partir du 1er janvier 2027",
+    "url": "https://www.admin.ch/fr/newnsb/s9YnGAWYCA0X"
+   },
+   {
+    "media": "pharmaSuisse",
+    "titre": "Le Parlement renforce le rôle des pharmacies avec une révision clé de la LAMal",
+    "url": "https://pharmasuisse.org/fr/communiques-de-presse/le-parlement-renforce-le-role-des-pharmacies-avec-une-revision-cle-de-la"
+   }
+  ],
+  "faits": [
+   {
+    "fait": "Dès le 1er janvier 2027, les pharmacies pourront facturer certaines prestations (vaccin, analyse, conseil médical) à l'assurance de base",
+    "source": "https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html"
+   },
+   {
+    "fait": "Dès le 1er janvier 2027, les pharmaciens pourront, sous certaines conditions, administrer différents vaccins aux assurés d'au moins 16 ans, notamment contre la grippe, et les facturer à l'assurance de base",
+    "source": "https://www.admin.ch/fr/newnsb/s9YnGAWYCA0X"
+   },
+   {
+    "fait": "Vaccins pris en charge sans prescription médicale pour les 16 ans et plus, à quelques exceptions près ; exemples : grippe, encéphalite à tiques (FSME)",
+    "source": "https://www.bag.admin.ch/dam/fr/sd-web/hB7uwEMylr2J/Commentaire%20des%20modifications%20de%20l'OPAS%20pour%20le%201.7.2026%20et%201.1.2027.pdf"
+   },
+   {
+    "fait": "Une prescription médicale reste nécessaire pour certains vaccins ou dans certaines situations particulières",
+    "source": "https://www.fr.ch/dsas/actualites/les-vaccinations-realisees-en-pharmacie-seront-prises-en-charge-par-lassurance-maladie-des-2027"
+   },
+   {
+    "fait": "La LAMal prend en charge les vaccinations en pharmacie à condition qu'elles soient recommandées selon le plan de vaccination suisse ; les réglementations cantonales sur l'habilitation à vacciner restent en vigueur",
+    "source": "https://pharmasuisse.org/fr/communiques-de-presse/le-parlement-renforce-le-role-des-pharmacies-avec-une-revision-cle-de-la"
+   },
+   {
+    "fait": "Le changement devrait faciliter l'accès aux soins et pourrait décharger les cabinets médicaux (analyse RTS) ; la présidente de pharmaSuisse insiste sur l'importance de l'accessibilité sans passer par les urgences",
+    "source": "https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html"
+   },
+   {
+    "fait": "La FMH se réjouit de l'évolution, appelle à une coordination des rôles et recommande des conventions cantonales ; Vaud en a déjà une pour les vaccinations en pharmacie",
+    "source": "https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html"
+   }
+  ],
+  "sensible": false
+ }
+}
