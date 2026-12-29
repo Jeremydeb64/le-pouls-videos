@@ -6726,6 +6726,11 @@
    "date": "2026-12-28T23:22:41.295Z",
    "etiquette": "édition jour 2026-12-28",
    "usd": 0.449
+  },
+  {
+   "date": "2026-12-29T03:09:57.909Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -7089,7 +7094,7 @@
   "2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir": 0.4375
  },
  "soldes": {
-  "date": "2026-12-28T23:22:41.316Z",
+  "date": "2026-12-29T03:09:57.975Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 33148,
@@ -7103,5 +7108,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-28T23:22:41.710Z"
+ "maj": "2026-12-29T03:09:58.539Z"
 }
