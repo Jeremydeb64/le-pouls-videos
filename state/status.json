@@ -10,116 +10,6 @@
  "messages": [
   {
    "agent": "controleur",
-   "texte": "Base solide, les chiffres principaux sont justes (6 jours, 50 → 55, presque 4 fois plus à Neuchâtel). Il reste trois corrections. 1) La légende de la photo Vaud cite Neuchâtel : change-la. 2) Retire « aides à la conduite », qui n'est pas appuyé par tes faits pour les questions. 3) Précise « permis d'élève » dans le passage « avoir déjà ton autorisation » et rends clair ce que le cours change pour ceux qui l'ont déjà. Nettoie aussi les sources (« SCAN », « 24 heures ») et simplifie un peu les chiffres.",
-   "t": "2026-12-26T13:07:31.010Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-26T13:07:31.015Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-26T13:08:31.946Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : légende Vaud neutre, « aides à la conduite » retiré, nuance sur l'autorisation supprimée, « tout le monde » et les chiffres secondaires retirés, tarifs attribués à la RTS. Il reste une remarque mineure sur le kicker de la carte Sion, sans impact sur la publication.",
-   "t": "2026-12-26T13:08:41.280Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-26T13:08:41.282Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Attention, 9 mots d'écart entre le texte et la voix.",
-   "t": "2026-12-26T13:09:00.614Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Photo trouvée sur Wikimedia : Photo : crash71100 / Wikimedia Commons, CC0.",
-   "t": "2026-12-26T13:09:01.441Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-26T13:09:01.745Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-26T13:09:02.050Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-26T13:09:02.054Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-26T13:10:30.295Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Charte à corriger : tout ce qui commence à x ≈ 50 (logo, pastilles, cartes, titres) doit passer à x ≥ 100. Corrige aussi la flèche « ↓ +10 % » (passe en « ↑ »), ramène le statement « La théorie avant 2027 » sous 6 s, et vérifie que les items de la frise et du recap apparaissent à temps, ainsi que les sous-titres de la carte et du recap. Le logo VW de la photo est mineur, à garder si aucune alternative.",
-   "t": "2026-12-26T13:11:02.303Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.68 $ (Claude + ElevenLabs).",
-   "t": "2026-12-26T13:11:02.739Z"
-  },
-  {
-   "agent": "diffuseur",
-   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
-   "t": "2026-12-26T13:11:02.743Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Clé ElevenLabs OK, 5196 crédits restants ce mois-ci.",
-   "t": "2026-12-27T13:05:05.170Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Édition du jour, je fais le tour des sources.",
-   "t": "2026-12-27T13:05:05.191Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "255 articles lus, je regroupe par sujet.",
-   "t": "2026-12-27T13:05:13.246Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Constellation : un an après, où en est-on ? ». Anniversaire le 1er janvier, avec 10 chiffres clés déjà publiés par le Ministère public : le sujet le plus important du Valais cette semaine, et il n'a pas encore été traité.",
-   "t": "2026-12-27T13:05:34.449Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Valais.",
-   "t": "2026-12-27T13:05:34.455Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-27T13:07:12.271Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les chiffres sont bons (41 morts, 115 blessés, 17 prévenus, 40 000 pages, 96 lieux sur 98, 18 contrôles dès 2027, expertise attendue fin janvier). Trois points à corriger. 1) « Ce qui est établi » est trop affirmatif, car la cause du feu attend encore l'expertise. Passe à « Ce que l'on sait » et adoucis la légende « Le feu parti du plafond ». 2) Précise « annexes comprises » pour les 40 000 pages. 3) Dis « actuels ou anciens » pour les élus et employés, et allège le ton d'ouverture, car « Salut » et « avec sobriété » détonnent sur ce sujet. Mets aussi les sources affichées en accord avec les faits.",
-   "t": "2026-12-27T13:07:46.210Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-27T13:07:46.214Z"
-  },
-  {
-   "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
    "t": "2026-12-27T13:08:47.558Z"
   },
@@ -407,73 +297,120 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-28T23:22:41.717Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4324 crédits restants ce mois-ci.",
+   "t": "2026-12-30T13:05:04.068Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-30T13:05:04.072Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "194 articles lus, je regroupe par sujet.",
+   "t": "2026-12-30T13:05:11.975Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Je garde « Stations de ski : pistes saturées après Noël ». Tout le monde en Valais fait ou connaît les pistes, et les affluences de fin d'année touchent directement les parkings, remontées et routes d'accès.",
+   "t": "2026-12-30T13:05:28.220Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je lis l'article du RTS Suisse.",
+   "t": "2026-12-30T13:05:28.226Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-30T13:06:51.726Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Le fond est bon et les faits principaux sont vérifiés : Pizol, Adelboden, Arosa, Grindelwald, Klewenalp, Ovronnaz, Les Mosses, la trentaine de stations Magic Pass fermées et le retour au calme sont dans l'article RTS. Il reste deux affirmations sans source dans la liste `faits` : « le 29 décembre est toujours très chargé » et « ça baisse d'habitude les 30 et 31 ». La seconde est même contredite par une prévision Skiboard citée par 20 minutes, qui annonce du monde le 30. Supprime ces deux phrases, la scène bigFigure « 29 décembre » et l'item « 30 et 31 » de la frise. Recale aussi les items de la frise sur ce que dit la voix. Retire éventuellement « en altitude » et change la légende de la photo Klewenalp.",
+   "t": "2026-12-30T13:07:37.200Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Je reprends le script avec les corrections du contrôle.",
+   "t": "2026-12-30T13:07:37.204Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je relis le script et je vérifie les faits.",
+   "t": "2026-12-30T13:08:36.021Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Les deux bloquants et les remarques de la deuxième lecture sont corrigés. Il reste trois points mineurs : la généralisation « des stations » dans le hook (seule Klewenalp est sourcée), la mention des webcams non sourcée, et une nuance optionnelle sur le recap.",
+   "t": "2026-12-30T13:08:49.125Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "J'envoie le texte à Lucie.",
+   "t": "2026-12-30T13:08:49.127Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-30T13:09:36.378Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-30T13:09:36.454Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : Picea Abies / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-30T13:09:37.248Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-30T13:09:37.538Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
+   "t": "2026-12-30T13:09:37.604Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Photo trouvée sur Wikimedia : Photo : User Firasco on en.wikipedia / Wikimedia Commons, CC BY-SA 3.0.",
+   "t": "2026-12-30T13:09:37.897Z"
+  },
+  {
+   "agent": "scenariste",
+   "texte": "Montage lancé.",
+   "t": "2026-12-30T13:09:37.901Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Je regarde les images clés de la vidéo.",
+   "t": "2026-12-30T13:10:58.614Z"
+  },
+  {
+   "agent": "controleur",
+   "texte": "Vidéo proche du bon : il reste surtout des éléments qui commencent à x ≈ 50 (logo, pastilles, carte, stats, frise, recap, écran de fin) à décaler dans la zone TikTok. Raccourcis aussi les statements « Les remontées saturées » (6,06 s) et « Soleil, neige, vacances » (6,48 s) à 6 s max, et remonte le sous-titre « Les webcams montrent » et « Une trentaine de stations » à x ≥ 100. Vérifie que l'item 3 du recap apparaît bien à l'écran.",
+   "t": "2026-12-30T13:11:21.345Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Coût de cette édition : 0.73 $ (Claude + ElevenLabs).",
+   "t": "2026-12-30T13:11:22.111Z"
+  },
+  {
+   "agent": "diffuseur",
+   "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
+   "t": "2026-12-30T13:11:22.114Z"
   }
  ],
- "maj": "2026-12-28T23:22:55.543Z",
+ "maj": "2026-12-30T13:11:46.211Z",
  "episodes": [
-  {
-   "id": "2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais",
-   "titre": "Avalanches : danger fort au nord du Valais",
-   "edition": "jour",
-   "decision": "OK",
-   "problemes": [
-    {
-     "gravite": "mineur",
-     "scene": 2,
-     "constat": "La voix dit « d'ici samedi » alors que la publication est prévue le samedi 12 décembre. La formule est exacte mais ambiguë pour le spectateur.",
-     "correction_demandee": "Remplacer par « d'ici ce soir » ou « d'ici la fin de la journée », ou garder « samedi » si l'article source l'emploie tel quel."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 0,
-     "constat": "La voix ne précise pas que le niveau 4 vaut pour le bulletin du jour. La correction demandée (« aujourd'hui » ou « selon le bulletin du jour ») n'a été faite qu'en partie : le titre et la description TikTok sont corrigés, pas l'énoncé oral.",
-     "correction_demandee": "Ajouter « aujourd'hui » dans le segment « annoncé sur les versants nord du Valais », par exemple « Quatre sur cinq. C'est le niveau du danger d'avalanche annoncé aujourd'hui sur les versants nord du Valais. »"
-    },
-    {
-     "gravite": "important",
-     "scene": 4,
-     "constat": "Scène photoRonde « Le SLF alerte » (18,9 s à 24,8 s) : aucun sous-titre visible sur l'image prélevée alors que la scène n'est pas exemptée et que la voix est présente.",
-     "correction_demandee": "Vérifier que le sous-titre s'affiche sur toute la scène ; s'il manque, le rétablir. Si c'est un décalage d'animation, confirmer l'image à l'instant exact."
-    },
-    {
-     "gravite": "important",
-     "scene": 11,
-     "constat": "Scène recap « À retenir » (55,88 s à 66,24 s) : sur l'image prélevée, seul l'item 1 « Danger fort : 4 sur 5 » est visible ; les items 2 (4,54 s) et 3 (7,48 s) n'apparaissent pas à cet instant. Le sous-titre « au nord du Valais. » ne répète pas un item, mais la scène doit montrer les trois items à la fin de leur animation.",
-     "correction_demandee": "Vérifier sur une image prélevée après 8 s que les trois items sont visibles et lisibles. Si l'animation est correcte, le signaler ; sinon, corriger le délai d'apparition."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 1,
-     "constat": "Scène bigFigure (0 s à 9,06 s) : à 0 s, le grand chiffre affiche « 3 » tandis que le sous-titre dit déjà « 4 sur 5. ». Le sous-titre répète la valeur affichée ensuite.",
-     "correction_demandee": "Faire démarrer le compteur à 4 ou retarder le sous-titre ; supprimer le sous-titre « 4 sur 5. » s'il répète le grand chiffre et le libellé."
-    },
-    {
-     "gravite": "mineur",
-     "scene": 7,
-     "constat": "Scène photo « Une avalanche possible » : le logo « MONTAGNE » recouvre le texte du panneau de la photo (partie gauche), ce qui le rend partiellement illisible.",
-     "correction_demandee": "Recadrer la photo ou décaler l'habillage pour que le logo ne masque pas le contenu du panneau."
-    }
-   ],
-   "description_tiktok": "Danger d'avalanche fort (4 sur 5) sur les versants nord du Valais selon le SLF : ce qu'il faut savoir avant de partir en montagne. Le bulletin est mis à jour chaque jour.\nSources : 24 heures, Watson\n#Valais #Avalanche #Montagne #Neige #SLF",
-   "sources": [
-    {
-     "media": "24 heures",
-     "titre": "La neige comble les Alpes, le danger d'avalanche grimpe",
-     "url": "https://www.24heures.ch/neige-jusqua-1-metre-de-poudreuse-attendu-dans-les-alpes-845609101869"
-    },
-    {
-     "media": "Watson",
-     "titre": "La neige recouvre la Suisse: attention au risque d'avalanche",
-     "url": "https://www.watson.ch/fr/suisse/climat/944499775-la-neige-recouvre-la-suisse-attention-au-risque-d-avalanche"
-    }
-   ],
-   "mp4": "out/danger-d-avalanche-la-neige-record-de-novembre/2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp4",
-   "etat": "a_valider",
-   "cout_usd": 0.6373,
-   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais/LePouls_2026-12-12-jour-avalanches-danger-fort-au-nord-du-valais.mp4",
-   "lien_drive": "https://drive.google.com/drive/folders/11lYbxGQr9fbHAbfFv4g_m21_-w0f8VQK",
-   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/40"
-  },
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
    "titre": "Sécurité incendie : le canton doit surveiller davantage",
@@ -2223,6 +2160,100 @@
    "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir/LePouls_2026-12-28-jour-crans-montana-un-an-apres-ou-se-recueillir.mp4",
    "lien_drive": "https://drive.google.com/drive/folders/137W24xhe79Lgo5B_FaYYbGbp1C-JvD9I",
    "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/57"
+  },
+  {
+   "id": "2026-12-30-jour-stations-de-ski-la-cohue-d-apres-noel",
+   "titre": "Stations de ski : la cohue d'après Noël",
+   "edition": "jour",
+   "decision": "OK",
+   "problemes": [
+    {
+     "gravite": "mineur",
+     "scene": 0,
+     "constat": "La voix et le hook disent « des stations ont demandé aux gens de ne pas venir ». Les faits ne sourcent que Klewenalp. Le pluriel est une généralisation.",
+     "correction_demandee": "Précise avec « À Klewenalp, une station a demandé... » ou vérifie dans l'article RTS que plusieurs stations ont fait la même demande."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 14,
+     "constat": "« Les webcams montrent bien moins de monde » (segment 41) n'est dans aucun élément de la liste `faits`. La source parle seulement d'une fréquentation « nettement plus raisonnable ».",
+     "correction_demandee": "Remplace par « La fréquentation est nettement plus raisonnable » ou vérifie que l'article RTS mentionne les webcams."
+    },
+    {
+     "gravite": "mineur",
+     "scene": 14,
+     "constat": "Item 3 du recap « Aujourd'hui : calme » : la nuance « en partie grâce à la médiatisation » reste absente, alors que la photoRonde la signale.",
+     "correction_demandee": "Optionnel : ajoute cette nuance à l'item ou laisse-la à la scène précédente."
+    },
+    {
+     "gravite": "important",
+     "scene": 1,
+     "constat": "Logo circulaire « MONTAGNE » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Le défaut se répète sur toutes les scènes.",
+     "correction_demandee": "Décaler le logo et les pastilles de rubrique pour qu'ils commencent à x ≥ 100 sur toutes les scènes."
+    },
+    {
+     "gravite": "important",
+     "scene": 2,
+     "constat": "Scène statement « Les remontées saturées » de 6,06 s (4,04 s à 10,1 s), au-delà de la limite de 6 s pour un statement.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum (ou la couper en deux)."
+    },
+    {
+     "gravite": "important",
+     "scene": 5,
+     "constat": "Carte : titre « Leytron », sous-titre « Ovronnaz », pastille « FRÉQUENTATION EXCEPTIONNELLE » et carte elle-même commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Replacer le bloc carte et les textes à x ≥ 100 (réduire la largeur de la carte si nécessaire)."
+    },
+    {
+     "gravite": "important",
+     "scene": 7,
+     "constat": "Libellé « HEURE D'ATTENTE À LA BUVETTE » commence à x ≈ 60, hors zone de sécurité.",
+     "correction_demandee": "Centrer le libellé ou réduire sa taille pour qu'il tienne dans x = 100 à 900."
+    },
+    {
+     "gravite": "important",
+     "scene": 8,
+     "constat": "Scène statement « Soleil, neige, vacances » de 6,48 s (30,56 s à 37,04 s), au-delà de la limite de 6 s.",
+     "correction_demandee": "Raccourcir la scène à 6 s maximum."
+    },
+    {
+     "gravite": "important",
+     "scene": 9,
+     "constat": "Stats « Magic Pass, basse altitude » : pastille, grand chiffre « 30 » et libellé « stations fermées » commencent à x ≈ 50, hors zone de sécurité.",
+     "correction_demandee": "Décaler le bloc stats à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 10,
+     "constat": "Frise « Mardi et aujourd'hui » : pastille, repères (cercles et trait) et libellés commencent à x ≈ 50-52. Le sous-titre « Les webcams montrent » commence à x ≈ 78, hors zone.",
+     "correction_demandee": "Décaler la frise et le sous-titre pour que tout commence à x ≥ 100."
+    },
+    {
+     "gravite": "important",
+     "scene": 13,
+     "constat": "Recap « À retenir » : pastille, puces et libellés commencent à x ≈ 50. Le sous-titre « Une trentaine de stations » commence à x ≈ 65, hors zone. L'item 3 « Aujourd'hui : calme » (à 6,26 s) n'est pas visible sur l'image prélevée.",
+     "correction_demandee": "Décaler les éléments à x ≥ 100 et décaler le sous-titre. Vérifier sur une image que l'item 3 apparaît bien."
+    },
+    {
+     "gravite": "important",
+     "scene": 14,
+     "constat": "Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.",
+     "correction_demandee": "Décaler l'ensemble du bloc à x ≥ 100."
+    }
+   ],
+   "description_tiktok": "Mardi, plusieurs stations suisses ont demandé aux skieurs de ne pas venir. Pourquoi cette cohue, et que faire avant de partir ?\nSources : RTS\n#Valais #Ski #Ovronnaz #MagicPass #Montagne",
+   "sources": [
+    {
+     "media": "RTS",
+     "titre": "Les stations de ski suisses débordées par l'affluence après Noël",
+     "url": "https://www.rts.ch/info/suisse/2026/article/stations-de-ski-suisses-debordees-par-l-affluence-apres-noel-29462397.html"
+    }
+   ],
+   "mp4": "out/stations-de-ski-pistes-saturees-apres-noel/2026-12-30-jour-stations-de-ski-la-cohue-d-apres-noel.mp4",
+   "etat": "a_valider",
+   "cout_usd": 0.7188,
+   "lien_video": "https://github.com/Jeremydeb64/le-pouls-videos/releases/download/video-2026-12-30-jour-stations-de-ski-la-cohue-d-apres-noel/LePouls_2026-12-30-jour-stations-de-ski-la-cohue-d-apres-noel.mp4",
+   "lien_drive": "https://drive.google.com/drive/folders/1NKtUOJ9iUAiWJjXeXX5VUHdHuuyjjKkx",
+   "lien_issue": "https://github.com/Jeremydeb64/le-pouls-videos/issues/58"
   }
  ]
 }

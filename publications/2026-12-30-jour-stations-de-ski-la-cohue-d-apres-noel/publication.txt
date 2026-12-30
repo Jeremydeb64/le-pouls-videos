@@ -1,0 +1,31 @@
+LE POULS
+Stations de ski : la cohue d'après Noël
+Édition du jour, à publier en fin d'après-midi (vers 17 h 30)
+
+=== TEXTE DE PUBLICATION (à copier dans TikTok) ===
+Mardi, plusieurs stations suisses ont demandé aux skieurs de ne pas venir. Pourquoi cette cohue, et que faire avant de partir ?
+Sources : RTS
+#Valais #Ski #Ovronnaz #MagicPass #Montagne
+
+=== AVANT DE PUBLIER ===
+[ ] Activer l'étiquette « Contenu généré par l'IA » (voix de synthèse)
+[ ] Sujet de votation ou sensible : pas de son tendance
+[ ] Vérifier la couverture (image d'accroche)
+
+=== SOURCES ===
+- RTS : Les stations de ski suisses débordées par l'affluence après Noël (https://www.rts.ch/info/suisse/2026/article/stations-de-ski-suisses-debordees-par-l-affluence-apres-noel-29462397.html)
+
+=== CONTRÔLE ===
+Décision : OK
+- mineur (scène 0) : La voix et le hook disent « des stations ont demandé aux gens de ne pas venir ». Les faits ne sourcent que Klewenalp. Le pluriel est une généralisation.
+- mineur (scène 14) : « Les webcams montrent bien moins de monde » (segment 41) n'est dans aucun élément de la liste `faits`. La source parle seulement d'une fréquentation « nettement plus raisonnable ».
+- mineur (scène 14) : Item 3 du recap « Aujourd'hui : calme » : la nuance « en partie grâce à la médiatisation » reste absente, alors que la photoRonde la signale.
+- important (scène 1) : Logo circulaire « MONTAGNE » et pastille de rubrique commencent à x ≈ 50, hors zone de sécurité TikTok (x = 100 à 900). Le défaut se répète sur toutes les scènes.
+- important (scène 2) : Scène statement « Les remontées saturées » de 6,06 s (4,04 s à 10,1 s), au-delà de la limite de 6 s pour un statement.
+- important (scène 5) : Carte : titre « Leytron », sous-titre « Ovronnaz », pastille « FRÉQUENTATION EXCEPTIONNELLE » et carte elle-même commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 7) : Libellé « HEURE D'ATTENTE À LA BUVETTE » commence à x ≈ 60, hors zone de sécurité.
+- important (scène 8) : Scène statement « Soleil, neige, vacances » de 6,48 s (30,56 s à 37,04 s), au-delà de la limite de 6 s.
+- important (scène 9) : Stats « Magic Pass, basse altitude » : pastille, grand chiffre « 30 » et libellé « stations fermées » commencent à x ≈ 50, hors zone de sécurité.
+- important (scène 10) : Frise « Mardi et aujourd'hui » : pastille, repères (cercles et trait) et libellés commencent à x ≈ 50-52. Le sous-titre « Les webcams montrent » commence à x ≈ 78, hors zone.
+- important (scène 13) : Recap « À retenir » : pastille, puces et libellés commencent à x ≈ 50. Le sous-titre « Une trentaine de stations » commence à x ≈ 65, hors zone. L'item 3 « Aujourd'hui : calme » (à 6,26 s) n'est pas visible sur l'image prélevée.
+- important (scène 14) : Écran de fin : logo « /// », « LE POULS », ligne de séparation, « SENTIR L'ACTUALITÉ » et ligne « Sources » commencent à x ≈ 50, hors zone de sécurité TikTok.
