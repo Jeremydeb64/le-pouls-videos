@@ -9,21 +9,6 @@
  },
  "messages": [
   {
-   "agent": "scenariste",
-   "texte": "Pas de photo libre convenable, je la remplace par un plein écran texte.",
-   "t": "2026-12-27T13:09:21.634Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Montage lancé.",
-   "t": "2026-12-27T13:09:21.638Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-27T13:10:24.360Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Vidéo à corriger avant rendu : (1) la photo ronde « ont enflammé la mousse » est trop légère pour un drame de 41 morts, à reformuler de façon sobre ; (2) le récap « À retenir » coupe l'item 2 et n'affiche pas l'item 3 sur l'image prélevée, à vérifier en état final ; (3) la carte d'ouverture de Crans-Montana n'a pas de sous-titre alors que la voix parle, et le nom est répété. Pour tout le reste, replace les pastilles, logos, titres et libellés à partir de x = 100 (ils commencent à x ≈ 50 sur la plupart des scènes), et vérifie que les barres, frises et stats affichent bien leurs valeurs finales (96/98, 7, items 1 à 3).",
    "t": "2026-12-27T13:10:58.881Z"
@@ -407,9 +392,24 @@
    "agent": "veilleur",
    "texte": "252 articles lus, je regroupe par sujet.",
    "t": "2026-12-31T20:28:51.930Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2026-12-31T20:40:44.936Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-31T20:40:44.939Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "253 articles lus, je regroupe par sujet.",
+   "t": "2026-12-31T20:40:52.270Z"
   }
  ],
- "maj": "2026-12-31T20:28:51.930Z",
+ "maj": "2026-12-31T20:40:52.270Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
