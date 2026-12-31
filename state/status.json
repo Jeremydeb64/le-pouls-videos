@@ -1,28 +1,13 @@
 {
  "edition": "jour",
- "etape": "controleur",
+ "etape": "veille",
  "agents": {
-  "veilleur": "termine",
-  "scenariste": "termine",
-  "controleur": "termine",
+  "veilleur": "travaille",
+  "scenariste": "attend",
+  "controleur": "attend",
   "diffuseur": "attend"
  },
  "messages": [
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-27T13:08:47.558Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les six corrections sont faites : statement « Ce que l'on sait », voix « Voici ce que l'on sait à ce stade », légende prudente « Hypothèse de l'enquête », formulation « actuels ou anciens » pour les élus et employés, ton d'ouverture allégé, et sources de l'écran de fin alignées sur les faits. Le chiffre des 40 000 pages a été retiré du script, ce qui règle le point. Seul point restant, mineur : le tag [warm] de la signature finale, à écouter au rendu.",
-   "t": "2026-12-27T13:08:57.439Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-27T13:08:57.442Z"
-  },
   {
    "agent": "scenariste",
    "texte": "Attention, 16 mots d'écart entre le texte et la voix.",
@@ -407,9 +392,24 @@
    "agent": "diffuseur",
    "texte": "Vidéo prête, j'attends le feu vert de Jérémy.",
    "t": "2026-12-30T13:11:22.114Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2026-12-31T13:05:02.363Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2026-12-31T13:05:02.367Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "245 articles lus, je regroupe par sujet.",
+   "t": "2026-12-31T13:05:11.074Z"
   }
  ],
- "maj": "2026-12-30T13:11:46.211Z",
+ "maj": "2026-12-31T13:05:11.074Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
