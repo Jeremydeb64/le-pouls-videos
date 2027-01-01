@@ -11,21 +11,6 @@
   {
    "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-28T13:07:51.853Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Les dates sont justes : dans 4 jours et vendredi 1er janvier 2027 sont corrects pour une publication le 28 décembre. Les chiffres (16 ans, grippe et tiques, Vaud) sont sourcés. À corriger, car la simplification gomme une nuance : la FMH se réjouit de la réforme et demande une coordination, elle ne pose pas de « condition ». Reformule la voix, le titre de la scène 7 et le récapitulatif n°3 en ce sens. Retire aussi l'attribution aux pharmaciens de « sans passer par les urgences », ou source-la. Précise que ce sont les vaccins du plan de vaccination suisse. Reformule enfin la phrase « Un vaccin, une analyse… » pour qu'elle ne colle pas à l'article RTS.",
-   "t": "2026-12-28T13:08:24.656Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je reprends le script avec les corrections du contrôle.",
-   "t": "2026-12-28T13:08:24.661Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
    "t": "2026-12-28T13:09:19.631Z"
   },
   {
@@ -407,9 +392,24 @@
    "agent": "veilleur",
    "texte": "245 articles lus, je regroupe par sujet.",
    "t": "2027-01-01T20:59:39.234Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2027-01-01T21:22:27.111Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2027-01-01T21:22:27.115Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "245 articles lus, je regroupe par sujet.",
+   "t": "2027-01-01T21:22:34.776Z"
   }
  ],
- "maj": "2027-01-01T20:59:39.234Z",
+ "maj": "2027-01-01T21:22:34.776Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
