@@ -9,21 +9,6 @@
  },
  "messages": [
   {
-   "agent": "controleur",
-   "texte": "Je regarde les images clés de la vidéo.",
-   "t": "2026-12-27T13:12:03.540Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Vidéo à corriger, une seule passe. Priorité : la récap « À retenir » (scène 12) coupe l'item 2 et n'affiche pas l'item 3, à corriger en premier. Ensuite, décale tous les éléments qui commencent à x ≈ 50 (logo, pastilles, bandeaux, puces, écran de fin) dans la zone x = 100 à 900, recentre les sous-titres « ont enflammé la mousse », « visées par l'enquête » et « seront contrôlés », et ajoute les sous-titres manquants sur la carte (scène 3). Vérifie aussi que les frises (scène 8), les barres (scène 10) et les stats (scène 7) affichent bien leurs valeurs finales.",
-   "t": "2026-12-27T13:12:37.012Z"
-  },
-  {
-   "agent": "systeme",
-   "texte": "Coût de cette édition : 0.79 $ (Claude + ElevenLabs).",
-   "t": "2026-12-27T13:12:37.545Z"
-  },
-  {
    "agent": "diffuseur",
    "texte": "Rien à publier pour cette édition.",
    "t": "2026-12-27T13:12:37.550Z"
@@ -407,9 +392,24 @@
    "agent": "veilleur",
    "texte": "251 articles lus, je regroupe par sujet.",
    "t": "2026-12-31T20:57:18.943Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2027-01-01T13:05:16.828Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2027-01-01T13:05:16.831Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "70 articles lus, je regroupe par sujet.",
+   "t": "2027-01-01T13:06:37.855Z"
   }
  ],
- "maj": "2026-12-31T20:57:18.943Z",
+ "maj": "2027-01-01T13:06:37.855Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
