@@ -6846,6 +6846,11 @@
    "date": "2026-12-31T01:15:43.763Z",
    "etiquette": "relevé des soldes",
    "usd": 0
+  },
+  {
+   "date": "2027-01-01T01:32:48.499Z",
+   "etiquette": "relevé des soldes",
+   "usd": 0
   }
  ],
  "par_jour": {
@@ -7216,7 +7221,7 @@
   "2026-12-30-jour-stations-de-ski-pistes-saturees-apres-noel": 0.7188
  },
  "soldes": {
-  "date": "2026-12-31T01:15:43.819Z",
+  "date": "2027-01-01T01:32:48.546Z",
   "elevenlabs": {
    "plan": "payg",
    "credits_utilises": 33461,
@@ -7230,5 +7235,5 @@
   }
  },
  "usd_chf": 0.8,
- "maj": "2026-12-31T01:15:44.400Z"
+ "maj": "2027-01-01T01:32:49.077Z"
 }
