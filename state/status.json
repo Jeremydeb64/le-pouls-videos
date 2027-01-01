@@ -9,21 +9,6 @@
  },
  "messages": [
   {
-   "agent": "veilleur",
-   "texte": "226 articles lus, je regroupe par sujet.",
-   "t": "2026-12-28T13:05:15.599Z"
-  },
-  {
-   "agent": "veilleur",
-   "texte": "Je garde « Pharmacies et LAMal dès 2027 : ce qui change pour vous ». Dès le 1er janvier, la pharmacie devient un premier recours de soins remboursé par l'assurance de base : une vraie nouveauté pour le quotidien de chacun.",
-   "t": "2026-12-28T13:05:32.465Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "Je lis l'article du RTS Suisse.",
-   "t": "2026-12-28T13:05:32.472Z"
-  },
-  {
    "agent": "controleur",
    "texte": "Je relis le script et je vérifie les faits.",
    "t": "2026-12-28T13:07:51.853Z"
@@ -407,9 +392,24 @@
    "agent": "veilleur",
    "texte": "245 articles lus, je regroupe par sujet.",
    "t": "2027-01-01T20:47:13.996Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2027-01-01T20:59:31.028Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2027-01-01T20:59:31.039Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "245 articles lus, je regroupe par sujet.",
+   "t": "2027-01-01T20:59:39.234Z"
   }
  ],
- "maj": "2027-01-01T20:47:13.996Z",
+ "maj": "2027-01-01T20:59:39.234Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
