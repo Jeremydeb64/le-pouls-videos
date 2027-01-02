@@ -9,21 +9,6 @@
  },
  "messages": [
   {
-   "agent": "controleur",
-   "texte": "Je relis le script et je vérifie les faits.",
-   "t": "2026-12-28T13:09:19.631Z"
-  },
-  {
-   "agent": "controleur",
-   "texte": "Toutes les corrections demandées sont faites : scènes 3, 6, 7, 9 et récapitulatif n°1 et n°3. Il reste une remarque mineure sur « les tiques » (scène 5). Tu peux publier.",
-   "t": "2026-12-28T13:09:31.177Z"
-  },
-  {
-   "agent": "scenariste",
-   "texte": "J'envoie le texte à Lucie.",
-   "t": "2026-12-28T13:09:31.179Z"
-  },
-  {
    "agent": "scenariste",
    "texte": "Attention, 8 mots d'écart entre le texte et la voix.",
    "t": "2026-12-28T13:09:57.430Z"
@@ -407,9 +392,24 @@
    "agent": "veilleur",
    "texte": "245 articles lus, je regroupe par sujet.",
    "t": "2027-01-01T21:22:34.776Z"
+  },
+  {
+   "agent": "systeme",
+   "texte": "Clé ElevenLabs OK, 4011 crédits restants ce mois-ci.",
+   "t": "2027-01-02T13:05:18.884Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "Édition du jour, je fais le tour des sources.",
+   "t": "2027-01-02T13:05:18.887Z"
+  },
+  {
+   "agent": "veilleur",
+   "texte": "50 articles lus, je regroupe par sujet.",
+   "t": "2027-01-02T13:06:42.410Z"
   }
  ],
- "maj": "2027-01-01T21:22:34.776Z",
+ "maj": "2027-01-02T13:06:42.410Z",
  "episodes": [
   {
    "id": "2026-12-13-jour-securite-incendie-le-canton-doit-surveiller-davant",
